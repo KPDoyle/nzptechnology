@@ -75,7 +75,7 @@ const partnerGroups = [
     ]
   },
   {
-    sectionTitle: 'Downstream conversion & complementary technology',
+    sectionTitle: 'Downstream conversion',
     sectionLabel: '03 / Synthesis & applications',
     partners: [
       {
@@ -85,16 +85,7 @@ const partnerGroups = [
         description: 'UK technology company that licenses microchannel Fischer-Tropsch processes for making sustainable aviation fuel and other synthetic fuels from syngas.',
         website: 'https://velocys.com/',
         logo: '/partners/velocys.png',
-        darkBg: false
-      },
-      {
-        slug: 'compact-syngas-solutions',
-        name: 'Compact Syngas Solutions Ltd',
-        country: 'United Kingdom',
-        description: 'Supplies small modular gasification plants that convert waste and biomass into heat, power and hydrogen. MicroHub units designed for local deployment.',
-        website: 'https://www.syngas-solutions.co.uk/',
-        logo: '/partners/compact-syngas-solutions.svg',
-        darkBg: false
+        darkBg: true
       },
       {
         slug: 'talusag',
