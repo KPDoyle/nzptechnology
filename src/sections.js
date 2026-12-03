@@ -3,8 +3,8 @@ export const sections = [
     "slug": "industries",
     "label": "Industries / Markets",
     "eyebrow": "The industrial opportunity",
-    "title": "Different industries. Different starting points.",
-    "description": "Explore where qualified residual resources, useful energy and industrial molecule demand can meet. Each market starts with its own specification and commercial baseline.",
+    "title": "Where NZP fits: six industries, each with its own specification.",
+    "description": "These are project applications to assess, rather than a list of completed NZP installations. Explore where qualified residual resources, useful energy and industrial molecule demand can meet. Each market starts with its own specification and commercial baseline.",
     "note": "These are project applications to assess, rather than a list of completed NZP installations.",
     "items": [
       {
