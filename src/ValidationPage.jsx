@@ -3,6 +3,8 @@ import {Link} from 'react-router-dom';
 import MoveUpRight from 'lucide-react/dist/esm/icons/move-up-right.js';
 import ShieldCheck from 'lucide-react/dist/esm/icons/shield-check.js';
 
+function ConceptImage({src,alt,caption="Illustrative concept image",loading="lazy",className=""}){return <figure className={`concept-image ${className}`}><img src={src} alt={alt} width="1280" height="720" loading={loading}/><figcaption>{caption}</figcaption></figure>}
+
 export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, CTA}) {
   return <>
     <PageHero 
@@ -10,6 +12,13 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
       title={<>What is established.<br/>What each project must prove.</>}
       description="Component and technology-class evidence supports the underlying conversion functions. The decisive open question is sustained integration in the specific NZP configuration."
     />
+    
+    <section className="section container">
+      <div className="two-col-images" style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'25px',marginBottom:'40px'}}>
+        <ConceptImage src="/images/concepts/platform-module.jpg" alt="Cutaway concept of a containerised conversion module, showing a furnace vessel, graphite electrodes and associated pipework." loading="eager"/>
+        <ConceptImage src="/images/concepts/conversion-core.jpg" alt="Glowing molten bath inside a submerged-arc furnace, with graphite electrodes dipping into the melt." loading="eager"/>
+      </div>
+    </section>
     
     <section className="section container">
       <SectionHead 
