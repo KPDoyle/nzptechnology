@@ -39,7 +39,7 @@ function buildRoutes() {
     routes.push(['/insights/' + a.slug, a.title, a.intro]);
   });
   
-  routes.push(['/knowledge/independent-reports', 'Independant Reports and White Papers', 'A curated library of independent research, reports and white papers underpinning NZP approach to waste-to-value conversion, hydrogen production and industrial resource recovery.']);
+  routes.push(['/knowledge/independent-reports', 'Independent Reports and White Papers', 'Independent research, reports and white papers on waste-to-value conversion and resource recovery.']);
   
   libraryData.documents.forEach(d => {
     routes.push([
@@ -51,7 +51,7 @@ function buildRoutes() {
   
   routes.push(['/start', 'Start a project', 'Share feedstock, site and output requirements with NZP for an initial project discussion.']);
   routes.push(['/faq', 'Questions & answers', 'Answers about feedstock suitability, gasification, products and project validation.']);
-  routes.push(['/privacy', 'Privacy & cookies', 'How NZP project enquiry information and attachments are handled.']);
+  routes.push(['/privacy', 'Privacy & cookies', 'How Net Zero Platforms handles project enquiry information, attachments and site browsing. No advertising trackers or optional analytics cookies.']);
   
   return routes;
 }

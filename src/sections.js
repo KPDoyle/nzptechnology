@@ -154,7 +154,7 @@ export const sections = [
     "label": "Products & Applications",
     "eyebrow": "Build around useful demand",
     "title": "Design around what your customers can use.",
-    "description": "Start with the buyer’s required gas composition, contaminant limits, pressure, volume and delivery schedule. These requirements help determine the gas cleaning, conditioning and downstream equipment, and whether the complete route makes commercial sense.",
+    "description": "Syngas, power, heat, hydrogen, CO, fuels and chemicals. Configure around the buyer's specification and delivery requirements.",
     "note": "Downstream products are potential pathways requiring specialist synthesis technology and project validation. NZP does not claim to produce every product listed in one standard plant.",
     "items": [
       {
@@ -241,10 +241,10 @@ export const sections = [
   },
   {
     "slug": "partners",
-    "label": "Partners & Licensing",
+    "label": "Licensing & commercial models",
     "eyebrow": "Work together with defined roles",
     "title": "Your industrial expertise. Our conversion technology. Shared opportunity.",
-    "description": "Waste owners supply and characterise the feedstock. NZP assesses it and models a conversion configuration. Equipment suppliers and engineering partners specify and integrate the plant. Industrial buyers set the product specification and agree how they will take the output. Each project defines these responsibilities before committing capital.",
+    "description": "Define roles for feedstock, conversion, engineering and offtake. Each project specifies responsibilities before committing capital.",
     "note": "Partner appointments, licensing rights, territory, commercial terms and performance obligations are defined by project-specific agreements. No supplier endorsement or signed partnership is implied by these role descriptions.",
     "items": [
       {
@@ -314,7 +314,7 @@ export const sections = [
     "label": "Technology & IP",
     "eyebrow": "Engineering knowledge into a project",
     "title": "The architecture. The know-how. The evidence.",
-    "description": "NZP brings acquired graphite-arc process know-how and engineering documentation together with established industrial equipment. The engineering heritage spans furnace design, controls, gas treatment, operating procedures and whole-process configuration.",
+    "description": "Furnace design, gas treatment, process integration and engineering documentation. Defined for each project with commercial partners.",
     "note": "Technology and licensing scope are defined for each project, connecting NZP know-how, process integration and the selected equipment interfaces.",
     "items": [
       {
@@ -359,7 +359,7 @@ export const sections = [
       },
       {
         "title": "Patent lineage & licensing",
-        "description": "Published US patent 10,435,295 B2, issued in 2019, describes coupling an electric furnace with liquid-fuel synthesis, process-effluent recycle and heat recovery. NZP project discussions define the applicable technology and licensing scope.",
+        "description": "US Patent 10,435,295 B2, titled 'Coupling an electric furnace with a liquid fuel synthesis process', filed 1 December 2016, issued 8 October 2019, assigned of record to Net Zero Platforms Europe Ltd. The patent describes an integrated process for converting carbonaceous material into synthesis gas and liquid fuels, with process-effluent recycle and heat recovery. NZP project discussions define the applicable technology and licensing scope.",
         "inputs": [
           "Patent and application records where applicable",
           "Ownership and permitted use",
@@ -384,7 +384,7 @@ export const sections = [
     "label": "AI & Modelling",
     "eyebrow": "Decision support with a clear basis",
     "title": "Better questions. Explicit assumptions.",
-    "description": "Connect feedstock chemistry with process configuration: composition, additives, mass and energy balances, furnace sizing, equipment selection and commercial scenarios. Historical process models and engineering workbooks form part of this technical foundation.",
+    "description": "Mass and energy balances, equipment sizing and sensitivity around defined project assumptions.",
     "note": "The live calculator uses transparent arithmetic. This website does not run an AI engineering model, predict feedstock yields or provide an automated investment decision. Engineering results require a documented model and review.",
     "items": [
       {
@@ -451,7 +451,7 @@ export const sections = [
   },
   {
     "slug": "research",
-    "label": "Memberships & Research",
+    "label": "Research & collaboration",
     "eyebrow": "Connect evidence with expertise",
     "title": "Research that serves a practical project.",
     "description": "Explore collaboration around material characterisation, conversion performance, products and whole-system assessment. A clear research question makes the work useful.",
@@ -590,4 +590,4 @@ export const sections = [
     ]
   }
 ];
-export const navigationGroups = [["Solutions", [["Overview", "/solutions"], ["Industries / Markets", "/industries"], ["Feedstocks", "/feedstocks"], ["Products & Applications", "/products"]]], ["Technology", [["Platform", "/platform"], ["Technology & IP", "/technology-ip"], ["AI & Modelling", "/ai-modelling"]]], ["Projects", [["Development process", "/projects"], ["Partners & Licensing", "/partners"], ["Project economics", "/economics"]]], ["Knowledge", [["Evidence", "/evidence"], ["Memberships & Research", "/research"], ["Resources", "/resources"], ["Independant Reports and White Papers", "/knowledge/independent-reports"], ["Insights", "/insights"], ["Questions & answers", "/faq"]]]];
+export const navigationGroups = [["Solutions", [["Overview", "/solutions"], ["Industries / Markets", "/industries"], ["Feedstocks", "/feedstocks"], ["Products & Applications", "/products"]]], ["Technology", [["Platform", "/platform"], ["Technology & IP", "/technology-ip"], ["AI & Modelling", "/ai-modelling"], ["How we validate", "/how-we-validate"]]], ["Projects", [["Development process", "/projects"], ["Licensing & commercial models", "/partners"], ["Project economics", "/economics"]]], ["Knowledge", [["Evidence", "/evidence"], ["Research & collaboration", "/research"], ["Resources", "/resources"], ["Independent Reports and White Papers", "/knowledge/independent-reports"], ["Insights", "/insights"], ["Questions & answers", "/faq"]]]];
