@@ -1,6 +1,5 @@
 // Site-wide constants
-// TODO confirm: placeholder contact email pending confirmation
-export const CONTACT_EMAIL = 'info@nzp.technology';
+export const CONTACT_EMAIL = 'info@netzeroplatforms.com';
 
 // Legal entity information
 export const COMPANY_NAME = 'Net Zero Platforms Europe Ltd';

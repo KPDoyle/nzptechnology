@@ -13,7 +13,7 @@ PR: #6 - https://github.com/KPDoyle/nzptechnology/pull/6
 ### 2. Legal Entity & Contact
 - ✅ Added Net Zero Platforms Europe Ltd details
 - ✅ Company no. 15197463, registered office Birmingham
-- ✅ Contact email: info@nzp.technology (TODO confirm)
+- ✅ Contact email: info@netzeroplatforms.com
 - ✅ Updated footer, Privacy page, Start form error
 
 ### 3. SEO Enhancements
@@ -59,9 +59,9 @@ PR: #6 - https://github.com/KPDoyle/nzptechnology/pull/6
 ✅ Sitemap includes new pages
 ✅ No breaking changes
 
-## Needs Confirmation Before Deploy
-1. Contact email: info@nzp.technology
-2. OG image: Use create-og-image.html to generate final 1200x630 PNG
+## Confirmed & Ready
+1. ✅ Contact email: info@netzeroplatforms.com (confirmed by owner)
+2. ✅ OG image: Generated 1200x630 PNG (81KB)
 
 ## Not Changed (Per Brief)
 - Economics page (PR #4)
