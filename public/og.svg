@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .bg { fill: #0a1628; }
+      .accent { fill: #3498db; }
+      .text-white { fill: #ffffff; font-family: system-ui, -apple-system, sans-serif; }
+      .title { font-size: 64px; font-weight: 700; }
+      .subtitle { font-size: 32px; font-weight: 400; }
+      .tagline { font-size: 24px; font-weight: 300; opacity: 0.9; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" class="bg"/>
+  
+  <!-- Accent bars -->
+  <rect x="0" y="0" width="8" height="630" class="accent"/>
+  <rect x="0" y="0" width="1200" height="8" class="accent"/>
+  
+  <!-- Logo area - simplified brand mark -->
+  <circle cx="100" cy="100" r="40" class="accent" opacity="0.2"/>
+  <text x="100" y="115" text-anchor="middle" class="text-white" style="font-size: 48px; font-weight: 700;">NZP</text>
+  
+  <!-- Main content -->
+  <text x="80" y="280" class="text-white title">Reimagining waste.</text>
+  <text x="80" y="360" class="text-white title">Creating industrial value.</text>
+  
+  <text x="80" y="440" class="text-white subtitle">From residual waste to valuable</text>
+  <text x="80" y="480" class="text-white subtitle">industrial molecules</text>
+  
+  <!-- Footer tagline -->
+  <text x="80" y="570" class="text-white tagline">Ultra-high temperature plasma technology • Hydrogen • CO • Power • Heat</text>
+  
+  <!-- Bottom accent -->
+  <rect x="0" y="622" width="1200" height="8" class="accent"/>
+</svg>

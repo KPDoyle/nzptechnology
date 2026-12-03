@@ -1,0 +1,9 @@
+To create og.png (1200x630 PNG):
+1. Open create-og-image.html in a browser
+2. Click "Download OG Image" 
+3. Save as public/og.png
+4. Or use: convert og.svg og.png (requires ImageMagick)
+5. Or manually create a 1200x630 PNG with:
+   - Background: #0a1628 (dark blue)
+   - Text: "Reimagining waste. Creating industrial value."
+   - Accent color: #3498db
