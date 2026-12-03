@@ -52,6 +52,7 @@ function buildRoutes() {
   routes.push(['/start', 'Start a project', 'Share feedstock, site and output requirements with NZP for an initial project discussion.']);
   routes.push(['/faq', 'Questions & answers', 'Answers about feedstock suitability, gasification, products and project validation.']);
   routes.push(['/privacy', 'Privacy & cookies', 'How NZP project enquiry information and attachments are handled.']);
+  routes.push(['/partners-ecosystem', 'Partners', 'NZP works with an ecosystem of established industrial technology and engineering partners across Europe, the UK, North America, Southern Africa and Australia to deliver its modular plasma platform.']);
   
   return routes;
 }
