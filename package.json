@@ -9,13 +9,13 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
+    "lucide-react": "0.468.0",
     "react": "19.1.1",
     "react-dom": "19.1.1",
-    "react-router-dom": "7.9.3",
-    "lucide-react": "0.468.0"
+    "react-router-dom": "7.9.3"
   },
   "devDependencies": {
-    "vite": "6.1.0",
-    "esbuild": "0.24.2"
+    "esbuild": "0.24.2",
+    "vite": "6.1.0"
   }
 }
