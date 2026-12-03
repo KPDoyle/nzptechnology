@@ -31,6 +31,7 @@ function buildRoutes() {
   routes.push(['/platform', 'The NZP platform', 'Ultra-high temperature plasma technology, gas cleaning, output configuration and project modelling.']);
   routes.push(['/projects', 'Project development', 'Screen, model, validate, develop and deploy a practical Waste-to-Value project.']);
   routes.push(['/evidence', 'Engineering heritage & evidence', 'Explore NZP engineering heritage, original project photographs, independent industrial examples, resource recovery and historical process modelling.']);
+  routes.push(['/how-we-validate', 'How we validate', 'Technology-class evidence, INEL/USBM 1996 test data, and what each project must prove through representative validation.']);
   routes.push(['/about', 'About NZP', 'Technology know-how and commercial experience for Waste-to-Value project development.']);
   routes.push(['/economics', 'Project economics', 'Explore the effect of editable treatment, energy, operating cost and capital assumptions.']);
   routes.push(['/insights', 'NZP Insights', 'Practical explanations of syngas, feedstock, carbon boundaries and industrial integration.']);

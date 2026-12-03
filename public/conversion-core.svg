@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" aria-labelledby="core-title">
+  <title id="core-title">Submerged-arc conversion core schematic (illustrative concept)</title>
+  <defs>
+    <style>
+      .vessel { fill: #ecf0f1; stroke: #2c3e50; stroke-width: 3; }
+      .electrode { fill: #34495e; stroke: #2c3e50; stroke-width: 2; }
+      .melt { fill: #e74c3c; opacity: 0.7; }
+      .gas { fill: #3498db; opacity: 0.3; }
+      .insulation { fill: #95a5a6; stroke: #7f8c8d; stroke-width: 1; }
+      .arrow { fill: none; stroke: #2c3e50; stroke-width: 2; marker-end: url(#arrowhead2); }
+      .text { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; fill: #2c3e50; }
+      .label { font-size: 12px; fill: #7f8c8d; }
+      .title { font-size: 16px; font-weight: 600; }
+      .warning { font-size: 11px; fill: #e67e22; font-style: italic; }
+    </style>
+    <marker id="arrowhead2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#2c3e50" />
+    </marker>
+  </defs>
+  
+  <!-- Outer vessel -->
+  <rect x="200" y="150" width="400" height="350" rx="8" class="vessel"/>
+  
+  <!-- Refractory lining -->
+  <rect x="220" y="170" width="360" height="310" rx="4" class="insulation"/>
+  
+  <!-- Inner working space -->
+  <rect x="250" y="200" width="300" height="250" rx="4" class="vessel"/>
+  
+  <!-- Electrodes (3 graphite electrodes) -->
+  <rect x="310" y="80" width="30" height="180" rx="2" class="electrode"/>
+  <rect x="390" y="80" width="30" height="180" rx="2" class="electrode"/>
+  <rect x="470" y="80" width="30" height="180" rx="2" class="electrode"/>
+  
+  <!-- Arc zone / reaction zone -->
+  <ellipse cx="400" cy="300" rx="80" ry="40" class="melt"/>
+  
+  <!-- Gas space -->
+  <ellipse cx="400" cy="230" rx="120" ry="30" class="gas"/>
+  
+  <!-- Feed input -->
+  <path d="M 150 250 L 250 250" class="arrow"/>
+  <text x="140" y="245" text-anchor="end" class="text">Feed</text>
+  
+  <!-- Gas outlet -->
+  <path d="M 400 200 L 400 120" class="arrow"/>
+  <text x="420" y="150" class="text">Raw gas</text>
+  <text x="420" y="165" class="label">to cleaning</text>
+  
+  <!-- Tap hole -->
+  <path d="M 550 400 L 650 400" class="arrow"/>
+  <text x="660" y="405" class="text">Slag tap</text>
+  
+  <!-- Labels -->
+  <text x="325" y="60" text-anchor="middle" class="label">Graphite</text>
+  <text x="325" y="73" text-anchor="middle" class="label">electrodes</text>
+  
+  <text x="400" y="310" text-anchor="middle" class="text" fill="white">Arc zone</text>
+  <text x="400" y="325" text-anchor="middle" class="label" fill="white">&gt;2000°C</text>
+  
+  <text x="400" y="225" text-anchor="middle" class="text">Gas space</text>
+  
+  <text x="150" y="190" class="label">Refractory</text>
+  <text x="150" y="203" class="label">lining</text>
+  
+  <!-- Title and disclaimer -->
+  <text x="400" y="540" text-anchor="middle" class="title">Submerged-Arc Conversion Core</text>
+  <text x="400" y="560" text-anchor="middle" class="warning">Illustrative concept. Project-specific design, geometry, electrode arrangement,</text>
+  <text x="400" y="575" text-anchor="middle" class="warning">power supply and operating conditions require validation.</text>
+</svg>
