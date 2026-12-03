@@ -9,7 +9,7 @@ function SectionHead({label,title,description}){return <div className="section-h
 
 const partnerGroups = [
   {
-    sectionTitle: 'Core process equipment',
+    sectionTitle: 'Gas treatment & core equipment',
     sectionLabel: '01 / Foundation technology',
     partners: [
       {
@@ -104,8 +104,8 @@ export default function Partners(){
   return <>
     <PageHero 
       label="Partners & delivery ecosystem" 
-      title={<>Industrial technology and engineering partners.</>}
-      description="NZP works with an ecosystem of established industrial technology and engineering partners across Europe, the UK, North America, Southern Africa and Australia to deliver its modular plasma platform."
+      title={<>An ecosystem of established industrial technology partners.</>}
+      description="NZP lists established industrial technology and engineering organisations across Europe, the UK, North America and Southern Africa that are relevant to delivering projects using ultra-high temperature plasma technology. Partners are named once agreements allow."
     />
     
     <section className="section container">
@@ -153,7 +153,7 @@ export default function Partners(){
           <h2>Bring complementary technology or capability.</h2>
           <p>NZP is building an ecosystem of industrial technology partners, equipment suppliers, engineering firms and project developers. If you have complementary technology or capability relevant to Waste-to-Value projects, let's discuss the opportunity.</p>
         </div>
-        <Link className="button" to="/start">Start a discussion<MoveUpRight size={16}/></Link>
+        <Link className="button" to="/start">Start a project screen<MoveUpRight size={16}/></Link>
       </div>
     </section>
   </>;
