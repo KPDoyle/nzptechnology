@@ -26,11 +26,11 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
         <div className="simple-card">
           <h3>Thermochemical conversion</h3>
           <p>High-temperature conversion of carbon-bearing material into hydrogen- and CO-containing gas has been demonstrated in various configurations, including graphite-electrode systems.</p>
-          <p className="fine-print">Gas composition, yields and torch-free tar performance depend on the specific NZP configuration and feed. Technology-class evidence does not transfer performance by assumption.</p>
+          <p className="fine-print">Gas composition, yields and tar performance without a plasma torch (in this furnace configuration) depend on the specific NZP configuration and feed. Technology-class evidence does not transfer performance by assumption.</p>
         </div>
         <div className="simple-card">
           <h3>Gas treatment functions</h3>
-          <p>Conventional gas-cleaning, conditioning and separation equipment is commercially available. Hydrogen PSA and CO separation routes have established industrial applications.</p>
+          <p>Conventional gas-cleaning, conditioning and separation equipment is commercially available. Hydrogen pressure swing adsorption (PSA) and CO separation routes have established industrial applications.</p>
           <p className="fine-print">Supplier design, measured feed-gas envelope, product purity and recovery must match the downstream requirement. Each pathway needs equipment-specific validation.</p>
         </div>
       </div>
@@ -64,7 +64,10 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
           </div>
           <div className="note">
             <ShieldCheck size={23}/>
-            <p><strong>Technology-class test, not NZP performance.</strong> This independent 1996 test demonstrates the graphite-electrode furnace technology class on waste material. It does not establish NZP-specific throughput, gas composition, yields, integrated gas quality or whole-system availability. Each project requires representative validation.</p>
+            <div>
+              <p><strong>Technology-class test, not NZP performance.</strong> This independent 1996 test demonstrates the graphite-electrode furnace technology class on waste material. It does not establish NZP-specific throughput, gas composition, yields, integrated gas quality or whole-system availability. Each project requires representative validation.</p>
+              <p><strong>Why it matters:</strong> it shows the technology class works on waste. It does not show NZP performance.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -73,7 +76,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
     <section className="section container">
       <SectionHead 
         label="Overarching statement"
-        title="What we tell investors."
+        title="Our evidence statement."
         description="A single qualified investor-safe statement describes where the evidence comes from and what remains to be validated."
       />
       <div className="investor-statement">
@@ -82,8 +85,8 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
       <div className="note">
         <ShieldCheck size={23}/>
         <div>
-          <h3>Technology readiness language</h3>
-          <p><strong>Approved TRL wording:</strong> "Key conversion components and predecessor applications have operated at relevant scale; the current integrated NZP configuration requires project-specific validation."</p>
+          <h3>How mature is the technology?</h3>
+          <p>"Key conversion components and predecessor applications have operated at relevant scale; the current integrated NZP configuration requires project-specific validation."</p>
           <p>No whole-system TRL number is stated. Technology maturity is assessed by subsystem and integrated duty through independent engineering review and representative operating evidence.</p>
         </div>
       </div>
@@ -103,7 +106,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
           <li>Environmental testing through complete plant design and permits</li>
           <li>Durability, availability and operating-cost evidence at relevant scale</li>
         </ul>
-        <Link className="text-link" to="/evidence">Review the validation approach<MoveUpRight size={17}/></Link>
+        <Link className="text-link" to="/evidence">See the engineering heritage behind NZP<MoveUpRight size={17}/></Link>
       </div>
       <div>
         <Eyebrow>Module scale qualification</Eyebrow>
@@ -120,7 +123,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
     <CTA 
       title="Validation before major commitment."
       description="Use digital modelling, feedstock qualification and staged engineering to test the technical and commercial case before major capital decisions."
-      buttonLabel="Discuss your project validation"
+      buttonLabel="Start a project screen"
     />
   </>;
 }
