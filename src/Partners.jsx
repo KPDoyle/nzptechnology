@@ -1,14 +1,7 @@
 import React from 'react';
 import {Link} from 'react-router-dom';
 import MoveUpRight from 'lucide-react/dist/esm/icons/move-up-right.js';
-import Factory from 'lucide-react/dist/esm/icons/factory.js';
-import Zap from 'lucide-react/dist/esm/icons/zap.js';
-import Building2 from 'lucide-react/dist/esm/icons/building-2.js';
-import Users from 'lucide-react/dist/esm/icons/users.js';
-import FlaskConical from 'lucide-react/dist/esm/icons/flask-conical.js';
-import Boxes from 'lucide-react/dist/esm/icons/boxes.js';
-import Fuel from 'lucide-react/dist/esm/icons/fuel.js';
-import Activity from 'lucide-react/dist/esm/icons/activity.js';
+import ExternalLink from 'lucide-react/dist/esm/icons/external-link.js';
 
 function PageHero({label,title,description}){return <section className="page-hero"><div className="container"><div className="eyebrow"><span/>{label}</div><h1>{title}</h1><p>{description}</p></div></section>}
 function Eyebrow({children}){return <div className="eyebrow"><span/>{children}</div>}
@@ -20,22 +13,40 @@ const partnerGroups = [
     sectionLabel: '01 / Foundation technology',
     partners: [
       {
-        icon: Boxes,
-        title: 'Gas cleaning & auxiliary equipment',
-        description: 'European specialist in off-gas treatment and auxiliary systems around the furnace.',
-        region: 'Europe'
+        slug: 'redecam',
+        name: 'Redecam Group S.p.A.',
+        country: 'Italy',
+        description: 'Italian engineering group specialising in air pollution control, flue-gas treatment and waste-heat recovery for heavy industry, including steel and waste-to-energy plants.',
+        website: 'https://www.redecam.com/',
+        logo: '/partners/redecam.png',
+        darkBg: true
       },
       {
-        icon: Factory,
-        title: 'Furnace / arc furnace OEM',
-        description: 'Established submerged-arc furnace manufacturer, part of a global metals-engineering group.',
-        region: 'Southern Africa'
+        slug: 'metix',
+        name: 'Metix (Pty) Ltd',
+        country: 'South Africa',
+        description: 'Specialist designer and supplier of submerged arc furnaces and complete pyrometallurgical plants. Part of SMS group and its centre of competence for SAF technology.',
+        website: 'https://www.metix.co.za/',
+        logo: '/partners/metix.png',
+        darkBg: false
       },
       {
-        icon: Zap,
-        title: 'Furnace & heavy equipment supply',
-        description: 'North American industrial equipment manufacturer.',
-        region: 'North America'
+        slug: 'sms-group',
+        name: 'SMS group GmbH',
+        country: 'Germany',
+        description: 'Global plant-engineering company serving metals and process industries worldwide. Supplies submerged arc furnaces through Metix and offers Viridis Carbon process-emissions monitoring.',
+        website: 'https://www.sms-group.com/',
+        logo: '/partners/sms-group.svg',
+        darkBg: false
+      },
+      {
+        slug: 'whiting',
+        name: 'Whiting Equipment Canada, Inc.',
+        country: 'Canada',
+        description: 'Designer and builder of metallurgical furnaces and melt-shop equipment for over a century, including electric arc and Hydro-Arc furnaces.',
+        website: 'https://www.whiting.ca/',
+        logo: '/partners/whiting.png',
+        darkBg: false
       }
     ]
   },
@@ -44,46 +55,55 @@ const partnerGroups = [
     sectionLabel: '02 / Project execution',
     partners: [
       {
-        icon: Building2,
-        title: 'Engineering, design & consulting',
-        description: 'Engineering consultancy supporting design and connecting NZP with equipment suppliers.',
-        region: 'Southern Africa'
+        slug: 'gc-top-technologies',
+        name: 'GC Top Technologies (Pty) Ltd',
+        country: 'South Africa',
+        description: 'Johannesburg firm that introduces advanced process and environmental equipment to industrial customers and supports engineering studies around that equipment.',
+        website: 'https://gc-toptechnologies.com/',
+        logo: '/partners/gc-top-technologies.png',
+        darkBg: false
       },
       {
-        icon: Users,
-        title: 'Global engineering & project delivery',
-        description: 'International engineering consultancy supporting project delivery.',
-        region: 'Australia / Global'
+        slug: 'wood',
+        name: 'Wood',
+        country: 'United Kingdom / Global',
+        description: 'Global engineering and consulting group working across energy and materials projects from early studies through to delivery and operations. Now part of Sidara.',
+        website: 'https://www.woodgroup.com/',
+        logo: '/partners/wood.svg',
+        darkBg: false
       }
     ]
   },
   {
-    sectionTitle: 'Downstream conversion',
+    sectionTitle: 'Downstream conversion & complementary technology',
     sectionLabel: '03 / Synthesis & applications',
     partners: [
       {
-        icon: Fuel,
-        title: 'Fuels synthesis (Fischer-Tropsch / SAF)',
-        description: 'UK technology licensor for converting syngas to sustainable fuels.',
-        region: 'United Kingdom'
+        slug: 'velocys',
+        name: 'Velocys Technologies Ltd',
+        country: 'United Kingdom',
+        description: 'UK technology company that licenses microchannel Fischer-Tropsch processes for making sustainable aviation fuel and other synthetic fuels from syngas.',
+        website: 'https://velocys.com/',
+        logo: '/partners/velocys.png',
+        darkBg: false
       },
       {
-        icon: FlaskConical,
-        title: 'Complementary modular syngas technology',
-        description: 'UK modular syngas developer.',
-        region: 'United Kingdom'
+        slug: 'compact-syngas-solutions',
+        name: 'Compact Syngas Solutions Ltd',
+        country: 'United Kingdom',
+        description: 'Supplies small modular gasification plants that convert waste and biomass into heat, power and hydrogen. MicroHub units designed for local deployment.',
+        website: 'https://www.syngas-solutions.co.uk/',
+        logo: '/partners/compact-syngas-solutions.svg',
+        darkBg: false
       },
       {
-        icon: Boxes,
-        title: 'Downstream green ammonia',
-        description: 'Modular ammonia production technology.',
-        region: 'North America'
-      },
-      {
-        icon: Activity,
-        title: 'Process monitoring & emissions measurement',
-        description: 'Syngas and emissions monitoring systems.',
-        region: 'Global'
+        slug: 'talusag',
+        name: 'TalusAg',
+        country: 'United States',
+        description: 'Part of Talus Renewables, builds modular plants that produce green ammonia on site from air, water and electricity.',
+        website: 'https://www.talusag.com/',
+        logo: '/partners/talusag.svg',
+        darkBg: false
       }
     ]
   }
@@ -93,8 +113,8 @@ export default function Partners(){
   return <>
     <PageHero 
       label="Partners & delivery ecosystem" 
-      title={<>An ecosystem of established industrial technology partners.</>}
-      description="NZP works with an ecosystem of established industrial technology and engineering partners across Europe, the UK, North America, Southern Africa and Australia to deliver its modular plasma platform. Partners are named once agreements allow."
+      title={<>Industrial technology and engineering partners.</>}
+      description="NZP works with an ecosystem of established industrial technology and engineering partners across Europe, the UK, North America, Southern Africa and Australia to deliver its modular plasma platform."
     />
     
     <section className="section container">
@@ -110,17 +130,21 @@ export default function Partners(){
             <Eyebrow>{group.sectionLabel}</Eyebrow>
             <h3>{group.sectionTitle}</h3>
           </div>
-          <div className="three-grid partner-cards">
-            {group.partners.map((partner, idx) => {
-              const Icon = partner.icon;
+          <div className={`partner-cards ${group.partners.length === 2 ? 'two-col' : group.partners.length === 3 ? 'three-col' : 'four-col'}`}>
+            {group.partners.map((partner) => {
               return (
-                <div className="partner-card" key={idx}>
-                  <div className="partner-icon">
-                    <Icon size={28} strokeWidth={1.4}/>
+                <div className="partner-card" key={partner.slug}>
+                  <div className={`partner-logo-tile ${partner.darkBg ? 'dark-bg' : ''}`}>
+                    <img src={partner.logo} alt={`${partner.name} logo`} />
                   </div>
-                  <h4>{partner.title}</h4>
-                  <p>{partner.description}</p>
-                  <span className="partner-region">{partner.region}</span>
+                  <div className="partner-info">
+                    <h4>{partner.name}</h4>
+                    <span className="partner-country">{partner.country}</span>
+                    <p>{partner.description}</p>
+                    <a href={partner.website} target="_blank" rel="noopener noreferrer" className="partner-link">
+                      Visit website<ExternalLink size={16}/>
+                    </a>
+                  </div>
                 </div>
               );
             })}
@@ -128,9 +152,7 @@ export default function Partners(){
         </div>
       ))}
       
-      <div className="note">
-        <p>Partner roles and contractual status are project-specific. The partner categories shown do not imply a relationship with any named supplier. Partners are named once agreements allow.</p>
-      </div>
+      <p className="fine-print">Logos and trademarks belong to their respective owners.</p>
     </section>
 
     <section className="cta">
