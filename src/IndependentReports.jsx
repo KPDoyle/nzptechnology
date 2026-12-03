@@ -78,7 +78,7 @@ function LibraryPage({libraryData}) {
     <>
       <PageHero
         label="Knowledge / Research & reports"
-        title="Independant Reports and White Papers"
+        title="Independent Reports and White Papers"
         description="A curated library of independent research, reports and white papers underpinning NZP's approach to waste-to-value conversion, hydrogen production and industrial resource recovery. Third-party copyright is acknowledged throughout."
       />
 
