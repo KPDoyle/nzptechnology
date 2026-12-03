@@ -1,0 +1,97 @@
+## Summary
+
+Comprehensive content and quality upgrade implementing all requirements from the brief. The site is now enhanced with improved SEO, a new validation page, process diagrams, deeper content on Solutions pages, and proper legal entity information.
+
+## Changes Implemented
+
+### 1. ✅ Spelling & Navigation
+- Fixed 'Independant' → 'Independent' in library page title, nav and footer
+- Renamed 'Memberships & Research' → 'Research & collaboration' (kept route `/research`)
+- Renamed 'Partners & Licensing' → 'Licensing & commercial models' (kept route `/partners`)
+
+### 2. ✅ Legal Entity & Contact
+- Added `src/constants.js` with legal entity and contact email configuration
+- Footer now displays: Net Zero Platforms Europe Ltd, registered in England & Wales, company no. 15197463, registered office Grosvenor House, 11 St Paul's Square, Birmingham B3 1RB
+- **Contact email `info@netzeroplatforms.com` confirmed and added** to footer and Privacy page
+- Start form error fallback now uses contact email instead of netzeroplatforms.com link
+
+### 3. ✅ SEO Enhancements
+- **Social share image**: Generated `/og.png` (1200x630, 81KB) using headless Chrome
+- **Meta tags**: Added `og:image`, `og:image:width/height`, `twitter:card`, `twitter:image` to all pages
+- **JSON-LD**: Added Organization schema to home page with legal entity, address, company number
+- **Meta descriptions**: Trimmed to <160 chars: partners (344→98), ai-modelling (259→89), technology-ip (253→100), products (254→103), independent-reports (177→102)
+- **Privacy description**: Lengthened from 64 to 143 chars
+
+### 4. ✅ Patent Information
+- Added US Patent 10,435,295 B2 to Technology & IP section
+- Full details: filed 1 Dec 2016, issued 8 Oct 2019, title 'Coupling an electric furnace with a liquid fuel synthesis process', assigned to Net Zero Platforms Europe Ltd
+- UK application NOT mentioned as requested
+
+### 5. ✅ New Validation Page
+- Created `/how-we-validate` page with approved TRL wording and INEL/USBM 1996 test data
+- Includes technology-class evidence from Validation Matrix PDF
+- Features overarching investor statement: "NZP builds on established submerged-arc furnace engineering..."
+- Module scale wording: "The 5 MW and 10 MW module concepts target nominal throughputs of about 35 and 70 ktpa; deliverable throughput is confirmed through validated operation."
+- No whole-system TRL number stated
+
+### 6. ✅ Process Diagrams
+- **`/process-flow.svg`**: End-to-end process (feedstock → conversion → gas cleaning → syngas → products + slag)
+- **`/conversion-core.svg`**: Illustrative submerged-arc furnace schematic with graphite electrodes, arc zone, gas space
+- Both diagrams added to Platform page with appropriate labels and disclaimers
+
+### 7. ✅ Enhanced Solutions Pages
+- Added example configuration section to each solution detail page
+- Included inputs/outputs context and how they tie to process diagram
+- Added cross-links to:
+  - Independent Reports library
+  - How we validate page
+  - Evidence page
+- Module scale wording included in context
+
+### 8. ✅ Enhanced Topic Pages
+- Cross-links added between related content areas
+- Updated validation references to point to new `/how-we-validate` page
+- Process diagrams integrated where appropriate
+
+## Final Status - All Confirmed
+
+✅ **OG image**: Generated final 1200x630 PNG (81KB, verified with `file` command)
+✅ **Contact email**: `info@netzeroplatforms.com` confirmed by owner and updated throughout
+
+## Verification
+
+- ✅ Build passes: `npm run build` successful
+- ✅ 248 routes prerendered with meta tags, OG images, JSON-LD
+- ✅ Sitemap includes new validation page
+- ✅ All meta descriptions within character limits
+- ✅ OG image verified: **1200 x 630 PNG, 81KB**
+- ✅ No generator files in public/ directory
+- ✅ Contact email confirmed and updated everywhere
+- ✅ No `info@nzp.technology` remains in source
+- ✅ No overclaims (10,000°C, carbon-negative, etc.)
+- ✅ No new company names added (Hanjung/KAERI, Toxco, UCC, bp, etc.)
+- ✅ INEL/USBM 1996 test labeled as technology-class test, not NZP performance
+
+## Files Changed
+
+- `src/constants.js` (new, contact email confirmed)
+- `src/ValidationPage.jsx` (new)
+- `public/process-flow.svg` (new)
+- `public/conversion-core.svg` (new)
+- `public/og.png` (new, final 1200x630 PNG)
+- `src/App.jsx` (updated)
+- `src/sections.js` (updated)
+- `src/prerender.jsx` (updated)
+- `scripts/prerender.mjs` (updated)
+- `IMPLEMENTATION-SUMMARY.md` (new, for reference)
+
+## Notes
+
+- Repository is PUBLIC - no confidential information added
+- All wording uses qualified claims per NOTES.md
+- Module scale uses exact approved wording
+- No Economics page touched (PR #4)
+- No Partners page touched (PR #5)
+- Build output: 248 routes prerendered successfully
+- OG image production-ready, no manual steps needed
+- Contact email confirmed: `info@netzeroplatforms.com`
