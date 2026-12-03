@@ -40,7 +40,7 @@ function buildRoutes() {
     routes.push(['/insights/' + a.slug, a.title, a.intro]);
   });
   
-  routes.push(['/knowledge/independent-reports', 'Independent Reports and White Papers', 'Independent research, reports and white papers on waste-to-value conversion and resource recovery.']);
+  routes.push(['/knowledge/independent-reports', 'Independent Reports and White Papers', 'A curated library of third-party and team-authored research on waste conversion, hydrogen and resource recovery. Inclusion is not an endorsement of NZP and does not show NZP performance.']);
   
   libraryData.documents.forEach(d => {
     routes.push([

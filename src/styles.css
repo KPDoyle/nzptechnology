@@ -17,3 +17,23 @@
 @media(min-width:1600px){.hero-plant{mask-size:100% calc(70vw * 765 / 2056)}}
 @media(min-width:641px) and (max-width:980px){.hero-plant{mask-size:100% calc(85vw * 765 / 2056)}}
 @media(max-width:640px){.hero-plant{object-position:center bottom;mask-image:none}}
+
+/* Proof strip */
+.proof-strip {
+  background: var(--light-bg, #f8f9fa);
+  border-top: 1px solid var(--border-color, #e0e0e0);
+  border-bottom: 1px solid var(--border-color, #e0e0e0);
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--text-secondary, #666);
+}
+.proof-strip a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.proof-strip a:hover {
+  border-bottom-color: currentColor;
+}
