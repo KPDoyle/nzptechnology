@@ -17,13 +17,3 @@
 @media(min-width:1600px){.hero-plant{mask-size:100% calc(70vw * 765 / 2056)}}
 @media(min-width:641px) and (max-width:980px){.hero-plant{mask-size:100% calc(85vw * 765 / 2056)}}
 @media(max-width:640px){.hero-plant{object-position:center bottom;mask-image:none}}
-
-/* Concept imagery */
-.concept-image{margin:35px 0;max-width:100%;overflow:hidden}
-.concept-image img{display:block;width:100%;height:auto;border-radius:4px}
-.concept-image figcaption{font-size:11px;color:#6b8290;margin-top:10px;letter-spacing:.04em}
-.hero-caption{position:absolute;bottom:20px;right:30px;font-size:11px;letter-spacing:.04em;color:#354e5d;background:rgba(255,255,255,.8);padding:7px 12px;border-radius:2px}
-.page-concept{margin:40px 0}
-.page-concept img{width:100%;height:auto;display:block;border-radius:4px}
-.page-concept figcaption{font-size:11px;color:#6b8290;margin-top:10px;letter-spacing:.04em}
-@media(max-width:640px){.hero-caption{bottom:15px;right:18px;font-size:10px;padding:6px 10px}.concept-image{margin:28px 0}}
