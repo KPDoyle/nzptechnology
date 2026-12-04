@@ -11,6 +11,27 @@ function slugify(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+
+function mapDocumentType(originalType) {
+  const typeMap = {
+    'Journal article': ['Journal article', 'Academic paper', 'Research paper', 'Peer-reviewed article'],
+    'Government report': ['Government report', 'Government document', 'Technical report (government)', 'White paper (government)'],
+    'Industry report': ['Industry report', 'Technical report', 'White paper', 'Technical paper', 'Case study', 'Commercial white paper'],
+    'Standard / permit': ['Standard', 'Permit', 'Regulation', 'Guideline', 'Code'],
+    'Patent': ['Patent', 'Patent document'],
+    'Presentation': ['Presentation', 'Conference paper', 'Slide deck', 'Conference presentation'],
+    'Case study': ['Case study', 'Project report']
+  };
+  
+  for (const [category, types] of Object.entries(typeMap)) {
+    if (types.some(t => originalType.toLowerCase().includes(t.toLowerCase()))) {
+      return category;
+    }
+  }
+  return 'Other';
+}
+
+
 function PageHero({label, title, description, children}) {
   return (
     <section className="page-hero">
@@ -36,8 +57,7 @@ function LibraryPage({libraryData}) {
   );
 
   const types = useMemo(() => {
-    const allTypes = [...new Set(libraryData.documents.map(d => d.type))];
-    return allTypes.sort();
+    return ['Journal article', 'Government report', 'Industry report', 'Standard / permit', 'Patent', 'Presentation', 'Case study', 'Other'];
   }, [libraryData]);
 
   const years = useMemo(() => {
@@ -54,7 +74,7 @@ function LibraryPage({libraryData}) {
         doc.summary.toLowerCase().includes(searchLower);
       
       const matchesCategory = !categoryFilter || doc.category === categoryFilter;
-      const matchesType = !typeFilter || doc.type === typeFilter;
+      const matchesType = !typeFilter || mapDocumentType(doc.type) === typeFilter;
       const matchesYear = !yearFilter || String(doc.year) === yearFilter;
 
       return matchesSearch && matchesCategory && matchesType && matchesYear;
@@ -78,8 +98,8 @@ function LibraryPage({libraryData}) {
     <>
       <PageHero
         label="Knowledge / Research & reports"
-        title="Independant Reports and White Papers"
-        description="A curated library of independent research, reports and white papers underpinning NZP's approach to waste-to-value conversion, hydrogen production and industrial resource recovery. Third-party copyright is acknowledged throughout."
+        title="Independent Reports and White Papers"
+        description="A curated library of third-party and team-authored research on waste conversion, hydrogen and resource recovery. Inclusion is not an endorsement of NZP and does not show NZP performance. Third-party copyright is acknowledged throughout."
       />
 
       <section className="section container">
@@ -186,7 +206,12 @@ function LibraryPage({libraryData}) {
                       to={`/knowledge/independent-reports/${doc.id.toLowerCase()}-${slugify(doc.title)}`}
                       className="catalogue-card"
                     >
-                      <div className="small-label">{doc.type}</div>
+                      <div style={{display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '8px'}}>
+                        <div className="small-label">{doc.type}</div>
+                        {doc.affiliation === 'nzp-team' && (
+                          <div className="small-label" style={{background: 'var(--cyan)', color: 'white'}}>NZP team-authored</div>
+                        )}
+                      </div>
                       <img 
                         src={`/library/covers/${doc.cover}`}
                         alt={`${doc.title} cover`}
@@ -205,6 +230,11 @@ function LibraryPage({libraryData}) {
                         {doc.organisation} · {doc.yearLabel}
                       </p>
                       <p>{doc.summary}</p>
+                      {doc.relevance && (
+                        <p style={{fontSize: '13px', color: 'var(--muted)', fontStyle: 'italic', marginTop: '8px'}}>
+                          Relevance: {doc.relevance}
+                        </p>
+                      )}
                       <details>
                         <summary>
                           Key findings <ChevronDown size={16} />
