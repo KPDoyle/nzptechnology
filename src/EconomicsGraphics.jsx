@@ -115,7 +115,7 @@ export function WaterfallChart() {
   const data = [
     { label: 'H₂', value: 11.29, type: 'positive', cumulative: 11.29 },
     { label: 'CO', value: 15.92, type: 'positive', cumulative: 27.21 },
-    { label: 'Feedstock', value: 2.11, type: 'positive', cumulative: 29.32 },
+    { label: 'Feedstock', value: 2.11, type: 'positive', cumulative: 29.33 },
     { label: 'Income', value: 29.33, type: 'total', cumulative: 29.33 },
     { label: 'Electricity', value: -7.49, type: 'negative', cumulative: 21.84 },
     { label: 'Other OpEx', value: -6.33, type: 'negative', cumulative: 15.51 },
@@ -127,6 +127,7 @@ export function WaterfallChart() {
   const gap = 30;
   const chartHeight = 300;
   const leftPad = 50;
+  const baseline = 350;
   const chartWidth = data.length * (barWidth + gap) + gap + leftPad;
   
   return (
@@ -137,9 +138,9 @@ export function WaterfallChart() {
       {/* Grid lines */}
       {[0, 10, 20, 30].map(val => (
         <g key={val}>
-          <line x1={leftPad} y1={350 - (val / maxValue) * chartHeight} x2={chartWidth} y2={350 - (val / maxValue) * chartHeight} 
+          <line x1={leftPad} y1={baseline - (val / maxValue) * chartHeight} x2={chartWidth} y2={baseline - (val / maxValue) * chartHeight} 
             stroke={colors.lightGray} strokeWidth="1" strokeDasharray="4"/>
-          <text x={leftPad - 10} y={355 - (val / maxValue) * chartHeight} fontSize="12" fill={colors.gray} textAnchor="end">€{val}m</text>
+          <text x={leftPad - 10} y={baseline - (val / maxValue) * chartHeight + 5} fontSize="12" fill={colors.gray} textAnchor="end">€{val}m</text>
         </g>
       ))}
       
@@ -150,17 +151,17 @@ export function WaterfallChart() {
         
         if (item.type === 'total') {
           barHeight = (Math.abs(item.value) / maxValue) * chartHeight;
-          barY = 350 - barHeight;
+          barY = baseline - barHeight;
           barColor = colors.navy;
         } else if (item.type === 'positive') {
           barHeight = (item.value / maxValue) * chartHeight;
-          const prevCumulative = i > 0 ? data[i-1].cumulative - item.value : 0;
-          barY = 350 - ((prevCumulative + item.value) / maxValue) * chartHeight;
+          const prevCumulative = i > 0 ? data[i-1].cumulative : 0;
+          barY = baseline - ((prevCumulative + item.value) / maxValue) * chartHeight;
           barColor = colors.cyan;
         } else {
           barHeight = (Math.abs(item.value) / maxValue) * chartHeight;
           const prevCumulative = data[i-1].cumulative;
-          barY = 350 - (prevCumulative / maxValue) * chartHeight;
+          barY = baseline - (prevCumulative / maxValue) * chartHeight;
           barColor = '#d32f2f';
         }
         
@@ -170,9 +171,9 @@ export function WaterfallChart() {
             {i < data.length - 1 && item.type !== 'total' && (
               <line 
                 x1={x + barWidth} 
-                y1={350 - (item.cumulative / maxValue) * chartHeight} 
+                y1={baseline - (item.cumulative / maxValue) * chartHeight} 
                 x2={x + barWidth + gap} 
-                y2={350 - (item.cumulative / maxValue) * chartHeight} 
+                y2={baseline - (item.cumulative / maxValue) * chartHeight} 
                 stroke={colors.gray} 
                 strokeWidth="1.5" 
                 strokeDasharray="4"
