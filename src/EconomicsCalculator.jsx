@@ -373,12 +373,10 @@ export function EconomicsCalculator() {
             <span style={{ color: colors.gray }}>Net feedstock treatment</span>
             <strong style={{ color: colors.navy }}>€{fmt(results.feedRev)}m</strong>
           </div>
-          {includeCarbon && (
-            <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-              <span style={{ color: colors.gray }}>Carbon credits</span>
-              <strong style={{ color: colors.navy }}>€{fmt(results.carbonRev)}m</strong>
-            </div>
-          )}
+          <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+            <span style={{ color: colors.gray }}>Potential carbon credits</span>
+            <strong style={{ color: colors.navy }}>€{fmt(results.carbonRev)}m</strong>
+          </div>
           <div style={{
             display: 'flex',
             justifyContent: 'space-between',
@@ -391,6 +389,16 @@ export function EconomicsCalculator() {
           <div style={{ display: 'flex', justifyContent: 'space-between' }}>
             <span style={{ color: colors.gray }}>Other operating costs</span>
             <strong style={{ color: '#d32f2f' }}>-€{fmt(results.otherOpex)}m</strong>
+          </div>
+          <div style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            paddingTop: '10px',
+            marginTop: '8px',
+            borderTop: '2px solid #d5e1e7'
+          }}>
+            <strong style={{ color: colors.navy, fontWeight: 700 }}>Annual EBITDA</strong>
+            <strong style={{ color: results.ebitda >= 0 ? colors.cyan : '#d32f2f', fontWeight: 700 }}>€{fmt(results.ebitda)}m</strong>
           </div>
         </div>
       </div>

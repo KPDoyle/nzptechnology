@@ -7,6 +7,8 @@ import Sparkles from 'lucide-react/dist/esm/icons/sparkles.js';
 import Target from 'lucide-react/dist/esm/icons/target.js';
 import Boxes from 'lucide-react/dist/esm/icons/boxes.js';
 import MoveUpRight from 'lucide-react/dist/esm/icons/move-up-right.js';
+import Zap from 'lucide-react/dist/esm/icons/zap.js';
+import BarChart3 from 'lucide-react/dist/esm/icons/bar-chart-3.js';
 import {EconomicsCalculator} from './EconomicsCalculator.jsx';
 import {ProcessFlowDiagram,RevenueDonut,WaterfallChart,HeatRecoveryChart,ModuleIllustration,KPIBand,CapexBarChart} from './EconomicsGraphics.jsx';
 
@@ -40,11 +42,11 @@ export function Economics({PageHero, CTA}) {
   ];
 
   const characteristics = [
-    ['Revenue-generating feedstock','Waste treatment income plus product revenues'],
-    ['High-value industrial products','H₂, CO and synthesis gas for industry'],
-    ['Integrated energy recovery','Heat reuse reduces operating costs'],
-    ['Modular industrial architecture','Standardised configurations, flexible deployment'],
-    ['Multiple routes to market','Industrial gases, chemicals, fuels or power']
+    ['Revenue-generating feedstock','Waste treatment income plus product revenues', DollarSign],
+    ['High-value industrial products','H₂, CO and synthesis gas for industry', Sparkles],
+    ['Integrated energy recovery','Heat reuse reduces operating costs', Zap],
+    ['Modular industrial architecture','Standardised configurations, flexible deployment', Boxes],
+    ['Multiple routes to market','Industrial gases, chemicals, fuels or power', BarChart3]
   ];
 
   return <>
@@ -324,8 +326,9 @@ export function Economics({PageHero, CTA}) {
       {/* Five characteristics */}
       <div style={{marginBottom:'70px'}}>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit, minmax(200px, 1fr))',gap:'16px'}}>
-          {characteristics.map(([title,desc],i)=>(
+          {characteristics.map(([title,desc,Icon],i)=>(
             <div key={i} style={{padding:'20px',border:'1px solid #d5e1e7',background:'#f9fafb',borderRadius:'4px'}}>
+              <Icon size={24} strokeWidth={1.5} color={colors.cyan} style={{marginBottom:'12px'}}/>
               <h4 style={{fontSize:'15px',fontWeight:600,color:colors.navy,marginBottom:'8px'}}>{title}</h4>
               <p style={{fontSize:'13px',color:colors.gray,lineHeight:'1.5'}}>{desc}</p>
             </div>
