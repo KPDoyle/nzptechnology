@@ -21,7 +21,7 @@ function buildRoutes() {
     routes.push(['/' + s.slug, s.label, s.description]);
   });
   
-  routes.push(['/', 'Waste-to-Value projects: syngas, hydrogen and power from residual waste | Net Zero Platforms', 'NZP develops modular Waste-to-Value projects that turn qualified residual waste into syngas, hydrogen, CO and useful energy, built around your feedstock, site and nearby demand.']);
+  routes.push(['/', 'Reimagining waste. Creating industrial value.', 'Reimagining residual waste through ultra-high temperature plasma technology, local resource recovery and pathways to useful energy and industrial molecules.']);
   routes.push(['/solutions', 'Solutions | Net Zero Platforms', 'Start from what you need: waste, energy, molecules or a site. Explore waste recovery, local power and heat, hydrogen, CO, fuels, chemicals and industrial cluster projects.']);
   
   solutions.forEach(s => {
