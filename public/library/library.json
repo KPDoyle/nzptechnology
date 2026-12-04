@@ -77,7 +77,8 @@
       "pdfFile": null,
       "cover": "D001.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D002",
@@ -100,7 +101,8 @@
           "caption": "Plastic Atlas Asia Edition cover. (CC BY 4.0)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D006",
@@ -118,7 +120,8 @@
       "pdfFile": null,
       "cover": "D006.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D007",
@@ -141,7 +144,8 @@
           "caption": "US DOE FECM Strategic Vision cover. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D008",
@@ -159,7 +163,8 @@
       "pdfFile": null,
       "cover": "D008.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D011",
@@ -177,7 +182,8 @@
       "pdfFile": null,
       "cover": "D011.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D012",
@@ -195,7 +201,8 @@
       "pdfFile": null,
       "cover": "D012.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D014",
@@ -213,7 +220,8 @@
       "pdfFile": "d014-clean-cities-alternative-fuel-price-report-october-2020.pdf",
       "cover": "D014.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D015",
@@ -231,7 +239,8 @@
       "pdfFile": null,
       "cover": "D015.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D017",
@@ -249,7 +258,8 @@
       "pdfFile": "d017-application-of-fischer-tropsch-synthesis-in-biomass-to-liquid-conversi.pdf",
       "cover": "D017.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D019",
@@ -267,7 +277,8 @@
       "pdfFile": null,
       "cover": "D019.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D020",
@@ -285,7 +296,8 @@
       "pdfFile": null,
       "cover": "D020.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D022",
@@ -303,7 +315,8 @@
       "pdfFile": "d022-benchmarking-biomass-gasification-technologies-for-fuels-chemicals-and.pdf",
       "cover": "D022.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D023",
@@ -321,7 +334,8 @@
       "pdfFile": "d023-benchmarking-biofuels-a-comparison-of-technical-economic-and-environme.pdf",
       "cover": "D023.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D024",
@@ -344,7 +358,8 @@
           "caption": "US DOE BETO workshop slide: US sustainable aviation fuel production forecast. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D025",
@@ -362,7 +377,8 @@
       "pdfFile": "d025-sustainable-aviation-fuel-review-of-technical-pathways.pdf",
       "cover": "D025.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D026",
@@ -380,7 +396,8 @@
       "pdfFile": "d026-u-s-billion-ton-update-biomass-supply-for-a-bioenergy-and-bioproducts.pdf",
       "cover": "D026.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D027",
@@ -398,7 +415,8 @@
       "pdfFile": null,
       "cover": "D027.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D028",
@@ -416,7 +434,8 @@
       "pdfFile": null,
       "cover": "D028.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D029",
@@ -434,7 +453,8 @@
       "pdfFile": "d029-design-of-sustainable-biofuel-processes-and-supply-chains-challenges-a.pdf",
       "cover": "D029.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D030",
@@ -452,7 +472,8 @@
       "pdfFile": "d030-optimum-equivalence-ratio-of-biomass-gasification-process-based-on-the.pdf",
       "cover": "D030.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D031",
@@ -470,7 +491,8 @@
       "pdfFile": null,
       "cover": "D031.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D032",
@@ -488,7 +510,8 @@
       "pdfFile": "d032-a-techno-economic-study-of-a-biomass-gasification-plant-for-the-produc.pdf",
       "cover": "D032.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D033",
@@ -506,7 +529,8 @@
       "pdfFile": null,
       "cover": "D033.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D034",
@@ -529,7 +553,8 @@
           "caption": "NREL: simplified block flow diagram of thermochemical ethanol via indirect gasification. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D035",
@@ -547,7 +572,8 @@
       "pdfFile": null,
       "cover": "D035.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D036",
@@ -565,7 +591,8 @@
       "pdfFile": null,
       "cover": "D036.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D037",
@@ -583,7 +610,8 @@
       "pdfFile": null,
       "cover": "D037.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D038",
@@ -601,7 +629,8 @@
       "pdfFile": null,
       "cover": "D038.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D040",
@@ -619,7 +648,8 @@
       "pdfFile": null,
       "cover": "D040.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D041",
@@ -637,7 +667,8 @@
       "pdfFile": "d041-co2-capture-and-storage-in-coal-gasification-projects.pdf",
       "cover": "D041.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D042",
@@ -655,7 +686,8 @@
       "pdfFile": "d042-implementing-hb-425-study-feasibility-of-intermountain-power-plant-ipp.pdf",
       "cover": "D042.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D043",
@@ -673,7 +705,8 @@
       "pdfFile": null,
       "cover": "D043.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D044",
@@ -691,7 +724,8 @@
       "pdfFile": null,
       "cover": "D044.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D045",
@@ -714,7 +748,8 @@
           "caption": "NETL handbook: comparison of moving-bed gasifier and combustion/gasification products. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D046",
@@ -732,7 +767,8 @@
       "pdfFile": "d046-biomass-as-feedstock-for-a-bioenergy-and-bioproducts-industry-the-tech.pdf",
       "cover": "D046.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D047",
@@ -755,7 +791,8 @@
           "caption": "NETL: overview of gasification energy systems options diagram. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D048",
@@ -773,7 +810,8 @@
       "pdfFile": "d048-preliminary-results-from-electric-arc-furnace-off-gas-enthalpy-modelin.pdf",
       "cover": "D048.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D049",
@@ -791,7 +829,8 @@
       "pdfFile": null,
       "cover": "D049.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D050",
@@ -809,7 +848,8 @@
       "pdfFile": null,
       "cover": "D050.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D052",
@@ -827,7 +867,8 @@
       "pdfFile": null,
       "cover": "D052.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D053",
@@ -845,7 +886,8 @@
       "pdfFile": null,
       "cover": "D053.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D054",
@@ -863,7 +905,8 @@
       "pdfFile": "d054-design-and-performance-evaluation-of-integrating-the-waste-heat-recove.pdf",
       "cover": "D054.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D056",
@@ -881,7 +924,8 @@
       "pdfFile": null,
       "cover": "D056.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D057",
@@ -899,7 +943,8 @@
       "pdfFile": null,
       "cover": "D057.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D058",
@@ -917,7 +962,8 @@
       "pdfFile": "d058-integrating-biomass-gasification-with-electric-arc-furnace-steelmaking.pdf",
       "cover": "D058.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D059",
@@ -935,7 +981,8 @@
       "pdfFile": "d059-our-actions-for-a-resource-efficient-future-following-up-g7-progress-o.pdf",
       "cover": "D059.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D060",
@@ -953,7 +1000,8 @@
       "pdfFile": null,
       "cover": "D060.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D061",
@@ -976,7 +1024,8 @@
           "caption": "NETL Guidelines/Handbook for the Design of Modular Gasification Systems (2022) cover. (US government)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D062",
@@ -994,7 +1043,8 @@
       "pdfFile": "d062-performance-assessment-of-the-co-gasification-for-sustainable-manageme.pdf",
       "cover": "D062.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D063",
@@ -1017,7 +1067,8 @@
           "caption": "Breault (NETL, MDPI open access): gasification process flow diagrams. (MDPI open access (CC BY))"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D064",
@@ -1035,7 +1086,8 @@
       "pdfFile": "d064-hot-gas-conditioning-recent-progress-with-larger-scale-biomass-gasific.pdf",
       "cover": "D064.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D065",
@@ -1053,7 +1105,8 @@
       "pdfFile": "d065-how-green-are-the-national-hydrogen-strategies.pdf",
       "cover": "D065.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D066",
@@ -1071,7 +1124,8 @@
       "pdfFile": null,
       "cover": "D066.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D067",
@@ -1089,7 +1143,8 @@
       "pdfFile": null,
       "cover": "D067.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D068",
@@ -1107,7 +1162,8 @@
       "pdfFile": "d068-hydrogen-production-cost-estimate-using-biomass-gasification-independe.pdf",
       "cover": "D068.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D069",
@@ -1125,7 +1181,8 @@
       "pdfFile": "d069-green-hydrogen-opportunities-in-selected-industrial-processes-workshop.pdf",
       "cover": "D069.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D070",
@@ -1148,7 +1205,8 @@
           "caption": "Compact Syngas Solutions MicroH2-Hub plant layout and benefits. (UK govt-funded public report)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D071",
@@ -1166,7 +1224,8 @@
       "pdfFile": null,
       "cover": "D071.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D072",
@@ -1184,7 +1243,8 @@
       "pdfFile": null,
       "cover": "D072.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D073",
@@ -1207,7 +1267,8 @@
           "caption": "InEnTec S4 Energy Columbia Ridge facility, Oregon (plasma enhanced melter). (US EPA archive; company photo)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D074",
@@ -1225,7 +1286,8 @@
       "pdfFile": "d074-integrating-co2-utilisation-and-biomass-gasification-with-steel-making.pdf",
       "cover": "D074.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D075",
@@ -1243,7 +1305,8 @@
       "pdfFile": null,
       "cover": "D075.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D076",
@@ -1261,7 +1324,8 @@
       "pdfFile": null,
       "cover": "D076.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D077",
@@ -1279,7 +1343,8 @@
       "pdfFile": null,
       "cover": "D077.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D078",
@@ -1297,7 +1362,8 @@
       "pdfFile": null,
       "cover": "D078.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D079",
@@ -1315,7 +1381,8 @@
       "pdfFile": null,
       "cover": "D079.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D080",
@@ -1333,7 +1400,8 @@
       "pdfFile": null,
       "cover": "D080.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D081",
@@ -1351,7 +1419,8 @@
       "pdfFile": null,
       "cover": "D081.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D082",
@@ -1369,7 +1438,8 @@
       "pdfFile": null,
       "cover": "D082.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D085",
@@ -1387,7 +1457,8 @@
       "pdfFile": null,
       "cover": "D085.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D086",
@@ -1405,7 +1476,8 @@
       "pdfFile": null,
       "cover": "D086.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D088",
@@ -1423,7 +1495,8 @@
       "pdfFile": "d088-iea-bioenergy-task-33-thermal-gasification-of-biomass-task-meeting-min.pdf",
       "cover": "D088.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D089",
@@ -1441,7 +1514,8 @@
       "pdfFile": "d089-the-uk-low-carbon-industrial-strategy.pdf",
       "cover": "D089.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D092",
@@ -1459,7 +1533,8 @@
       "pdfFile": null,
       "cover": "D092.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D093",
@@ -1477,7 +1552,8 @@
       "pdfFile": null,
       "cover": "D093.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D094",
@@ -1495,7 +1571,8 @@
       "pdfFile": null,
       "cover": "D094.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D095",
@@ -1513,7 +1590,8 @@
       "pdfFile": null,
       "cover": "D095.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D096",
@@ -1531,7 +1609,8 @@
       "pdfFile": null,
       "cover": "D096.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D097",
@@ -1549,7 +1628,8 @@
       "pdfFile": null,
       "cover": "D097.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D098",
@@ -1567,7 +1647,8 @@
       "pdfFile": "d098-eu-biomass-use-in-a-net-zero-economy-a-course-correction-for-eu-biomas.pdf",
       "cover": "D098.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D099",
@@ -1585,7 +1666,8 @@
       "pdfFile": null,
       "cover": "D099.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D100",
@@ -1603,7 +1685,8 @@
       "pdfFile": null,
       "cover": "D100.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D101",
@@ -1621,7 +1704,8 @@
       "pdfFile": null,
       "cover": "D101.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D102",
@@ -1639,7 +1723,8 @@
       "pdfFile": null,
       "cover": "D102.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D106",
@@ -1657,7 +1742,8 @@
       "pdfFile": null,
       "cover": "D106.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D107",
@@ -1675,7 +1761,8 @@
       "pdfFile": "d107-biomass-gasification-technology-assessment-consolidated-report.pdf",
       "cover": "D107.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D108",
@@ -1693,7 +1780,8 @@
       "pdfFile": null,
       "cover": "D108.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D109",
@@ -1711,7 +1799,8 @@
       "pdfFile": null,
       "cover": "D109.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D110",
@@ -1729,7 +1818,8 @@
       "pdfFile": null,
       "cover": "D110.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D111",
@@ -1747,7 +1837,8 @@
       "pdfFile": null,
       "cover": "D111.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D112",
@@ -1765,7 +1856,8 @@
       "pdfFile": "d112-plasma-gasification-of-municipal-solid-waste-book-chapter.pdf",
       "cover": "D112.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D113",
@@ -1783,7 +1875,8 @@
       "pdfFile": null,
       "cover": "D113.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D115",
@@ -1801,7 +1894,8 @@
       "pdfFile": null,
       "cover": "D115.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D116",
@@ -1819,7 +1913,8 @@
       "pdfFile": null,
       "cover": "D116.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D117",
@@ -1837,7 +1932,8 @@
       "pdfFile": null,
       "cover": "D117.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D118",
@@ -1855,7 +1951,8 @@
       "pdfFile": "d118-thermal-plasma-gasification-of-organic-waste-stream-coupled-with-co2-s.pdf",
       "cover": "D118.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D119",
@@ -1873,7 +1970,8 @@
       "pdfFile": null,
       "cover": "D119.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D120",
@@ -1891,7 +1989,8 @@
       "pdfFile": "d120-thermochemical-equilibrium-modelling-of-plasma-gasification-of-municip.pdf",
       "cover": "D120.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D121",
@@ -1909,7 +2008,8 @@
       "pdfFile": null,
       "cover": "D121.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D122",
@@ -1927,7 +2027,8 @@
       "pdfFile": null,
       "cover": "D122.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D123",
@@ -1945,7 +2046,8 @@
       "pdfFile": null,
       "cover": "D123.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D124",
@@ -1963,7 +2065,8 @@
       "pdfFile": null,
       "cover": "D124.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D125",
@@ -1981,7 +2084,8 @@
       "pdfFile": "d125-syngas-from-steel-mill-gases-to-methanol.pdf",
       "cover": "D125.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D127",
@@ -1999,7 +2103,8 @@
       "pdfFile": null,
       "cover": "D127.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D128",
@@ -2017,7 +2122,8 @@
       "pdfFile": null,
       "cover": "D128.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D129",
@@ -2040,7 +2146,8 @@
           "caption": "MDPI review: schematic of hydrogen production via partial oxidation/gasification. (MDPI open access (CC BY))"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D130",
@@ -2058,7 +2165,8 @@
       "pdfFile": null,
       "cover": "D130.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D131",
@@ -2076,7 +2184,8 @@
       "pdfFile": null,
       "cover": "D131.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D132",
@@ -2094,7 +2203,8 @@
       "pdfFile": null,
       "cover": "D132.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D133",
@@ -2112,7 +2222,8 @@
       "pdfFile": "d133-thermal-plasma-gasification-of-municipal-solid-waste-msw-intechopen.pdf",
       "cover": "D133.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D135",
@@ -2130,7 +2241,8 @@
       "pdfFile": null,
       "cover": "D135.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D136",
@@ -2165,7 +2277,8 @@
           "caption": "World Bank What a Waste 2.0: global waste treatment and disposal. (CC BY 3.0 IGO (attribute World Bank))"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D138",
@@ -2183,7 +2296,8 @@
       "pdfFile": null,
       "cover": "D138.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D139",
@@ -2201,7 +2315,8 @@
       "pdfFile": "d139-an-analysis-of-waste-biomass-gasification-producing-hydrogen-rich-syng.pdf",
       "cover": "D139.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D140",
@@ -2219,7 +2334,8 @@
       "pdfFile": null,
       "cover": "D140.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D141",
@@ -2237,7 +2353,8 @@
       "pdfFile": "d141-techno-economic-and-lifecycle-ghg-assessments-of-h2-production-from-co.pdf",
       "cover": "D141.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D142",
@@ -2260,7 +2377,8 @@
           "caption": "University of Utah/IEA Bioenergy Task 33: biomass gasification activity worldwide maps. (US DOE workshop slide)"
         }
       ],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D143",
@@ -2278,7 +2396,8 @@
       "pdfFile": "d143-commercial-scale-coal-gasification-lessons-learned-and-r-d-needs.pdf",
       "cover": "D143.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D144",
@@ -2296,7 +2415,8 @@
       "pdfFile": "d144-carbon-monoxide-low-temperature-electrolysis-conversion-pathway.pdf",
       "cover": "D144.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D145",
@@ -2314,7 +2434,8 @@
       "pdfFile": "d145-cc-metals-and-alloys-title-v-air-permit-v-23-022-executive-summary.pdf",
       "cover": "D145.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Regulatory context"
     },
     {
       "id": "D146",
@@ -2332,7 +2453,8 @@
       "pdfFile": "d146-cc-metals-and-alloys-final-air-quality-permit-v-23-022-2-aug-2024.pdf",
       "cover": "D146.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Regulatory context"
     },
     {
       "id": "D147",
@@ -2350,7 +2472,8 @@
       "pdfFile": "d147-cc-metals-and-alloys-statement-of-basis-summary-march-2024.pdf",
       "cover": "D147.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Regulatory context"
     },
     {
       "id": "D148",
@@ -2368,7 +2491,8 @@
       "pdfFile": null,
       "cover": "D148.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D150",
@@ -2386,7 +2510,8 @@
       "pdfFile": null,
       "cover": "D150.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D151",
@@ -2404,7 +2529,8 @@
       "pdfFile": null,
       "cover": "D151.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D152",
@@ -2422,7 +2548,8 @@
       "pdfFile": "d152-destruction-technologies-for-polychlorinated-biphenyls-pcbs.pdf",
       "cover": "D152.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D153",
@@ -2440,7 +2567,8 @@
       "pdfFile": null,
       "cover": "D153.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D154",
@@ -2458,7 +2586,8 @@
       "pdfFile": null,
       "cover": "D154.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D155",
@@ -2476,7 +2605,8 @@
       "pdfFile": "d155-emerging-gasification-technologies-for-waste-and-biomass.pdf",
       "cover": "D155.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D156",
@@ -2494,7 +2624,8 @@
       "pdfFile": "d156-energy-use-and-carbon-dioxide-emissions-in-the-steel-sector-in-key-dev.pdf",
       "cover": "D156.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D159",
@@ -2512,7 +2643,8 @@
       "pdfFile": "d159-felman-production-inc-title-v-renewal-application-permit-r30-05300004.pdf",
       "cover": "D159.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Regulatory context"
     },
     {
       "id": "D161",
@@ -2530,7 +2662,8 @@
       "pdfFile": null,
       "cover": "D161.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D162",
@@ -2548,7 +2681,8 @@
       "pdfFile": null,
       "cover": "D162.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D163",
@@ -2566,7 +2700,8 @@
       "pdfFile": null,
       "cover": "D163.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D165",
@@ -2584,7 +2719,8 @@
       "pdfFile": null,
       "cover": "D165.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D166",
@@ -2602,7 +2738,8 @@
       "pdfFile": null,
       "cover": "D166.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D168",
@@ -2620,7 +2757,8 @@
       "pdfFile": null,
       "cover": "D168.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D169",
@@ -2638,7 +2776,8 @@
       "pdfFile": "d169-american-clean-hydrogen-a-tremendous-export-opportunity.pdf",
       "cover": "D169.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D170",
@@ -2656,7 +2795,8 @@
       "pdfFile": null,
       "cover": "D170.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D171",
@@ -2674,7 +2814,8 @@
       "pdfFile": "d171-hydrogen-analytical-annex.pdf",
       "cover": "D171.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D172",
@@ -2692,7 +2833,8 @@
       "pdfFile": "d172-impacts-of-green-hydrogen-for-steel-ammonia-and-long-distance-transpor.pdf",
       "cover": "D172.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D173",
@@ -2710,7 +2852,8 @@
       "pdfFile": null,
       "cover": "D173.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D174",
@@ -2728,7 +2871,8 @@
       "pdfFile": null,
       "cover": "D174.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D175",
@@ -2746,7 +2890,8 @@
       "pdfFile": null,
       "cover": "D175.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D176",
@@ -2764,7 +2909,8 @@
       "pdfFile": "d176-green-hydrogen-cost-reduction-scaling-up-electrolysers-to-meet-the-1-5.pdf",
       "cover": "D176.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D177",
@@ -2782,7 +2928,8 @@
       "pdfFile": null,
       "cover": "D177.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D179",
@@ -2800,7 +2947,8 @@
       "pdfFile": null,
       "cover": "D179.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D180",
@@ -2818,7 +2966,8 @@
       "pdfFile": "d180-levelised-cost-of-hydrogen-calculator.pdf",
       "cover": "D180.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D181",
@@ -2836,7 +2985,8 @@
       "pdfFile": null,
       "cover": "D181.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D182",
@@ -2854,7 +3004,8 @@
       "pdfFile": "d182-methanol-low-temperature-electrolysis-conversion-pathway.pdf",
       "cover": "D182.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D183",
@@ -2872,7 +3023,8 @@
       "pdfFile": "d183-modelling-of-an-integrated-plasma-gasification-combined-cycle-power-pl.pdf",
       "cover": "D183.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D184",
@@ -2890,7 +3042,8 @@
       "pdfFile": null,
       "cover": "D184.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D186",
@@ -2908,7 +3061,8 @@
       "pdfFile": null,
       "cover": "D186.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D195",
@@ -2935,7 +3089,8 @@
           "caption": "Fig. 2 of US 10,435,295 B2: arrangement of the furnace, gas cleanup and Fischer-Tropsch liquid-fuel synthesis. (public patent record)"
         }
       ],
-      "affiliation": "nzp-team"
+      "affiliation": "nzp-team",
+      "relevance": "NZP team-authored record"
     },
     {
       "id": "D196",
@@ -2953,7 +3108,8 @@
       "pdfFile": "d196-incineration-of-municipal-solid-waste-waste-technology-brief.pdf",
       "cover": "D196.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D198",
@@ -2971,7 +3127,8 @@
       "pdfFile": "d198-woody-biomass-gasification-technology-in-california.pdf",
       "cover": "D198.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D199",
@@ -2989,7 +3146,8 @@
       "pdfFile": null,
       "cover": "D199.webp",
       "figures": [],
-      "affiliation": "nzp-team"
+      "affiliation": "nzp-team",
+      "relevance": "NZP team-authored record"
     },
     {
       "id": "D200",
@@ -3007,7 +3165,8 @@
       "pdfFile": null,
       "cover": "D200.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D201",
@@ -3025,7 +3184,8 @@
       "pdfFile": null,
       "cover": "D201.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D202",
@@ -3043,7 +3203,8 @@
       "pdfFile": null,
       "cover": "D202.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D203",
@@ -3061,7 +3222,8 @@
       "pdfFile": null,
       "cover": "D203.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D204",
@@ -3079,7 +3241,8 @@
       "pdfFile": null,
       "cover": "D204.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D205",
@@ -3097,7 +3260,8 @@
       "pdfFile": null,
       "cover": "D205.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D206",
@@ -3115,7 +3279,8 @@
       "pdfFile": null,
       "cover": "D206.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D207",
@@ -3133,7 +3298,8 @@
       "pdfFile": null,
       "cover": "D207.webp",
       "figures": [],
-      "affiliation": "nzp-team"
+      "affiliation": "nzp-team",
+      "relevance": "NZP team-authored record"
     },
     {
       "id": "D208",
@@ -3151,7 +3317,8 @@
       "pdfFile": null,
       "cover": "D208.webp",
       "figures": [],
-      "affiliation": "nzp-team"
+      "affiliation": "nzp-team",
+      "relevance": "NZP team-authored record"
     },
     {
       "id": "D209",
@@ -3169,7 +3336,8 @@
       "pdfFile": null,
       "cover": "D209.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D210",
@@ -3187,7 +3355,8 @@
       "pdfFile": null,
       "cover": "D210.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D211",
@@ -3205,7 +3374,8 @@
       "pdfFile": null,
       "cover": "D211.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D213",
@@ -3223,7 +3393,8 @@
       "pdfFile": null,
       "cover": "D213.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D214",
@@ -3241,7 +3412,8 @@
       "pdfFile": null,
       "cover": "D214.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D216",
@@ -3259,7 +3431,8 @@
       "pdfFile": "d216-sustainable-forest-biomass-a-review-of-current-residue-harvesting-guid.pdf",
       "cover": "D216.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Market or policy context"
     },
     {
       "id": "D217",
@@ -3277,7 +3450,8 @@
       "pdfFile": null,
       "cover": "D217.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D218",
@@ -3295,7 +3469,8 @@
       "pdfFile": null,
       "cover": "D218.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D219",
@@ -3313,7 +3488,8 @@
       "pdfFile": null,
       "cover": "D219.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D220",
@@ -3331,7 +3507,8 @@
       "pdfFile": null,
       "cover": "D220.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D221",
@@ -3349,7 +3526,8 @@
       "pdfFile": null,
       "cover": "D221.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D222",
@@ -3367,7 +3545,8 @@
       "pdfFile": null,
       "cover": "D222.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D223",
@@ -3385,7 +3564,8 @@
       "pdfFile": null,
       "cover": "D223.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D224",
@@ -3403,7 +3583,8 @@
       "pdfFile": null,
       "cover": "D224.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D225",
@@ -3421,7 +3602,8 @@
       "pdfFile": null,
       "cover": "D225.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D226",
@@ -3439,7 +3621,8 @@
       "pdfFile": null,
       "cover": "D226.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D227",
@@ -3457,7 +3640,8 @@
       "pdfFile": null,
       "cover": "D227.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D228",
@@ -3475,7 +3659,8 @@
       "pdfFile": null,
       "cover": "D228.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D229",
@@ -3493,7 +3678,8 @@
       "pdfFile": null,
       "cover": "D229.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D230",
@@ -3511,7 +3697,8 @@
       "pdfFile": null,
       "cover": "D230.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D231",
@@ -3529,7 +3716,8 @@
       "pdfFile": null,
       "cover": "D231.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D232",
@@ -3547,7 +3735,8 @@
       "pdfFile": null,
       "cover": "D232.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D233",
@@ -3565,7 +3754,8 @@
       "pdfFile": null,
       "cover": "D233.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D234",
@@ -3583,7 +3773,8 @@
       "pdfFile": null,
       "cover": "D234.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D235",
@@ -3601,7 +3792,8 @@
       "pdfFile": null,
       "cover": "D235.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D236",
@@ -3619,7 +3811,8 @@
       "pdfFile": null,
       "cover": "D236.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D237",
@@ -3637,7 +3830,8 @@
       "pdfFile": null,
       "cover": "D237.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D238",
@@ -3655,7 +3849,8 @@
       "pdfFile": null,
       "cover": "D238.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D239",
@@ -3673,7 +3868,8 @@
       "pdfFile": null,
       "cover": "D239.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D240",
@@ -3691,7 +3887,8 @@
       "pdfFile": null,
       "cover": "D240.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D241",
@@ -3709,7 +3906,8 @@
       "pdfFile": null,
       "cover": "D241.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D242",
@@ -3727,7 +3925,8 @@
       "pdfFile": "d242-a-comparison-of-energy-recovery-from-msw-through-plasma-gasification-a.pdf",
       "cover": "D242.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D243",
@@ -3745,7 +3944,8 @@
       "pdfFile": null,
       "cover": "D243.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D244",
@@ -3763,7 +3963,8 @@
       "pdfFile": null,
       "cover": "D244.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D245",
@@ -3781,7 +3982,8 @@
       "pdfFile": null,
       "cover": "D245.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D246",
@@ -3799,7 +4001,8 @@
       "pdfFile": null,
       "cover": "D246.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D247",
@@ -3817,7 +4020,8 @@
       "pdfFile": "d247-energy-generation-from-municipal-solid-waste-by-innovative-technologie.pdf",
       "cover": "D247.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D248",
@@ -3835,7 +4039,8 @@
       "pdfFile": null,
       "cover": "D248.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D249",
@@ -3853,7 +4058,8 @@
       "pdfFile": null,
       "cover": "D249.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D250",
@@ -3871,7 +4077,8 @@
       "pdfFile": null,
       "cover": "D250.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D251",
@@ -3889,7 +4096,8 @@
       "pdfFile": null,
       "cover": "D251.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D252",
@@ -3907,7 +4115,8 @@
       "pdfFile": null,
       "cover": "D252.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class context"
     },
     {
       "id": "D253",
@@ -3925,7 +4134,8 @@
       "pdfFile": null,
       "cover": "D253.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D254",
@@ -3943,7 +4153,8 @@
       "pdfFile": null,
       "cover": "D254.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D255",
@@ -3961,7 +4172,8 @@
       "pdfFile": null,
       "cover": "D255.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D256",
@@ -3979,7 +4191,8 @@
       "pdfFile": null,
       "cover": "D256.webp",
       "figures": [],
-      "affiliation": "nzp-team"
+      "affiliation": "nzp-team",
+      "relevance": "NZP team-authored record"
     },
     {
       "id": "D257",
@@ -3997,7 +4210,8 @@
       "pdfFile": "d257-value-assessment-of-decontamination-technologies-for-the-treatment-of.pdf",
       "cover": "D257.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D258",
@@ -4015,7 +4229,8 @@
       "pdfFile": null,
       "cover": "D258.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D260",
@@ -4033,7 +4248,8 @@
       "pdfFile": "d260-pcb-elimination-part-ii-established-technologies.pdf",
       "cover": "D260.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     },
     {
       "id": "D261",
@@ -4051,7 +4267,8 @@
       "pdfFile": "d261-us-government-vitrification-demonstration-projects-soil-sludge-and-sed.pdf",
       "cover": "D261.webp",
       "figures": [],
-      "affiliation": "third-party"
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context"
     }
   ]
 }
