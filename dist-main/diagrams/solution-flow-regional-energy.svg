@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" role="img" aria-labelledby="solution-flow-regional-energy-t solution-flow-regional-energy-d" font-family="Inter, Arial, sans-serif">
+<title id="solution-flow-regional-energy-t">Regional energy &amp; resources: from feedstock to potential outputs</title>
+<desc id="solution-flow-regional-energy-d">Input-to-output diagram for Regional energy &amp; resources. Feedstocks to screen: Qualified regional residuals; Agricultural and biogenic residues; Qualified commercial material. Process: Conversion core; Gas clean-up and conditioning. Potential outputs: Local power and heat; Industrial molecules where demand exists; Potential recovered materials. Illustrative; configured around feedstock, site and demand for each project.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#009ac0"/></marker></defs>
+<text x="20" y="30" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">REGIONAL ENERGY &amp; RESOURCES · ILLUSTRATIVE FLOW</text>
+<rect x="20" y="56" width="300" height="330" rx="6" fill="#f1f6f8" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="40" y="88" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">FEEDSTOCKS TO SCREEN</text>
+<rect x="34" y="125.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="163.0" font-size="15" font-weight="500" fill="#073d58">Qualified regional residuals</text>
+<rect x="34" y="203.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="231.5" font-size="15" font-weight="500" fill="#073d58">Agricultural and biogenic</text>
+<text x="50" y="250.5" font-size="15" font-weight="500" fill="#073d58">residues</text>
+<rect x="34" y="281.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="319.0" font-size="15" font-weight="500" fill="#073d58">Qualified commercial material</text>
+<rect x="780" y="56" width="300" height="330" rx="6" fill="#f1f6f8" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="800" y="88" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">POTENTIAL OUTPUTS</text>
+<rect x="794" y="125.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="163.0" font-size="15" font-weight="500" fill="#073d58">Local power and heat</text>
+<rect x="794" y="203.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="231.5" font-size="15" font-weight="500" fill="#073d58">Industrial molecules where</text>
+<text x="810" y="250.5" font-size="15" font-weight="500" fill="#073d58">demand exists</text>
+<rect x="794" y="281.0" width="272" height="66" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="319.0" font-size="15" font-weight="500" fill="#073d58">Potential recovered materials</text>
+<path d="M322 158.0 L392 158.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M707 284.0 L776 284.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="395" y="110.0" width="310" height="96" rx="6" fill="#fff" stroke="#073d58" stroke-width="2"/>
+<text x="550.0" y="146.0" font-size="17" font-weight="600" fill="#073d58" text-anchor="middle">Conversion core</text>
+<text x="550.0" y="165.0" font-size="14" fill="#58707c" text-anchor="middle">Graphite-electrode submerged-arc</text>
+<text x="550.0" y="183.0" font-size="14" fill="#58707c" text-anchor="middle">furnace</text>
+<path d="M550.0 208.0 L550.0 233.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="395" y="236.0" width="310" height="96" rx="6" fill="#fff" stroke="#073d58" stroke-width="2"/>
+<text x="550.0" y="281.0" font-size="17" font-weight="600" fill="#073d58" text-anchor="middle">Gas clean-up and conditioning</text>
+<text x="550.0" y="303.0" font-size="14" fill="#58707c" text-anchor="middle">Raw syngas prepared for its use</text>
+<text x="20" y="424" font-size="14.5" font-weight="500" fill="#14394a">Any power export is net of the plant’s own electricity use and is project-specific.</text>
+<text x="20" y="448" font-size="14" fill="#58707c">Illustrative. Each project is configured around qualified feedstock, a suitable site and nearby demand.</text>
+</svg>

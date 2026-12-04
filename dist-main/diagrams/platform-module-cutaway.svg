@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 650" width="1180" height="650" role="img" aria-labelledby="platform-module-cutaway-t platform-module-cutaway-d" font-family="Inter, Arial, sans-serif">
+<title id="platform-module-cutaway-t">Schematic of an NZP conversion module</title>
+<desc id="platform-module-cutaway-d">Schematic cut-away of a module using ultra-high temperature plasma technology. Prepared feedstock enters through a feed system into a graphite-electrode submerged-arc furnace. Raw syngas leaves through a gas off-take to quench and gas clean-up, and conditioned syngas continues to output modules. Vitrified slag leaves through a slag tap. Illustrative concept only.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#009ac0"/></marker></defs>
+<text x="20" y="30" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">ULTRA-HIGH TEMPERATURE PLASMA TECHNOLOGY · SCHEMATIC</text>
+<path d="M555 210 V185 H730" fill="none" stroke="#073d58" stroke-width="12" stroke-linejoin="round"/>
+<path d="M555 210 V185 H730" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M330 250 L370 205 H540 L580 250 V500 Q580 508 572 508 H338 Q330 508 330 500 Z" fill="#f1f6f8" stroke="#073d58" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M346 264 L380 222 H530 L564 264 V486 H346 Z" fill="#fff" stroke="#a9bfca" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M346 430 H564 V486 H346 Z" fill="#6ed8e8" fill-opacity=".55"/>
+<path d="M346 430 Q390 423 455.0 430 T564 430" fill="none" stroke="#009ac0" stroke-width="2.5"/>
+<rect x="372" y="150" width="26" height="300" rx="3" fill="#073d58"/>
+<rect x="368" y="138" width="34" height="18" rx="3" fill="#1674bc"/>
+<circle cx="385" cy="452" r="15" fill="#009ac0" fill-opacity=".4"/>
+<rect x="442.0" y="150" width="26" height="300" rx="3" fill="#073d58"/>
+<rect x="438.0" y="138" width="34" height="18" rx="3" fill="#1674bc"/>
+<circle cx="455.0" cy="452" r="15" fill="#009ac0" fill-opacity=".4"/>
+<rect x="512" y="150" width="26" height="300" rx="3" fill="#073d58"/>
+<rect x="508" y="138" width="34" height="18" rx="3" fill="#1674bc"/>
+<circle cx="525" cy="452" r="15" fill="#009ac0" fill-opacity=".4"/>
+<rect x="170" y="318" width="160" height="26" rx="4" fill="#f1f6f8" stroke="#073d58" stroke-width="3"/>
+<path d="M186 320 l12 22" stroke="#a9bfca" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M218 320 l12 22" stroke="#a9bfca" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M250 320 l12 22" stroke="#a9bfca" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M282 320 l12 22" stroke="#a9bfca" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M50 262 H190 L170 350 H70 Z" fill="#f1f6f8" stroke="#073d58" stroke-width="3" stroke-linejoin="round"/>
+<text x="120" y="392" font-size="18" font-weight="600" fill="#073d58" text-anchor="middle">Feed system</text>
+<text x="120" y="414" font-size="14" fill="#58707c" text-anchor="middle">Qualified, prepared</text>
+<text x="120" y="432" font-size="14" fill="#58707c" text-anchor="middle">feedstock</text>
+<text x="590" y="158" font-size="18" font-weight="600" fill="#073d58">Gas off-take</text>
+<text x="590" y="214" font-size="14" fill="#58707c">Raw syngas leaves</text>
+<text x="590" y="232" font-size="14" fill="#58707c">the furnace</text>
+<rect x="730" y="140" width="80" height="200" rx="14" fill="#f1f6f8" stroke="#073d58" stroke-width="3"/>
+<path d="M744 200 Q757 192 770 200 T796 200" fill="none" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 224 Q757 216 770 224 T796 224" fill="none" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 248 Q757 240 770 248 T796 248" fill="none" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 272 Q757 264 770 272 T796 272" fill="none" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M810 240 H870" fill="none" stroke="#073d58" stroke-width="12" stroke-linejoin="round"/>
+<path d="M810 240 H870" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<rect x="870" y="140" width="80" height="200" rx="14" fill="#f1f6f8" stroke="#073d58" stroke-width="3"/>
+<path d="M870 200 H950" stroke="#a9bfca" stroke-width="2"/>
+<path d="M870 240 H950" stroke="#a9bfca" stroke-width="2"/>
+<path d="M870 280 H950" stroke="#a9bfca" stroke-width="2"/>
+<path d="M888 178 h44" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M888 218 h44" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M888 258 h44" stroke="#009ac0" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M952 240 L1006 240" fill="none" stroke="#009ac0" stroke-width="3" marker-end="url(#ah)"/>
+<text x="1016" y="222" font-size="15" font-weight="500" fill="#073d58">Conditioned</text>
+<text x="1016" y="241" font-size="15" font-weight="500" fill="#073d58">syngas to</text>
+<text x="1016" y="260" font-size="15" font-weight="500" fill="#073d58">output modules</text>
+<text x="840.0" y="368" font-size="18" font-weight="600" fill="#073d58" text-anchor="middle">Quench and gas clean-up</text>
+<text x="840.0" y="390" font-size="14" fill="#58707c" text-anchor="middle">Particulates, acid gases and other</text>
+<text x="840.0" y="408" font-size="14" fill="#58707c" text-anchor="middle">contaminants addressed for the chosen use</text>
+<path d="M580 470 H610 L624 486" fill="none" stroke="#073d58" stroke-width="3" stroke-linecap="round"/>
+<path d="M616 482 V504" stroke="#009ac0" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+<path d="M588 510 H658 L646 552 H600 Z" fill="#f1f6f8" stroke="#073d58" stroke-width="3" stroke-linejoin="round"/>
+<text x="678" y="522" font-size="18" font-weight="600" fill="#073d58">Slag tap</text>
+<text x="678" y="544" font-size="14" fill="#58707c">Vitrified slag</text>
+<text x="678" y="562" font-size="14" fill="#58707c">leaves the furnace</text>
+<path d="M385 134 V96 H300" fill="none" stroke="#a9bfca" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="290" y="92" font-size="18" font-weight="600" fill="#073d58" text-anchor="end">Graphite electrodes</text>
+<text x="290" y="112" font-size="14" fill="#58707c" text-anchor="end">carry electrical power into the furnace</text>
+<text x="455.0" y="594" font-size="18" font-weight="600" fill="#073d58" text-anchor="middle">Furnace (submerged arc)</text>
+<text x="20" y="632" font-size="14" fill="#58707c">Illustrative concept. Project-specific design, geometry, electrode arrangement, power supply and operating conditions require validation.</text>
+</svg>
