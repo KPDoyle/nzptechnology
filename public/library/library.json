@@ -50,7 +50,7 @@
       "count": 4
     },
     {
-      "name": "Commercial proposals & project documents",
+      "name": "Patents & IP",
       "count": 1
     }
   ],
@@ -76,7 +76,8 @@
       "externalUrl": "https://library.e.abb.com/public/4255d1b3edc4408a8ef41820bb95089f/Aistech%202015%20paper.pdf",
       "pdfFile": null,
       "cover": "D001.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D002",
@@ -98,7 +99,8 @@
           "filename": "D002_p1_plastic-atlas-asia-cover.webp",
           "caption": "Plastic Atlas Asia Edition cover. (CC BY 4.0)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D006",
@@ -115,7 +117,8 @@
       "externalUrl": "https://materialeconomics.com/sites/default/files/2024-06/200604%20Material%20Economics%20-%20Pulp%20and%20Paper%20in%20a%20net%20zero%20transition.pdf",
       "pdfFile": null,
       "cover": "D006.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D007",
@@ -137,7 +140,8 @@
           "filename": "D007_p1_doe-fecm-strategic-vision-cover.webp",
           "caption": "US DOE FECM Strategic Vision cover. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D008",
@@ -154,7 +158,8 @@
       "externalUrl": "https://doi.org/10.12910/EAI2021-020",
       "pdfFile": null,
       "cover": "D008.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D011",
@@ -171,7 +176,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2018.06.043",
       "pdfFile": null,
       "cover": "D011.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D012",
@@ -188,7 +194,8 @@
       "externalUrl": "https://www.worldbiogasassociation.org/global-potential-of-biogas/",
       "pdfFile": null,
       "cover": "D012.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D014",
@@ -205,7 +212,8 @@
       "externalUrl": null,
       "pdfFile": "d014-clean-cities-alternative-fuel-price-report-october-2020.pdf",
       "cover": "D014.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D015",
@@ -222,7 +230,8 @@
       "externalUrl": "https://www.iges.or.jp/en/publication_documents/pub/annual/en/13193/annual2022_e_240416.pdf",
       "pdfFile": null,
       "cover": "D015.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D017",
@@ -239,7 +248,8 @@
       "externalUrl": null,
       "pdfFile": "d017-application-of-fischer-tropsch-synthesis-in-biomass-to-liquid-conversi.pdf",
       "cover": "D017.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D019",
@@ -256,7 +266,8 @@
       "externalUrl": "https://doi.org/10.1021/acssuschemeng.2c05390",
       "pdfFile": null,
       "cover": "D019.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D020",
@@ -273,7 +284,8 @@
       "externalUrl": "https://www.bain.com/insights/the-road-to-net-zero-starts-with-your-core-business/",
       "pdfFile": null,
       "cover": "D020.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D022",
@@ -290,7 +302,8 @@
       "externalUrl": null,
       "pdfFile": "d022-benchmarking-biomass-gasification-technologies-for-fuels-chemicals-and.pdf",
       "cover": "D022.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D023",
@@ -307,7 +320,8 @@
       "externalUrl": null,
       "pdfFile": "d023-benchmarking-biofuels-a-comparison-of-technical-economic-and-environme.pdf",
       "cover": "D023.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D024",
@@ -329,7 +343,8 @@
           "filename": "D024_p7_doe-us-saf-production-forecast.webp",
           "caption": "US DOE BETO workshop slide: US sustainable aviation fuel production forecast. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D025",
@@ -346,7 +361,8 @@
       "externalUrl": null,
       "pdfFile": "d025-sustainable-aviation-fuel-review-of-technical-pathways.pdf",
       "cover": "D025.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D026",
@@ -363,7 +379,8 @@
       "externalUrl": null,
       "pdfFile": "d026-u-s-billion-ton-update-biomass-supply-for-a-bioenergy-and-bioproducts.pdf",
       "cover": "D026.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D027",
@@ -380,7 +397,8 @@
       "externalUrl": "https://research.manchester.ac.uk/en/publications/a69d6414-5c47-40df-ac80-31ee64d3a590",
       "pdfFile": null,
       "cover": "D027.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D028",
@@ -397,7 +415,8 @@
       "externalUrl": "https://doi.org/10.1002/bbb.1515",
       "pdfFile": null,
       "cover": "D028.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D029",
@@ -414,7 +433,8 @@
       "externalUrl": null,
       "pdfFile": "d029-design-of-sustainable-biofuel-processes-and-supply-chains-challenges-a.pdf",
       "cover": "D029.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D030",
@@ -431,7 +451,8 @@
       "externalUrl": null,
       "pdfFile": "d030-optimum-equivalence-ratio-of-biomass-gasification-process-based-on-the.pdf",
       "cover": "D030.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D031",
@@ -448,7 +469,8 @@
       "externalUrl": "https://globalsyngas.org/syngas-technology/syngas-production/biomass-gasification/",
       "pdfFile": null,
       "cover": "D031.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D032",
@@ -465,7 +487,8 @@
       "externalUrl": null,
       "pdfFile": "d032-a-techno-economic-study-of-a-biomass-gasification-plant-for-the-produc.pdf",
       "cover": "D032.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D033",
@@ -482,7 +505,8 @@
       "externalUrl": "https://www.bioliq.de/downloads/Datenblatt_Bioliq_englisch_2018_p.pdf",
       "pdfFile": null,
       "cover": "D033.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D034",
@@ -504,7 +528,8 @@
           "filename": "D034_p22_nrel-indirect-gasification-process-flow.webp",
           "caption": "NREL: simplified block flow diagram of thermochemical ethanol via indirect gasification. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D035",
@@ -521,7 +546,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2011.05.105",
       "pdfFile": null,
       "cover": "D035.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D036",
@@ -538,7 +564,8 @@
       "externalUrl": "https://doi.org/10.1002/9781118957844.ch7",
       "pdfFile": null,
       "cover": "D036.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D037",
@@ -555,7 +582,8 @@
       "externalUrl": "https://doi.org/10.1016/j.rser.2014.07.132",
       "pdfFile": null,
       "cover": "D037.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D038",
@@ -572,7 +600,8 @@
       "externalUrl": "https://doi.org/10.1016/B978-0-444-63289-0.00014-4",
       "pdfFile": null,
       "cover": "D038.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D040",
@@ -589,7 +618,8 @@
       "externalUrl": "https://doi.org/10.1016/j.fuel.2020.117303",
       "pdfFile": null,
       "cover": "D040.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D041",
@@ -606,7 +636,8 @@
       "externalUrl": null,
       "pdfFile": "d041-co2-capture-and-storage-in-coal-gasification-projects.pdf",
       "cover": "D041.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D042",
@@ -623,7 +654,8 @@
       "externalUrl": null,
       "pdfFile": "d042-implementing-hb-425-study-feasibility-of-intermountain-power-plant-ipp.pdf",
       "cover": "D042.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D043",
@@ -640,7 +672,8 @@
       "externalUrl": "https://www.ellenmacarthurfoundation.org/completing-the-picture",
       "pdfFile": null,
       "cover": "D043.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D044",
@@ -657,7 +690,8 @@
       "externalUrl": "https://www.mckinsey.com/industries/oil-and-gas/our-insights/decarbonization-of-industrial-sectors-the-next-frontier",
       "pdfFile": null,
       "cover": "D044.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D045",
@@ -679,7 +713,8 @@
           "filename": "D045_p2_netl-types-of-gasifiers.webp",
           "caption": "NETL handbook: comparison of moving-bed gasifier and combustion/gasification products. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D046",
@@ -696,7 +731,8 @@
       "externalUrl": null,
       "pdfFile": "d046-biomass-as-feedstock-for-a-bioenergy-and-bioproducts-industry-the-tech.pdf",
       "cover": "D046.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D047",
@@ -718,7 +754,8 @@
           "filename": "D047_p9_netl-gasification-energy-systems-options.webp",
           "caption": "NETL: overview of gasification energy systems options diagram. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D048",
@@ -735,7 +772,8 @@
       "externalUrl": null,
       "pdfFile": "d048-preliminary-results-from-electric-arc-furnace-off-gas-enthalpy-modelin.pdf",
       "cover": "D048.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D049",
@@ -752,7 +790,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D049.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D050",
@@ -769,7 +808,8 @@
       "externalUrl": "https://www.researchgate.net/profile/Munna_Lal_Patel/publication/235967070_Plasma_Gasification_A_Sustainable_Solution_for_the_Municipal_Solid_Waste_Management_in_the_State_of_Madhya_Pradesh_India/links/0deec514ee691393c4000000.pdf",
       "pdfFile": null,
       "cover": "D050.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D052",
@@ -786,7 +826,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D052.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D053",
@@ -803,7 +844,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D053.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D054",
@@ -820,7 +862,8 @@
       "externalUrl": null,
       "pdfFile": "d054-design-and-performance-evaluation-of-integrating-the-waste-heat-recove.pdf",
       "cover": "D054.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D056",
@@ -837,7 +880,8 @@
       "externalUrl": "https://doi.org/10.1016/b978-0-444-56330-9.00012-7",
       "pdfFile": null,
       "cover": "D056.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D057",
@@ -854,7 +898,8 @@
       "externalUrl": "https://www.fraunhofer.de/en/press/research-news/2015/Juli/fuel-and-chemicals-from-steel-plant-exhaust-gases.html",
       "pdfFile": null,
       "cover": "D057.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D058",
@@ -871,7 +916,8 @@
       "externalUrl": null,
       "pdfFile": "d058-integrating-biomass-gasification-with-electric-arc-furnace-steelmaking.pdf",
       "cover": "D058.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D059",
@@ -888,7 +934,8 @@
       "externalUrl": null,
       "pdfFile": "d059-our-actions-for-a-resource-efficient-future-following-up-g7-progress-o.pdf",
       "cover": "D059.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D060",
@@ -905,7 +952,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2019.116737",
       "pdfFile": null,
       "cover": "D060.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D061",
@@ -927,7 +975,8 @@
           "filename": "D061_p1_netl-modular-gasification-handbook-cover.webp",
           "caption": "NETL Guidelines/Handbook for the Design of Modular Gasification Systems (2022) cover. (US government)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D062",
@@ -944,7 +993,8 @@
       "externalUrl": null,
       "pdfFile": "d062-performance-assessment-of-the-co-gasification-for-sustainable-manageme.pdf",
       "cover": "D062.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D063",
@@ -966,7 +1016,8 @@
           "filename": "D063_p4_breault-gasification-process-diagrams.webp",
           "caption": "Breault (NETL, MDPI open access): gasification process flow diagrams. (MDPI open access (CC BY))"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D064",
@@ -983,7 +1034,8 @@
       "externalUrl": null,
       "pdfFile": "d064-hot-gas-conditioning-recent-progress-with-larger-scale-biomass-gasific.pdf",
       "cover": "D064.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D065",
@@ -1000,7 +1052,8 @@
       "externalUrl": null,
       "pdfFile": "d065-how-green-are-the-national-hydrogen-strategies.pdf",
       "cover": "D065.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D066",
@@ -1017,7 +1070,8 @@
       "externalUrl": "https://steelplantech.com/assets/pdf/technology/201106_Hybrid-way-EAF-off-gas-Heat-Recovery-ECORECS-.pdf",
       "pdfFile": null,
       "cover": "D066.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D067",
@@ -1034,7 +1088,8 @@
       "externalUrl": "https://doi.org/10.1039/d0se01637c",
       "pdfFile": null,
       "cover": "D067.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D068",
@@ -1051,7 +1106,8 @@
       "externalUrl": null,
       "pdfFile": "d068-hydrogen-production-cost-estimate-using-biomass-gasification-independe.pdf",
       "cover": "D068.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D069",
@@ -1068,7 +1124,8 @@
       "externalUrl": null,
       "pdfFile": "d069-green-hydrogen-opportunities-in-selected-industrial-processes-workshop.pdf",
       "cover": "D069.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D070",
@@ -1090,7 +1147,8 @@
           "filename": "D070_p16_css-microh2-hub-plant-layout.webp",
           "caption": "Compact Syngas Solutions MicroH2-Hub plant layout and benefits. (UK govt-funded public report)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D071",
@@ -1107,7 +1165,8 @@
       "externalUrl": "https://www.iea.org/reports/the-future-of-hydrogen/data-and-assumptions",
       "pdfFile": null,
       "cover": "D071.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D072",
@@ -1124,7 +1183,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D072.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D073",
@@ -1146,7 +1206,8 @@
           "filename": "D073_p10_inentec-columbia-ridge-facility.webp",
           "caption": "InEnTec S4 Energy Columbia Ridge facility, Oregon (plasma enhanced melter). (US EPA archive; company photo)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D074",
@@ -1163,7 +1224,8 @@
       "externalUrl": null,
       "pdfFile": "d074-integrating-co2-utilisation-and-biomass-gasification-with-steel-making.pdf",
       "cover": "D074.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D075",
@@ -1180,7 +1242,8 @@
       "externalUrl": "https://www.global-solutions-initiative.org/publication/intersecting-volume-07-2021/",
       "pdfFile": null,
       "cover": "D075.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D076",
@@ -1197,7 +1260,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2016.06.008",
       "pdfFile": null,
       "cover": "D076.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D077",
@@ -1214,7 +1278,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2018.04.084",
       "pdfFile": null,
       "cover": "D077.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D078",
@@ -1231,7 +1296,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jclepro.2014.02.041",
       "pdfFile": null,
       "cover": "D078.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D079",
@@ -1248,7 +1314,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jhazmat.2008.04.017",
       "pdfFile": null,
       "cover": "D079.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D080",
@@ -1265,7 +1332,8 @@
       "externalUrl": "https://doi.org/10.1016/j.joei.2017.04.009",
       "pdfFile": null,
       "cover": "D080.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D081",
@@ -1282,7 +1350,8 @@
       "externalUrl": "https://doi.org/10.1016/j.wasman.2014.06.011",
       "pdfFile": null,
       "cover": "D081.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D082",
@@ -1299,7 +1368,8 @@
       "externalUrl": "https://doi.org/10.1016/j.wasman.2019.03.051",
       "pdfFile": null,
       "cover": "D082.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D085",
@@ -1316,7 +1386,8 @@
       "externalUrl": "https://doi.org/10.1595/205651320x15816756012040",
       "pdfFile": null,
       "cover": "D085.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D086",
@@ -1333,7 +1404,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D086.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D088",
@@ -1350,7 +1422,8 @@
       "externalUrl": null,
       "pdfFile": "d088-iea-bioenergy-task-33-thermal-gasification-of-biomass-task-meeting-min.pdf",
       "cover": "D088.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D089",
@@ -1367,7 +1440,8 @@
       "externalUrl": null,
       "pdfFile": "d089-the-uk-low-carbon-industrial-strategy.pdf",
       "cover": "D089.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D092",
@@ -1384,7 +1458,8 @@
       "externalUrl": "https://task33.ieabioenergy.com/wp-content/uploads/sites/33/2022/06/Main-reactions-during-biomass-gasification.pdf",
       "pdfFile": null,
       "cover": "D092.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D093",
@@ -1401,7 +1476,8 @@
       "externalUrl": "https://www.energy-transitions.org/publications/making-net-zero-aluminium-possible/",
       "pdfFile": null,
       "cover": "D093.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D094",
@@ -1418,7 +1494,8 @@
       "externalUrl": "https://www.energy-transitions.org/publications/making-net-zero-ammonia-possible/",
       "pdfFile": null,
       "cover": "D094.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D095",
@@ -1435,7 +1512,8 @@
       "externalUrl": "https://www.energy-transitions.org/publications/making-net-zero-aviation-possible/",
       "pdfFile": null,
       "cover": "D095.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D096",
@@ -1452,7 +1530,8 @@
       "externalUrl": "https://www.energy-transitions.org/publications/making-net-zero-steel-possible/",
       "pdfFile": null,
       "cover": "D096.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D097",
@@ -1469,7 +1548,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D097.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D098",
@@ -1486,7 +1566,8 @@
       "externalUrl": null,
       "pdfFile": "d098-eu-biomass-use-in-a-net-zero-economy-a-course-correction-for-eu-biomas.pdf",
       "cover": "D098.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D099",
@@ -1503,7 +1584,8 @@
       "externalUrl": "https://www.cisl.cam.ac.uk/resources/low-carbon-transformation-publications/industrial-transformation-2050-pathways-to-net-zero-emissions-from-eu-heavy-industry",
       "pdfFile": null,
       "cover": "D099.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D100",
@@ -1520,7 +1602,8 @@
       "externalUrl": "https://materialeconomics.com/sites/default/files/2024-06/material-economics-mainstreaming-green-hydrogen-in-europe-2020.pdf",
       "pdfFile": null,
       "cover": "D100.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D101",
@@ -1537,7 +1620,8 @@
       "externalUrl": "https://www.energy-transitions.org/publications/steeling-demand/",
       "pdfFile": null,
       "cover": "D101.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D102",
@@ -1554,7 +1638,8 @@
       "externalUrl": "https://materialeconomics.com/publications/publication/the-circular-economy-a-powerful-force-for-climate-mitigation",
       "pdfFile": null,
       "cover": "D102.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D106",
@@ -1571,7 +1656,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2020.112508",
       "pdfFile": null,
       "cover": "D106.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D107",
@@ -1588,7 +1674,8 @@
       "externalUrl": null,
       "pdfFile": "d107-biomass-gasification-technology-assessment-consolidated-report.pdf",
       "cover": "D107.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D108",
@@ -1605,7 +1692,8 @@
       "externalUrl": "https://doi.org/10.57405/iges-13013",
       "pdfFile": null,
       "cover": "D108.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D109",
@@ -1622,7 +1710,8 @@
       "externalUrl": "https://doi.org/10.1787/040c8cd2-en",
       "pdfFile": null,
       "cover": "D109.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D110",
@@ -1639,7 +1728,8 @@
       "externalUrl": "https://globalsyngas.org/syngas-technology/syngas-production/waste-to-energy-gasification/plasma-gasification/",
       "pdfFile": null,
       "cover": "D110.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D111",
@@ -1656,7 +1746,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2016.06.008",
       "pdfFile": null,
       "cover": "D111.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D112",
@@ -1673,7 +1764,8 @@
       "externalUrl": null,
       "pdfFile": "d112-plasma-gasification-of-municipal-solid-waste-book-chapter.pdf",
       "cover": "D112.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D113",
@@ -1690,7 +1782,8 @@
       "externalUrl": "https://doi.org/10.1007/s13399-022-02434-z",
       "pdfFile": null,
       "cover": "D113.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D115",
@@ -1707,7 +1800,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D115.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D116",
@@ -1724,7 +1818,8 @@
       "externalUrl": "https://doi.org/10.1109/sae.2009.5534883",
       "pdfFile": null,
       "cover": "D116.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D117",
@@ -1741,7 +1836,8 @@
       "externalUrl": "https://rmi.org/news/rmi-shows-the-vast-potential-of-chinas-resource-recycling-market/",
       "pdfFile": null,
       "cover": "D117.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D118",
@@ -1758,7 +1854,8 @@
       "externalUrl": null,
       "pdfFile": "d118-thermal-plasma-gasification-of-organic-waste-stream-coupled-with-co2-s.pdf",
       "cover": "D118.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D119",
@@ -1775,7 +1872,8 @@
       "externalUrl": "https://www.aramco.com/en/investors/annual-report/downloads",
       "pdfFile": null,
       "cover": "D119.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D120",
@@ -1792,7 +1890,8 @@
       "externalUrl": null,
       "pdfFile": "d120-thermochemical-equilibrium-modelling-of-plasma-gasification-of-municip.pdf",
       "cover": "D120.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D121",
@@ -1809,7 +1908,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D121.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D122",
@@ -1826,7 +1926,8 @@
       "externalUrl": "https://sustainablefinance.ox.ac.uk/wp-content/uploads/2023/07/SSEE-Discussion-Paper-Steel_final_AR.pdf",
       "pdfFile": null,
       "cover": "D122.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D123",
@@ -1843,7 +1944,8 @@
       "externalUrl": "https://swisssteel-group.com/en/media/white-paper-green-steel---a-label-system-for-transparency",
       "pdfFile": null,
       "cover": "D123.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D124",
@@ -1860,7 +1962,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D124.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D125",
@@ -1877,7 +1980,8 @@
       "externalUrl": null,
       "pdfFile": "d125-syngas-from-steel-mill-gases-to-methanol.pdf",
       "cover": "D125.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D127",
@@ -1894,7 +1998,8 @@
       "externalUrl": "https://materialeconomics.com/sites/default/files/2024-06/strandedassets_final-report.pdf",
       "pdfFile": null,
       "cover": "D127.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D128",
@@ -1911,7 +2016,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jaap.2018.01.014",
       "pdfFile": null,
       "cover": "D128.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D129",
@@ -1933,7 +2039,8 @@
           "filename": "D129_p3_mdpi-hydrogen-partial-oxidation-schematic.webp",
           "caption": "MDPI review: schematic of hydrogen production via partial oxidation/gasification. (MDPI open access (CC BY))"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D130",
@@ -1950,7 +2057,8 @@
       "externalUrl": "https://doi.org/10.61762/ijbrvol5iss1art13915",
       "pdfFile": null,
       "cover": "D130.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D131",
@@ -1967,7 +2075,8 @@
       "externalUrl": "https://doi.org/10.1115/nawtec18-3582",
       "pdfFile": null,
       "cover": "D131.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D132",
@@ -1984,7 +2093,8 @@
       "externalUrl": "https://bellona.org/publication/the-eu-sustainable-finance-taxonomys-spillover-effects-on-international-classification-mechanisms-for-sustainable-economic-activities",
       "pdfFile": null,
       "cover": "D132.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D133",
@@ -2001,7 +2111,8 @@
       "externalUrl": null,
       "pdfFile": "d133-thermal-plasma-gasification-of-municipal-solid-waste-msw-intechopen.pdf",
       "cover": "D133.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D135",
@@ -2018,7 +2129,8 @@
       "externalUrl": "https://doi.org/10.1016/j.biombioe.2009.01.010",
       "pdfFile": null,
       "cover": "D135.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D136",
@@ -2052,7 +2164,8 @@
           "filename": "D136_p54_worldbank-global-waste-treatment-disposal.webp",
           "caption": "World Bank What a Waste 2.0: global waste treatment and disposal. (CC BY 3.0 IGO (attribute World Bank))"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D138",
@@ -2069,7 +2182,8 @@
       "externalUrl": "https://www.iges.or.jp/en/publication_documents/pub/business/en/12294/%E3%80%90FINAL%E3%80%917th+Phase+Review+Report_rev3.pdf",
       "pdfFile": null,
       "cover": "D138.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D139",
@@ -2086,7 +2200,8 @@
       "externalUrl": null,
       "pdfFile": "d139-an-analysis-of-waste-biomass-gasification-producing-hydrogen-rich-syng.pdf",
       "cover": "D139.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D140",
@@ -2103,7 +2218,8 @@
       "externalUrl": "https://www.deloitte.com/global/en/issues/climate/green-hydrogen.html",
       "pdfFile": null,
       "cover": "D140.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D141",
@@ -2120,7 +2236,8 @@
       "externalUrl": null,
       "pdfFile": "d141-techno-economic-and-lifecycle-ghg-assessments-of-h2-production-from-co.pdf",
       "cover": "D141.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D142",
@@ -2142,7 +2259,8 @@
           "filename": "D142_p4_utah-biomass-gasification-activity-worldwide.webp",
           "caption": "University of Utah/IEA Bioenergy Task 33: biomass gasification activity worldwide maps. (US DOE workshop slide)"
         }
-      ]
+      ],
+      "affiliation": "third-party"
     },
     {
       "id": "D143",
@@ -2159,7 +2277,8 @@
       "externalUrl": null,
       "pdfFile": "d143-commercial-scale-coal-gasification-lessons-learned-and-r-d-needs.pdf",
       "cover": "D143.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D144",
@@ -2176,7 +2295,8 @@
       "externalUrl": null,
       "pdfFile": "d144-carbon-monoxide-low-temperature-electrolysis-conversion-pathway.pdf",
       "cover": "D144.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D145",
@@ -2193,7 +2313,8 @@
       "externalUrl": null,
       "pdfFile": "d145-cc-metals-and-alloys-title-v-air-permit-v-23-022-executive-summary.pdf",
       "cover": "D145.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D146",
@@ -2210,7 +2331,8 @@
       "externalUrl": null,
       "pdfFile": "d146-cc-metals-and-alloys-final-air-quality-permit-v-23-022-2-aug-2024.pdf",
       "cover": "D146.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D147",
@@ -2227,7 +2349,8 @@
       "externalUrl": null,
       "pdfFile": "d147-cc-metals-and-alloys-statement-of-basis-summary-march-2024.pdf",
       "cover": "D147.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D148",
@@ -2244,7 +2367,8 @@
       "externalUrl": "https://www.jsplgroup.com/coal-gas-for-dri-plant.php",
       "pdfFile": null,
       "cover": "D148.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D150",
@@ -2261,7 +2385,8 @@
       "externalUrl": "https://doi.org/10.1787/5873f7bb-en",
       "pdfFile": null,
       "cover": "D150.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D151",
@@ -2278,7 +2403,8 @@
       "externalUrl": "https://www.osti.gov/biblio/186816",
       "pdfFile": null,
       "cover": "D151.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D152",
@@ -2295,7 +2421,8 @@
       "externalUrl": null,
       "pdfFile": "d152-destruction-technologies-for-polychlorinated-biphenyls-pcbs.pdf",
       "cover": "D152.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D153",
@@ -2312,7 +2439,8 @@
       "externalUrl": "https://doi.org/10.1002/jctb.568",
       "pdfFile": null,
       "cover": "D153.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D154",
@@ -2329,7 +2457,8 @@
       "externalUrl": "https://www.pyrometallurgy.co.za/InfaconXII/729-Kamfjord.pdf",
       "pdfFile": null,
       "cover": "D154.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D155",
@@ -2346,7 +2475,8 @@
       "externalUrl": null,
       "pdfFile": "d155-emerging-gasification-technologies-for-waste-and-biomass.pdf",
       "cover": "D155.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D156",
@@ -2363,7 +2493,8 @@
       "externalUrl": null,
       "pdfFile": "d156-energy-use-and-carbon-dioxide-emissions-in-the-steel-sector-in-key-dev.pdf",
       "cover": "D156.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D159",
@@ -2380,7 +2511,8 @@
       "externalUrl": null,
       "pdfFile": "d159-felman-production-inc-title-v-renewal-application-permit-r30-05300004.pdf",
       "cover": "D159.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D161",
@@ -2397,7 +2529,8 @@
       "externalUrl": "https://publications.rwth-aachen.de/record/825904",
       "pdfFile": null,
       "cover": "D161.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D162",
@@ -2414,7 +2547,8 @@
       "externalUrl": "https://www.mckinsey.com/industries/oil-and-gas/our-insights/global-energy-perspective-2023-co2-emissions-outlook",
       "pdfFile": null,
       "cover": "D162.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D163",
@@ -2431,7 +2565,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D163.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D165",
@@ -2448,7 +2583,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D165.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D166",
@@ -2465,7 +2601,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D166.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D168",
@@ -2482,7 +2619,8 @@
       "externalUrl": "https://ieefa.org/resources/hydrogen-not-solution-gas-fired-turbines",
       "pdfFile": null,
       "cover": "D168.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D169",
@@ -2499,7 +2637,8 @@
       "externalUrl": null,
       "pdfFile": "d169-american-clean-hydrogen-a-tremendous-export-opportunity.pdf",
       "cover": "D169.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D170",
@@ -2516,7 +2655,8 @@
       "externalUrl": "https://hydrogencouncil.com/en/hydrogen-insights-2023/",
       "pdfFile": null,
       "cover": "D170.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D171",
@@ -2533,7 +2673,8 @@
       "externalUrl": null,
       "pdfFile": "d171-hydrogen-analytical-annex.pdf",
       "cover": "D171.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D172",
@@ -2550,7 +2691,8 @@
       "externalUrl": null,
       "pdfFile": "d172-impacts-of-green-hydrogen-for-steel-ammonia-and-long-distance-transpor.pdf",
       "cover": "D172.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D173",
@@ -2567,7 +2709,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jcou.2022.102181",
       "pdfFile": null,
       "cover": "D173.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D174",
@@ -2584,7 +2727,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D174.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D175",
@@ -2601,7 +2745,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D175.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D176",
@@ -2618,7 +2763,8 @@
       "externalUrl": null,
       "pdfFile": "d176-green-hydrogen-cost-reduction-scaling-up-electrolysers-to-meet-the-1-5.pdf",
       "cover": "D176.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D177",
@@ -2635,7 +2781,8 @@
       "externalUrl": "https://ieefa.org/resources/iron-ore-quality-potential-headwind-green-steelmaking-technology-and-mining-options-are",
       "pdfFile": null,
       "cover": "D177.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D179",
@@ -2652,7 +2799,8 @@
       "externalUrl": "https://lazard.com/research-insights/levelized-cost-of-energy-levelized-cost-of-storage-and-levelized-cost-of-hydrogen-2021",
       "pdfFile": null,
       "cover": "D179.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D180",
@@ -2669,7 +2817,8 @@
       "externalUrl": null,
       "pdfFile": "d180-levelised-cost-of-hydrogen-calculator.pdf",
       "cover": "D180.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D181",
@@ -2686,7 +2835,8 @@
       "externalUrl": "https://publications.rwth-aachen.de/record/822436",
       "pdfFile": null,
       "cover": "D181.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D182",
@@ -2703,7 +2853,8 @@
       "externalUrl": null,
       "pdfFile": "d182-methanol-low-temperature-electrolysis-conversion-pathway.pdf",
       "cover": "D182.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D183",
@@ -2720,7 +2871,8 @@
       "externalUrl": null,
       "pdfFile": "d183-modelling-of-an-integrated-plasma-gasification-combined-cycle-power-pl.pdf",
       "cover": "D183.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D184",
@@ -2737,7 +2889,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D184.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D186",
@@ -2754,7 +2907,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D186.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D195",
@@ -2763,7 +2917,7 @@
       "year": "2019",
       "yearLabel": "2019",
       "type": "US patent (granted 8 Oct 2019)",
-      "category": "Commercial proposals & project documents",
+      "category": "Patents & IP",
       "summary": "Patent for processing mixed municipal solid waste, biomass and construction/demolition waste into liquid hydrocarbon fuels and chemicals by coupling an electric furnace to a synthesis process.",
       "keyFindings": "Core patent in NZP's technology lineage; patents are public documents. Ownership/assignment must be confirmed before NZP asserts it.",
       "attribution": "U.S. patent US 10,435,295 B2 (public patent record). Attribute the inventors and the USPTO.",
@@ -2780,7 +2934,8 @@
           "filename": "D195_p3_patent-us10435295-fig2-furnace-to-fischer-tropsch.webp",
           "caption": "Fig. 2 of US 10,435,295 B2: arrangement of the furnace, gas cleanup and Fischer-Tropsch liquid-fuel synthesis. (public patent record)"
         }
-      ]
+      ],
+      "affiliation": "nzp-team"
     },
     {
       "id": "D196",
@@ -2797,7 +2952,8 @@
       "externalUrl": null,
       "pdfFile": "d196-incineration-of-municipal-solid-waste-waste-technology-brief.pdf",
       "cover": "D196.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D198",
@@ -2814,7 +2970,8 @@
       "externalUrl": null,
       "pdfFile": "d198-woody-biomass-gasification-technology-in-california.pdf",
       "cover": "D198.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D199",
@@ -2831,7 +2988,8 @@
       "externalUrl": "http://www.osti.gov/scitech/biblio/287508-plasma-arc-melters-conversion-waste-value-added-products",
       "pdfFile": null,
       "cover": "D199.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "nzp-team"
     },
     {
       "id": "D200",
@@ -2848,7 +3006,8 @@
       "externalUrl": "https://doi.org/10.1016/j.apenergy.2023.122243",
       "pdfFile": null,
       "cover": "D200.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D201",
@@ -2865,7 +3024,8 @@
       "externalUrl": "https://doi.org/10.1016/j.fuproc.2022.107470",
       "pdfFile": null,
       "cover": "D201.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D202",
@@ -2882,7 +3042,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2023.06.038",
       "pdfFile": null,
       "cover": "D202.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D203",
@@ -2899,7 +3060,8 @@
       "externalUrl": "https://doi.org/10.1016/j.psep.2023.08.007",
       "pdfFile": null,
       "cover": "D203.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D204",
@@ -2916,7 +3078,8 @@
       "externalUrl": "https://doi.org/10.1016/j.csite.2021.101748",
       "pdfFile": null,
       "cover": "D204.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D205",
@@ -2933,7 +3096,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2023.117623",
       "pdfFile": null,
       "cover": "D205.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D206",
@@ -2950,7 +3114,8 @@
       "externalUrl": "https://doi.org/10.1016/j.cej.2024.148771",
       "pdfFile": null,
       "cover": "D206.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D207",
@@ -2967,7 +3132,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D207.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "nzp-team"
     },
     {
       "id": "D208",
@@ -2984,7 +3150,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D208.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "nzp-team"
     },
     {
       "id": "D209",
@@ -3001,7 +3168,8 @@
       "externalUrl": "https://doi.org/10.1016/j.wasman.2018.04.026",
       "pdfFile": null,
       "cover": "D209.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D210",
@@ -3018,7 +3186,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D210.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D211",
@@ -3035,7 +3204,8 @@
       "externalUrl": "https://www.mckinsey.com/capabilities/sustainability/our-insights/playing-offense-to-create-value-in-the-net-zero-transition",
       "pdfFile": null,
       "cover": "D211.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D213",
@@ -3052,7 +3222,8 @@
       "externalUrl": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2023/plugged-in-edition-two.pdf",
       "pdfFile": null,
       "cover": "D213.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D214",
@@ -3069,7 +3240,8 @@
       "externalUrl": "https://doi.org/10.1016/B978-0-323-85514-3.00019-1",
       "pdfFile": null,
       "cover": "D214.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D216",
@@ -3086,7 +3258,8 @@
       "externalUrl": null,
       "pdfFile": "d216-sustainable-forest-biomass-a-review-of-current-residue-harvesting-guid.pdf",
       "cover": "D216.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D217",
@@ -3103,7 +3276,8 @@
       "externalUrl": "https://publications.rwth-aachen.de/record/822436",
       "pdfFile": null,
       "cover": "D217.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D218",
@@ -3120,7 +3294,8 @@
       "externalUrl": "https://doi.org/10.1016/s0140-6701(98)80244-0",
       "pdfFile": null,
       "cover": "D218.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D219",
@@ -3137,7 +3312,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2022.126490",
       "pdfFile": null,
       "cover": "D219.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D220",
@@ -3154,7 +3330,8 @@
       "externalUrl": "https://doi.org/10.1016/j.applthermaleng.2022.119762",
       "pdfFile": null,
       "cover": "D220.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D221",
@@ -3171,7 +3348,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jenvman.2023.119967",
       "pdfFile": null,
       "cover": "D221.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D222",
@@ -3188,7 +3366,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2021.121947",
       "pdfFile": null,
       "cover": "D222.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D223",
@@ -3205,7 +3384,8 @@
       "externalUrl": "https://doi.org/10.1016/j.elstat.2013.06.007",
       "pdfFile": null,
       "cover": "D223.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D224",
@@ -3222,7 +3402,8 @@
       "externalUrl": "https://doi.org/10.1016/j.fuel.2022.126058",
       "pdfFile": null,
       "cover": "D224.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D225",
@@ -3239,7 +3420,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2021.114978",
       "pdfFile": null,
       "cover": "D225.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D226",
@@ -3256,7 +3438,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2010.11.008",
       "pdfFile": null,
       "cover": "D226.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D227",
@@ -3273,7 +3456,8 @@
       "externalUrl": "https://doi.org/10.1016/j.rser.2021.111762",
       "pdfFile": null,
       "cover": "D227.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D228",
@@ -3290,7 +3474,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2022.125280",
       "pdfFile": null,
       "cover": "D228.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D229",
@@ -3307,7 +3492,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2020.117001",
       "pdfFile": null,
       "cover": "D229.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D230",
@@ -3324,7 +3510,8 @@
       "externalUrl": "https://doi.org/10.1016/j.rser.2021.112052",
       "pdfFile": null,
       "cover": "D230.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D231",
@@ -3341,7 +3528,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2009.07.002",
       "pdfFile": null,
       "cover": "D231.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D232",
@@ -3358,7 +3546,8 @@
       "externalUrl": "https://doi.org/10.1016/j.apenergy.2013.03.052",
       "pdfFile": null,
       "cover": "D232.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D233",
@@ -3375,7 +3564,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2022.123156",
       "pdfFile": null,
       "cover": "D233.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D234",
@@ -3392,7 +3582,8 @@
       "externalUrl": "https://doi.org/10.1016/j.joei.2021.11.006",
       "pdfFile": null,
       "cover": "D234.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D235",
@@ -3409,7 +3600,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2020.12.069",
       "pdfFile": null,
       "cover": "D235.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D236",
@@ -3426,7 +3618,8 @@
       "externalUrl": "https://doi.org/10.1016/j.biortech.2020.123740",
       "pdfFile": null,
       "cover": "D236.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D237",
@@ -3443,7 +3636,8 @@
       "externalUrl": "https://doi.org/10.1016/j.cherd.2022.09.057",
       "pdfFile": null,
       "cover": "D237.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D238",
@@ -3460,7 +3654,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2021.114622",
       "pdfFile": null,
       "cover": "D238.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D239",
@@ -3477,7 +3672,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jcou.2022.102275",
       "pdfFile": null,
       "cover": "D239.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D240",
@@ -3494,7 +3690,8 @@
       "externalUrl": "https://doi.org/10.2139/ssrn.3884855",
       "pdfFile": null,
       "cover": "D240.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D241",
@@ -3511,7 +3708,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ces.2021.117401",
       "pdfFile": null,
       "cover": "D241.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D242",
@@ -3528,7 +3726,8 @@
       "externalUrl": null,
       "pdfFile": "d242-a-comparison-of-energy-recovery-from-msw-through-plasma-gasification-a.pdf",
       "cover": "D242.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D243",
@@ -3545,7 +3744,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jclepro.2022.133989",
       "pdfFile": null,
       "cover": "D243.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D244",
@@ -3562,7 +3762,8 @@
       "externalUrl": "https://doi.org/10.1016/j.enconman.2023.117812",
       "pdfFile": null,
       "cover": "D244.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D245",
@@ -3579,7 +3780,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jclepro.2023.137224",
       "pdfFile": null,
       "cover": "D245.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D246",
@@ -3596,7 +3798,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2023.129203",
       "pdfFile": null,
       "cover": "D246.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D247",
@@ -3613,7 +3816,8 @@
       "externalUrl": null,
       "pdfFile": "d247-energy-generation-from-municipal-solid-waste-by-innovative-technologie.pdf",
       "cover": "D247.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D248",
@@ -3630,7 +3834,8 @@
       "externalUrl": "https://doi.org/10.1016/j.rser.2020.110375",
       "pdfFile": null,
       "cover": "D248.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D249",
@@ -3647,7 +3852,8 @@
       "externalUrl": "https://doi.org/10.1016/j.jhazmat.2011.03.052",
       "pdfFile": null,
       "cover": "D249.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D250",
@@ -3664,7 +3870,8 @@
       "externalUrl": "https://doi.org/10.1016/j.fuel.2023.127800",
       "pdfFile": null,
       "cover": "D250.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D251",
@@ -3681,7 +3888,8 @@
       "externalUrl": "https://doi.org/10.1016/j.rser.2021.111762",
       "pdfFile": null,
       "cover": "D251.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D252",
@@ -3698,7 +3906,8 @@
       "externalUrl": "https://doi.org/10.1016/j.ijhydene.2022.06.058",
       "pdfFile": null,
       "cover": "D252.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D253",
@@ -3715,7 +3924,8 @@
       "externalUrl": "https://doi.org/10.1016/j.energy.2022.123268",
       "pdfFile": null,
       "cover": "D253.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D254",
@@ -3732,7 +3942,8 @@
       "externalUrl": "https://doi.org/10.1016/j.fuel.2022.123199",
       "pdfFile": null,
       "cover": "D254.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D255",
@@ -3749,7 +3960,8 @@
       "externalUrl": "https://benelux.rwe.com/-/media/RWE/RWE-Benelux/locations-and-projects/furec/study-on-the-future-chemical-raw-material-value-chain-final-report-20-dec-2024.pdf",
       "pdfFile": null,
       "cover": "D255.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D256",
@@ -3766,7 +3978,8 @@
       "externalUrl": null,
       "pdfFile": null,
       "cover": "D256.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "nzp-team"
     },
     {
       "id": "D257",
@@ -3783,7 +3996,8 @@
       "externalUrl": null,
       "pdfFile": "d257-value-assessment-of-decontamination-technologies-for-the-treatment-of.pdf",
       "cover": "D257.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D258",
@@ -3800,7 +4014,8 @@
       "externalUrl": "https://tenova.com/sites/default/files/2021-12/2021_Tenova_Consteerrer%E2%84%A2%20technology-%20getting%20the%20most%20out%20of%20the%20electric%20steelmaking%20process_Paper.pdf",
       "pdfFile": null,
       "cover": "D258.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D260",
@@ -3817,7 +4032,8 @@
       "externalUrl": null,
       "pdfFile": "d260-pcb-elimination-part-ii-established-technologies.pdf",
       "cover": "D260.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     },
     {
       "id": "D261",
@@ -3834,7 +4050,8 @@
       "externalUrl": null,
       "pdfFile": "d261-us-government-vitrification-demonstration-projects-soil-sludge-and-sed.pdf",
       "cover": "D261.webp",
-      "figures": []
+      "figures": [],
+      "affiliation": "third-party"
     }
   ]
 }
