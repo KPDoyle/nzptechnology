@@ -111,6 +111,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
       <div>
         <Eyebrow>Module scale qualification</Eyebrow>
         <h2>Deliverable throughput confirmed through operation.</h2>
+        <p className="fine-print"><strong>Module electrical rating:</strong> 5 MW and 10 MW refer to the module's furnace electrical rating, not the net electricity the plant exports. Net export, after the plant's own electricity use, is established for each project and configuration.</p>
         <p className="large-copy">The 5 MW and 10 MW module concepts target nominal throughputs of about 35 and 70 ktpa; deliverable throughput is confirmed through validated operation.</p>
         <p>Module sizing depends on sustained feed rate, as-received versus dry basis, design operating hours and validated availability. Nominal capacity is a planning target, not a demonstrated annual production figure until representative campaigns establish the operating envelope.</p>
         <div className="note">
