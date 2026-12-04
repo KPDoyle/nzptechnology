@@ -5,7 +5,7 @@ export const projectCases = [
     image:{file:'ohio-reactor',alt:'Historical Lancaster furnace and access platforms',caption:'Lancaster reactor — original project archive photograph.'},
     facts:[['Furnace','1 MW submerged-arc system'],['Materials','Metal-bearing residuals'],['Recovered product','Metals for sale'],['Gas pathway','Thermal oxidation']],
     sections:[['The engineering','Equipment was fabricated in modules in Idaho and transferred to the customer’s site. The process combined sealed feeding, metal and slag tapping, HEPA filtration, cooling-water treatment and automatic process control.'],['Project history','The team’s case history records metals recovery and sale, followed by mothballing in the mid-2000s. The equipment was inspected in 2011 and subsequently dismantled in the early 2020s.'],['Industrial relevance','Experience spans the complete treatment train: receiving a difficult material, separating valuable metals, managing the mineral fraction and integrating the supporting plant systems.']],
-    sources:'CASE Studies, project 7; Metals Recovery project summary; Ohio equipment photographs.'
+    sources:'Source: team case history (available on request).'
   },
   {
     id:'huntsville',title:'Huntsville Plasmatron programme',location:'Alabama, United States',period:'1998–mid-2000s',category:'Test programmes',application:'Waste destruction & feedstock trials',
@@ -13,7 +13,7 @@ export const projectCases = [
     image:{file:'huntsville-gasifier',alt:'Plasmatron main gasifier from the Huntsville archive',caption:'Huntsville Plasmatron gasifier — original project archive photograph.'},
     facts:[['Equipment','Up to 1 MW AC plasma torch'],['Electrodes','Copper-electrode torch'],['Original duty','Contraband destruction'],['Test materials','Tyres, biomass, medical wastes and ores']],
     sections:[['The engineering','The installation brought together waste feeding, gas treatment, water systems and process control. This copper-electrode torch architecture differs from the graphite-arc approach being developed by NZP.'],['Project history','Historical records describe operation from 1998 into the mid-2000s, including metals-concentration work in 1998. Syngas was combusted for the destruction application. The unit was later sold.'],['Industrial relevance','The programme contributed practical experience of preparing and handling varied feedstocks, adapting process conditions and connecting the reactor with gas and water treatment.']],
-    sources:'CASE Studies, project 8; SUI #1 project summary; Plasmatron equipment photographs.'
+    sources:'Source: team case history and project summaries (available on request).'
   },
   {
     id:'taipei',title:'Taipei chemical-feedstock recovery',location:'Taipei, Taiwan',period:'Historical installation',category:'Installations',application:'Waste chemicals to syngas',
@@ -21,7 +21,7 @@ export const projectCases = [
     image:{file:'taipei-torch',alt:'Plasma torch equipment illustrated in the Taipei chemical project case history',caption:'Torch equipment illustrated in the Taipei case history; this photograph shows equipment, rather than the complete Taiwan plant.'},
     facts:[['Equipment','Up to 1 MW AC plasma system'],['Design basis','Up to 1 short ton/h, feedstock dependent'],['Input','Waste industrial chemicals'],['Product use','Syngas for chemical manufacture']],
     sections:[['The engineering','The system was fabricated in the United States, dismantled for shipment and reassembled at the customer’s chemical plant. It combined a copper-electrode plasma torch with feeding, gas treatment, cooling-water systems and process control.'],['Project history','Both the dedicated project summary and the later team case history describe an installed chemical-gasification system and syngas reuse. The historical record also describes subsequent typhoon damage to the chemical plant.'],['Industrial relevance','This case connects waste treatment with a local chemical customer: the value pathway was the use of recovered gas as a manufacturing feedstock.']],
-    sources:'SUI #2 chemical gasification project summary; CASE Studies, project 9 and accompanying equipment photograph.'
+    sources:'Source: team case history and project summaries (available on request).'
   },
   {
     id:'shanghai',title:'Shanghai medical-waste treatment',location:'Shanghai, China',period:'Acceptance testing, 2000–2001',category:'Installations',application:'Medical waste & metal recovery',
@@ -29,14 +29,14 @@ export const projectCases = [
     image:{file:'shanghai-plant',alt:'Shanghai medical-waste treatment equipment shown in the project case history',caption:'Shanghai medical-waste installation — photograph reproduced from the team’s project case history.'},
     facts:[['Feedstock','Hospital and laboratory wastes'],['Process','Graphite-electrode thermal treatment'],['Recovered material','Stainless-steel scrap'],['Programme','Acceptance tests in 2000–2001']],
     sections:[['The engineering','The treatment train combined a sealed furnace, metal recovery and offgas treatment. The project sat within PEAT’s Plasma Thermal Destruction & Recovery programme, with contributions from MeltTran engineering.'],['Project history','The PEAT summary records acceptance testing during 2000–2001. The team’s case history describes medical-waste destruction and recovery of high-grade stainless steel for sale as scrap.'],['Industrial relevance','Medical waste brings together organic, metallic and mineral components. This case illustrates treatment of the organic fraction alongside recovery of a useful metal stream.']],
-    sources:'PEAT project summary; CASE Studies, project 3, PEAT overview and accompanying plant photograph.'
+    sources:'Source: PEAT project summary and team case history (available on request).'
   },
   {
     id:'california',title:'California foundry-waste vitrification',location:'California, United States',period:'Historical project',category:'Installations',application:'Foundry residuals',
     intro:'A sealed submerged-arc furnace was used to vitrify foundry waste containing metal-contaminated dust.',
     facts:[['Furnace','1 MW submerged-arc system'],['Feedstock','Foundry wastes and contaminated dust'],['Treatment','Vitrification'],['Project contributors','MeltTran and PEAT']],
     sections:[['The engineering','The process melted the mineral fraction and incorporated dust into a vitrified slag. The equipment train included provision for metals recovery and a syngas oxidiser.'],['Project history','The team’s historical case record describes the application as a means of encapsulating foundry dust for safer handling and disposal.'],['Industrial relevance','The case adds mineral-treatment experience to the engineering record, showing how furnace configuration and material chemistry shape the handling of industrial residues.']],
-    sources:'CASE Studies, project 2; PEAT project summary.'
+    sources:'Source: team case history and PEAT project summary (available on request).'
   },
   {
     id:'hanjung',title:'Hanjung waste-treatment pilot',location:'South Korea',period:'Historical demonstration programme',category:'Test programmes',application:'Graphite-arc treatment & vitrification',
@@ -52,7 +52,7 @@ export const projectCases = [
     intro:'A smaller plasma system was constructed and tested for a US Department of Energy laboratory programme involving hazardous and medical waste.',
     facts:[['Programme','Lawrence Livermore National Laboratory'],['Equipment scale','Up to 150 kg/h'],['Feedstocks','Hazardous and medical wastes'],['Period','Construction and testing, 1999–2000']],
     sections:[['The engineering','The SUI project summary describes a smaller system within the same historical plasma-technology programme as the Huntsville work. It was a separate piece of equipment from the 1 MW Huntsville installation.'],['Project history','The record describes a short test programme in 1999–2000 and the equipment being returned to Lawrence Livermore after testing.'],['Industrial relevance','Smaller-scale trials offer a route to studying demanding feedstocks and treatment requirements before committing to a larger site configuration.']],
-    sources:'SUI #1 plasma gasification project summary, Lawrence Livermore test-system account.'
+    sources:'SUI #1 project summary, Lawrence Livermore test-system account.'
   },
   {
     id:'materials-development',title:'Ash-derived glass-ceramic development',location:'MeltTran historical test programme',period:'Technical summaries, August 2021',category:'Test programmes',application:'Mineral products & materials development',

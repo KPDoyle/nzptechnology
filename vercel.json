@@ -2,6 +2,13 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
+  "redirects": [
+    {
+      "source": "/partners",
+      "destination": "/licensing",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!assets/|favicon.svg|logo.svg|logo-white.svg|plant.webp|fonts.css|robots.txt|sitemap.xml|nzp-project-guide.txt).*)",

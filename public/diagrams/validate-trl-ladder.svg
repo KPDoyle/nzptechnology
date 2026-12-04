@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730" role="img" aria-labelledby="validate-trl-ladder-t validate-trl-ladder-d" font-family="Inter, Arial, sans-serif">
+<title id="validate-trl-ladder-t">Technology readiness levels and how NZP describes its maturity</title>
+<desc id="validate-trl-ladder-d">Generic technology readiness scale, TRL 1 to 9, with what each level proves. NZP does not assign a whole-system TRL number. Approved wording: key conversion components and predecessor applications have operated at relevant scale; the current integrated NZP configuration requires project-specific validation. Next step: project-specific validation through representative operating evidence.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#009ac0"/></marker></defs>
+<text x="20" y="30" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">THE STANDARD TRL SCALE · FOR REFERENCE</text>
+<rect x="24" y="230" width="122" height="70" rx="4" fill="#dff1f5"/>
+<text x="38" y="258" font-size="17" font-weight="600" fill="#073d58">TRL 1</text>
+<rect x="152" y="206" width="122" height="94" rx="4" fill="#c5e6ee"/>
+<text x="166" y="234" font-size="17" font-weight="600" fill="#073d58">TRL 2</text>
+<rect x="280" y="182" width="122" height="118" rx="4" fill="#a7d9e6"/>
+<text x="294" y="210" font-size="17" font-weight="600" fill="#073d58">TRL 3</text>
+<rect x="408" y="158" width="122" height="142" rx="4" fill="#86cbdc"/>
+<text x="422" y="186" font-size="17" font-weight="600" fill="#073d58">TRL 4</text>
+<rect x="536" y="134" width="122" height="166" rx="4" fill="#5fb9d0"/>
+<text x="550" y="162" font-size="17" font-weight="600" fill="#fff">TRL 5</text>
+<rect x="664" y="110" width="122" height="190" rx="4" fill="#2f9fc4"/>
+<text x="678" y="138" font-size="17" font-weight="600" fill="#fff">TRL 6</text>
+<rect x="792" y="86" width="122" height="214" rx="4" fill="#1674bc"/>
+<text x="806" y="114" font-size="17" font-weight="600" fill="#fff">TRL 7</text>
+<rect x="920" y="62" width="122" height="238" rx="4" fill="#0d5b92"/>
+<text x="934" y="90" font-size="17" font-weight="600" fill="#fff">TRL 8</text>
+<rect x="1048" y="38" width="122" height="262" rx="4" fill="#073d58"/>
+<text x="1062" y="66" font-size="17" font-weight="600" fill="#fff">TRL 9</text>
+<text x="26" y="326" font-size="14.5" font-weight="600" fill="#073d58">Basic principles</text>
+<text x="26" y="344" font-size="14.5" font-weight="600" fill="#073d58">observed</text>
+<path d="M26 386 H142" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="26" y="432" font-size="14" fill="#58707c">The science</text>
+<text x="26" y="450" font-size="14" fill="#58707c">works in</text>
+<text x="26" y="468" font-size="14" fill="#58707c">principle</text>
+<text x="154" y="326" font-size="14.5" font-weight="600" fill="#073d58">Concept</text>
+<text x="154" y="344" font-size="14.5" font-weight="600" fill="#073d58">formulated</text>
+<path d="M154 386 H270" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="154" y="432" font-size="14" fill="#58707c">A practical</text>
+<text x="154" y="450" font-size="14" fill="#58707c">application is</text>
+<text x="154" y="468" font-size="14" fill="#58707c">defined</text>
+<text x="282" y="326" font-size="14.5" font-weight="600" fill="#073d58">Experimental</text>
+<text x="282" y="344" font-size="14.5" font-weight="600" fill="#073d58">proof of</text>
+<text x="282" y="362" font-size="14.5" font-weight="600" fill="#073d58">concept</text>
+<path d="M282 386 H398" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="282" y="432" font-size="14" fill="#58707c">Key function</text>
+<text x="282" y="450" font-size="14" fill="#58707c">shown by</text>
+<text x="282" y="468" font-size="14" fill="#58707c">experiment</text>
+<text x="410" y="326" font-size="14.5" font-weight="600" fill="#073d58">Validated in the</text>
+<text x="410" y="344" font-size="14.5" font-weight="600" fill="#073d58">laboratory</text>
+<path d="M410 386 H526" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="410" y="432" font-size="14" fill="#58707c">Components</text>
+<text x="410" y="450" font-size="14" fill="#58707c">work together in</text>
+<text x="410" y="468" font-size="14" fill="#58707c">the lab</text>
+<text x="538" y="326" font-size="14.5" font-weight="600" fill="#073d58">Validated in a</text>
+<text x="538" y="344" font-size="14.5" font-weight="600" fill="#073d58">relevant</text>
+<text x="538" y="362" font-size="14.5" font-weight="600" fill="#073d58">environment</text>
+<path d="M538 386 H654" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="538" y="432" font-size="14" fill="#58707c">Components</text>
+<text x="538" y="450" font-size="14" fill="#58707c">work in a</text>
+<text x="538" y="468" font-size="14" fill="#58707c">relevant</text>
+<text x="538" y="486" font-size="14" fill="#58707c">environment</text>
+<text x="666" y="326" font-size="14.5" font-weight="600" fill="#073d58">Demonstrated</text>
+<text x="666" y="344" font-size="14.5" font-weight="600" fill="#073d58">in a relevant</text>
+<text x="666" y="362" font-size="14.5" font-weight="600" fill="#073d58">environment</text>
+<path d="M666 386 H782" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="666" y="432" font-size="14" fill="#58707c">A prototype</text>
+<text x="666" y="450" font-size="14" fill="#58707c">works in a</text>
+<text x="666" y="468" font-size="14" fill="#58707c">relevant</text>
+<text x="666" y="486" font-size="14" fill="#58707c">environment</text>
+<text x="794" y="326" font-size="14.5" font-weight="600" fill="#073d58">Prototype in an</text>
+<text x="794" y="344" font-size="14.5" font-weight="600" fill="#073d58">operational</text>
+<text x="794" y="362" font-size="14.5" font-weight="600" fill="#073d58">environment</text>
+<path d="M794 386 H910" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="794" y="432" font-size="14" fill="#58707c">A prototype</text>
+<text x="794" y="450" font-size="14" fill="#58707c">works in real</text>
+<text x="794" y="468" font-size="14" fill="#58707c">operating</text>
+<text x="794" y="486" font-size="14" fill="#58707c">conditions</text>
+<text x="922" y="326" font-size="14.5" font-weight="600" fill="#073d58">System</text>
+<text x="922" y="344" font-size="14.5" font-weight="600" fill="#073d58">complete and</text>
+<text x="922" y="362" font-size="14.5" font-weight="600" fill="#073d58">qualified</text>
+<path d="M922 386 H1038" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="922" y="432" font-size="14" fill="#58707c">The complete</text>
+<text x="922" y="450" font-size="14" fill="#58707c">system is</text>
+<text x="922" y="468" font-size="14" fill="#58707c">qualified</text>
+<text x="1050" y="326" font-size="14.5" font-weight="600" fill="#073d58">Proven in</text>
+<text x="1050" y="344" font-size="14.5" font-weight="600" fill="#073d58">operation</text>
+<path d="M1050 386 H1166" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="1050" y="432" font-size="14" fill="#58707c">The system is</text>
+<text x="1050" y="450" font-size="14" fill="#58707c">proven in</text>
+<text x="1050" y="468" font-size="14" fill="#58707c">operation</text>
+<text x="26" y="406" font-size="11" font-weight="600" fill="#58707c" letter-spacing="0.13em">WHAT EACH LEVEL SHOWS</text>
+<text x="1176" y="468" font-size="12" fill="#14394a"></text>
+<rect x="24" y="518" width="700" height="172" rx="6" fill="#f1f6f8" stroke="#009ac0" stroke-width="2"/>
+<text x="46" y="548" font-size="12" font-weight="600" fill="#073d58" letter-spacing="0.13em">HOW MATURE IS THE TECHNOLOGY?</text>
+<text x="46" y="582" font-size="19" font-weight="500" fill="#073d58">Key conversion components and predecessor applications have</text>
+<text x="46" y="609" font-size="19" font-weight="500" fill="#073d58">operated at relevant scale; the current integrated NZP configuration</text>
+<text x="46" y="636" font-size="19" font-weight="500" fill="#073d58">requires project-specific validation.</text>
+<rect x="748" y="518" width="428" height="170" rx="6" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="770" y="548" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">THE NEXT STEP</text>
+<text x="770" y="578" font-size="16.5" fill="#14394a">Project-specific validation through representative</text>
+<text x="770" y="601" font-size="16.5" fill="#14394a">operating evidence, before quantified</text>
+<text x="770" y="624" font-size="16.5" fill="#14394a">performance claims are treated as demonstrated.</text>
+<text x="770" y="676" font-size="14" font-weight="500" fill="#58707c">NZP does not assign a whole-system TRL number.</text>
+</svg>
