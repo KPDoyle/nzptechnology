@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" role="img" aria-labelledby="solution-flow-waste-resource-recovery-t solution-flow-waste-resource-recovery-d" font-family="Inter, Arial, sans-serif">
+<title id="solution-flow-waste-resource-recovery-t">Waste &amp; resource recovery: from feedstock to potential outputs</title>
+<desc id="solution-flow-waste-resource-recovery-d">Input-to-output diagram for Waste &amp; resource recovery. Feedstocks to screen: Industrial carbon-bearing residuals; Qualified RDF / SRF; Mixed commercial residuals; Biogenic process residues. Process: Conversion core; Gas clean-up and conditioning. Potential outputs: Conditioned syngas; Power and recoverable heat; Hydrogen and CO; Potential recovered metals and vitrified material. Illustrative; configured around feedstock, site and demand for each project.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 z" fill="#009ac0"/></marker></defs>
+<text x="20" y="30" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">WASTE &amp; RESOURCE RECOVERY · ILLUSTRATIVE FLOW</text>
+<rect x="20" y="56" width="300" height="330" rx="6" fill="#f1f6f8" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="40" y="88" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">FEEDSTOCKS TO SCREEN</text>
+<rect x="34" y="101.0" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="125.75" font-size="15" font-weight="500" fill="#073d58">Industrial carbon-bearing</text>
+<text x="50" y="144.75" font-size="15" font-weight="500" fill="#073d58">residuals</text>
+<rect x="34" y="171.5" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="205.75" font-size="15" font-weight="500" fill="#073d58">Qualified RDF / SRF</text>
+<rect x="34" y="242.0" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="276.25" font-size="15" font-weight="500" fill="#073d58">Mixed commercial residuals</text>
+<rect x="34" y="312.5" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="50" y="346.75" font-size="15" font-weight="500" fill="#073d58">Biogenic process residues</text>
+<rect x="780" y="56" width="300" height="330" rx="6" fill="#f1f6f8" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="800" y="88" font-size="12" font-weight="600" fill="#009ac0" letter-spacing="0.13em">POTENTIAL OUTPUTS</text>
+<rect x="794" y="101.0" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="135.25" font-size="15" font-weight="500" fill="#073d58">Conditioned syngas</text>
+<rect x="794" y="171.5" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="205.75" font-size="15" font-weight="500" fill="#073d58">Power and recoverable heat</text>
+<rect x="794" y="242.0" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="276.25" font-size="15" font-weight="500" fill="#073d58">Hydrogen and CO</text>
+<rect x="794" y="312.5" width="272" height="58.5" rx="4" fill="#fff" stroke="#d5e1e7" stroke-width="1.5"/>
+<text x="810" y="337.25" font-size="15" font-weight="500" fill="#073d58">Potential recovered metals and</text>
+<text x="810" y="356.25" font-size="15" font-weight="500" fill="#073d58">vitrified material</text>
+<path d="M322 158.0 L392 158.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M707 284.0 L776 284.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="395" y="110.0" width="310" height="96" rx="6" fill="#fff" stroke="#073d58" stroke-width="2"/>
+<text x="550.0" y="146.0" font-size="17" font-weight="600" fill="#073d58" text-anchor="middle">Conversion core</text>
+<text x="550.0" y="165.0" font-size="14" fill="#58707c" text-anchor="middle">Graphite-electrode submerged-arc</text>
+<text x="550.0" y="183.0" font-size="14" fill="#58707c" text-anchor="middle">furnace</text>
+<path d="M550.0 208.0 L550.0 233.0" fill="none" stroke="#009ac0" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="395" y="236.0" width="310" height="96" rx="6" fill="#fff" stroke="#073d58" stroke-width="2"/>
+<text x="550.0" y="281.0" font-size="17" font-weight="600" fill="#073d58" text-anchor="middle">Gas clean-up and conditioning</text>
+<text x="550.0" y="303.0" font-size="14" fill="#58707c" text-anchor="middle">Raw syngas prepared for its use</text>
+<text x="20" y="424" font-size="14.5" font-weight="500" fill="#14394a">Composition, moisture, ash, calorific value and contaminants are checked on representative feedstock.</text>
+<text x="20" y="448" font-size="14" fill="#58707c">Illustrative. Each project is configured around qualified feedstock, a suitable site and nearby demand.</text>
+</svg>

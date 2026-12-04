@@ -90,6 +90,9 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
           <p>No whole-system TRL number is stated. Technology maturity is assessed by subsystem and integrated duty through independent engineering review and representative operating evidence.</p>
         </div>
       </div>
+      <div className="diagram-container" style={{marginTop:'3rem'}}>
+        <img src="/diagrams/validate-trl-ladder.svg" alt="Standard TRL 1 to 9 scale with what each level shows, the approved maturity wording, and the next step. NZP is not assigned a TRL number." width="1000" height="700" loading="lazy" style={{maxWidth:'100%',height:'auto'}}/>
+      </div>
     </section>
 
     <section className="section container split-section">
