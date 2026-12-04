@@ -9,7 +9,7 @@ export const sections = [
     "items": [
       {
         "title": "Steel & metals",
-        "description": "Assess carbon-bearing residuals, useful heat and reducing-gas requirements alongside the site’s existing process. Process-gas reuse needs a separate composition and integration assessment.",
+        "description": "Assess carbon-bearing residuals, useful heat and the site's need for a reducing gas such as CO or hydrogen alongside the site’s existing process. Process-gas reuse needs a separate composition and integration assessment.",
         "inputs": [
           "Residual and process-gas composition",
           "Furnace interfaces and utilities",
@@ -73,8 +73,8 @@ export const sections = [
     "slug": "feedstocks",
     "label": "Feedstocks",
     "eyebrow": "Start with the material",
-    "title": "The right questions before the right configuration.",
-    "description": "A material’s name does not establish its suitability. Composition, variability, preparation and supply certainty shape what a project can practically deliver.",
+    "title": "Which residual materials can NZP consider?",
+    "description": "Suitability depends on composition, variability, preparation and supply certainty. These are the first things we ask about. A material's name does not establish its suitability.",
     "note": "Acceptance is subject to representative analysis, trials where needed, engineering and permits. Mineral-rich material requires a distinct assessment; it is not automatically an energy feedstock.",
     "items": [
       {
@@ -153,7 +153,7 @@ export const sections = [
     "slug": "products",
     "label": "Products & Applications",
     "eyebrow": "Build around useful demand",
-    "title": "Design around what your customers can use.",
+    "title": "Start from what your buyer needs.",
     "description": "Syngas, power, heat, hydrogen, CO, fuels and chemicals. Configure around the buyer's specification and delivery requirements.",
     "note": "Downstream products are potential pathways requiring specialist synthesis technology and project validation. NZP does not claim to produce every product listed in one standard plant.",
     "items": [
@@ -240,10 +240,10 @@ export const sections = [
     ]
   },
   {
-    "slug": "partners",
+    "slug": "licensing",
     "label": "Licensing & commercial models",
     "eyebrow": "Work together with defined roles",
-    "title": "Your industrial expertise. Our conversion technology. Shared opportunity.",
+    "title": "How we work with partners, licensees and customers.",
     "description": "Define roles for feedstock, conversion, engineering and offtake. Each project specifies responsibilities before committing capital.",
     "note": "Partner appointments, licensing rights, territory, commercial terms and performance obligations are defined by project-specific agreements. No supplier endorsement or signed partnership is implied by these role descriptions.",
     "items": [
@@ -381,9 +381,9 @@ export const sections = [
   },
   {
     "slug": "ai-modelling",
-    "label": "AI & Modelling",
+    "label": "Modelling & analysis",
     "eyebrow": "Decision support with a clear basis",
-    "title": "Better questions. Explicit assumptions.",
+    "title": "Modelling that shows its assumptions.",
     "description": "Mass and energy balances, equipment sizing and sensitivity around defined project assumptions.",
     "note": "The live calculator uses transparent arithmetic. This website does not run an AI engineering model, predict feedstock yields or provide an automated investment decision. Engineering results require a documented model and review.",
     "items": [
@@ -489,7 +489,7 @@ export const sections = [
       },
       {
         "title": "Industry organisations & standards",
-        "description": "Participation should support technical learning, market access and relevant standards. Association links are distinct from membership status.",
+        "description": "We are open to standards and industry-body work that supports validation and market access.",
         "inputs": [
           "Organisation relevance",
           "Participation and membership confirmation",
@@ -523,7 +523,7 @@ export const sections = [
     "slug": "resources",
     "label": "Resources",
     "eyebrow": "A practical technical library",
-    "title": "Useful information. Ready for the next discussion.",
+    "title": "Checklists to prepare your project screen.",
     "description": "Download NZP’s introductory checklists, explore explanatory articles and understand the evidence required to move a project forward.",
     "note": "These are introductory NZP guides, not plant specifications, operating manuals or validated performance reports. Project-specific documents and confidential records are discussed separately.",
     "items": [
@@ -590,4 +590,4 @@ export const sections = [
     ]
   }
 ];
-export const navigationGroups = [["Solutions", [["Overview", "/solutions"], ["Industries / Markets", "/industries"], ["Feedstocks", "/feedstocks"], ["Products & Applications", "/products"]]], ["Technology", [["Platform", "/platform"], ["Technology & IP", "/technology-ip"], ["AI & Modelling", "/ai-modelling"], ["How we validate", "/how-we-validate"]]], ["Projects", [["Development process", "/projects"], ["Licensing & commercial models", "/partners"], ["Project economics", "/economics"]]], ["Knowledge", [["Evidence", "/evidence"], ["Research & collaboration", "/research"], ["Resources", "/resources"], ["Independent Reports and White Papers", "/knowledge/independent-reports"], ["Insights", "/insights"], ["Questions & answers", "/faq"]]]];
+export const navigationGroups = [["Solutions", [["Overview", "/solutions"], ["Industries / Markets", "/industries"], ["Feedstocks", "/feedstocks"], ["Products & Applications", "/products"]]], ["Technology", [["Platform", "/platform"], ["Technology & IP", "/technology-ip"], ["Modelling & analysis", "/ai-modelling"], ["How we validate", "/how-we-validate"]]], ["Projects", [["Development process", "/projects"], ["Licensing & commercial models", "/licensing"], ["Project economics", "/economics"]]], ["Knowledge", [["Evidence", "/evidence"], ["Research & collaboration", "/research"], ["Resources", "/resources"], ["Independent Reports and White Papers", "/knowledge/independent-reports"], ["Insights", "/insights"], ["Questions & answers", "/faq"]]]];
