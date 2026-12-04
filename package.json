@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "node scripts/build.mjs && node scripts/prerender.mjs",
-    "preview": "vite preview --host 0.0.0.0"
+    "build": "node scripts/test-economics.mjs && node scripts/build.mjs && node scripts/prerender.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node scripts/test-economics.mjs"
   },
   "dependencies": {
     "lucide-react": "0.468.0",
