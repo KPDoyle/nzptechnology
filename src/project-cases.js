@@ -52,7 +52,7 @@ export const projectCases = [
     intro:'A smaller plasma system was constructed and tested for a US Department of Energy laboratory programme involving hazardous and medical waste.',
     facts:[['Programme','Lawrence Livermore National Laboratory'],['Equipment scale','Up to 150 kg/h'],['Feedstocks','Hazardous and medical wastes'],['Period','Construction and testing, 1999–2000']],
     sections:[['The engineering','The SUI project summary describes a smaller system within the same historical plasma-technology programme as the Huntsville work. It was a separate piece of equipment from the 1 MW Huntsville installation.'],['Project history','The record describes a short test programme in 1999–2000 and the equipment being returned to Lawrence Livermore after testing.'],['Industrial relevance','Smaller-scale trials offer a route to studying demanding feedstocks and treatment requirements before committing to a larger site configuration.']],
-    sources:'SUI #1 plasma gasification project summary, Lawrence Livermore test-system account.'
+    sources:'SUI #1 project summary, Lawrence Livermore test-system account.'
   },
   {
     id:'materials-development',title:'Ash-derived glass-ceramic development',location:'MeltTran historical test programme',period:'Technical summaries, August 2021',category:'Test programmes',application:'Mineral products & materials development',
