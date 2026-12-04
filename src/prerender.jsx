@@ -33,7 +33,7 @@ function buildRoutes() {
   routes.push(['/evidence', 'Engineering heritage & evidence', 'Explore NZP engineering heritage, original project photographs, independent industrial examples, resource recovery and historical process modelling.']);
   routes.push(['/how-we-validate', 'How we validate', 'Technology-class evidence, INEL/USBM 1996 test data, and what each project must prove through representative validation.']);
   routes.push(['/about', 'About Net Zero Platforms', 'Net Zero Platforms Europe Ltd develops modular Waste-to-Value projects. Technology know-how and commercial experience for Waste-to-Value project development.']);
-  routes.push(['/economics', 'Project economics | Net Zero Platforms', 'What has to be true for a project to work. Explore treatment, energy, operating cost and capital assumptions.']);
+  routes.push(['/economics', 'The Economics of Waste-to-Value | Net Zero Platforms', 'A new economic model for waste treatment, industrial feedstocks and energy production. Explore NZP modular platform economics, industrial gas production and commercial applications.']);
   routes.push(['/insights', 'NZP Insights', 'Practical explanations of syngas, feedstock, carbon boundaries and industrial integration.']);
   
   insights.forEach(a => {
