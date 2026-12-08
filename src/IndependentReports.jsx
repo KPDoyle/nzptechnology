@@ -33,7 +33,7 @@ export function Filter({label,value,onChange,options,all}) {
 }
 
 function Priority({doc}) {
-  return <span className="reading-priority"><span aria-hidden="true">{'★'.repeat(doc.priority)}</span> {priorities[doc.priority]}</span>;
+  return <span className="reading-priority"><span aria-hidden="true">{'★'.repeat(doc.priority)}</span> {priorities[doc.priority]}{doc.coreRank && ` · #${doc.coreRank}`}</span>;
 }
 
 function accessLabel(doc) {
@@ -70,7 +70,11 @@ export function LibraryPage({libraryData}) {
   const results=useMemo(()=>records.filter(({doc,format,index})=>
     matchesQuery(index,query) && (!topic||doc.category===topic) && (!type||format===type)
     && (!year||String(doc.year)===year) && (!priority||String(doc.priority)===priority)
-  ).sort((a,b)=>b.doc.priority-a.doc.priority || Number(b.doc.id==='D262')-Number(a.doc.id==='D262') || a.doc.title.localeCompare(b.doc.title,'en')),[records,query,topic,type,year,priority]);
+  ).sort(({doc: a}, {doc: b}) =>
+    b.priority - a.priority ||
+    (a.coreRank ?? Number.MAX_SAFE_INTEGER) - (b.coreRank ?? Number.MAX_SAFE_INTEGER) ||
+    a.title.localeCompare(b.title, 'en')
+  ),[records,query,topic,type,year,priority]);
   const active=Boolean(query||topic||type||year||priority);
   return <>
     <LibraryHeader title="Independent Reports and White Papers" description="Browse project records, independent studies and technical references on waste conversion, industrial gases and resource recovery."/>
@@ -87,7 +91,7 @@ export function LibraryPage({libraryData}) {
       <div className="library-results"><strong aria-live="polite">{results.length} of {docs.length} documents</strong>
         {active&&<button type="button" onClick={()=>setParams({},{replace:true})}>Clear filters</button>}
       </div>
-      <p className="library-priority-key">Reading priority reflects relevance to NZP. Three stars identify core project and technical records, two mark supporting studies and one marks background reading.</p>
+      <p className="library-priority-key">Start with the <Link to={cataloguePath+'?priority=3'}>top 10 Core documents</Link>, listed in recommended reading order. Supporting studies explore individual topics. Background reading covers the wider industry.</p>
       {results.length===0&&<div className="catalogue-empty"><h2>No matching documents</h2><p>Try a surname, project name or a broader filter.</p></div>}
       <div className="catalogue-grid research-cards">{results.map(({doc})=>
         <article key={doc.id} className="catalogue-card research-card">

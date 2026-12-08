@@ -640,7 +640,8 @@
       "figures": [],
       "affiliation": "third-party",
       "relevance": "Technology-class or sector context",
-      "priority": 2
+      "priority": 3,
+      "coreRank": 9
     },
     {
       "id": "D038",
@@ -2497,7 +2498,8 @@
       ],
       "affiliation": "third-party",
       "relevance": "Technology-class or sector context",
-      "priority": 2
+      "priority": 3,
+      "coreRank": 10
     },
     {
       "id": "D143",
@@ -2803,7 +2805,8 @@
       "figures": [],
       "affiliation": "third-party",
       "relevance": "Technology-class or sector context",
-      "priority": 2
+      "priority": 3,
+      "coreRank": 8
     },
     {
       "id": "D162",
@@ -3270,7 +3273,8 @@
       "priority": 3,
       "keywords": [
         "Tom Eddy"
-      ]
+      ],
+      "coreRank": 5
     },
     {
       "id": "D196",
@@ -3334,7 +3338,8 @@
       "keywords": [
         "Nick Soelberg",
         "Tom Eddy"
-      ]
+      ],
+      "coreRank": 3
     },
     {
       "id": "D200",
@@ -4555,7 +4560,8 @@
         "mass and energy balance"
       ],
       "evidencePath": "/evidence#historical-model",
-      "priority": 3
+      "priority": 3,
+      "coreRank": 1
     },
     {
       "year": "1996",
@@ -4593,7 +4599,8 @@
         "Albany"
       ],
       "evidencePath": "/evidence#albany-arc-melter",
-      "priority": 3
+      "priority": 3,
+      "coreRank": 2
     },
     {
       "year": "1995",
@@ -4626,7 +4633,8 @@
         "USBM"
       ],
       "evidencePath": "/evidence#albany-arc-melter",
-      "priority": 2
+      "priority": 3,
+      "coreRank": 7
     },
     {
       "year": "2014",
@@ -4708,7 +4716,8 @@
         "materials development"
       ],
       "evidencePath": "/evidence#materials-development",
-      "priority": 3
+      "priority": 3,
+      "coreRank": 6
     },
     {
       "year": null,
@@ -4736,7 +4745,8 @@
         "Hydrocore"
       ],
       "evidencePath": "/evidence#misty-mountain",
-      "priority": 3
+      "priority": 3,
+      "coreRank": 4
     }
   ]
 }
