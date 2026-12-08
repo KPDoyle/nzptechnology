@@ -1,25 +1,26 @@
 {
   "title": "Independent Reports and White Papers",
   "sourceFolderName": "Independant Reports and White Papers",
-  "generatedAt": "2026-12-03T15:20:00+00:00",
+  "generatedAt": "2026-12-08",
   "timezoneNote": "Times in this package are Europe/London (UTC+0) unless a URL or citation carries its own zone.",
   "counts": {
-    "included": 217,
+    "included": 224,
     "download": 71,
-    "external": 146,
-    "externalUrlFound": 126,
-    "externalUrlMissing": 20,
+    "external": 150,
+    "externalUrlFound": 131,
+    "externalUrlMissing": 19,
     "covers": 217,
-    "figures": 18
+    "figures": 18,
+    "request": 3
   },
   "categories": [
     {
       "name": "Plasma, arc-furnace & gasification technology",
-      "count": 61
+      "count": 64
     },
     {
       "name": "Gasification & biofuels (syngas to fuels)",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Hydrogen & green hydrogen",
@@ -35,7 +36,7 @@
     },
     {
       "name": "Steel, EAF off-gas & energy recovery",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Waste-to-energy & waste management",
@@ -43,11 +44,11 @@
     },
     {
       "name": "Hazardous waste & residue treatment",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Environmental permits & regulatory filings",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Patents & IP",
@@ -78,7 +79,8 @@
       "cover": "D001.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D002",
@@ -102,7 +104,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D006",
@@ -121,7 +124,8 @@
       "cover": "D006.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D007",
@@ -145,7 +149,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D008",
@@ -164,7 +169,8 @@
       "cover": "D008.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D011",
@@ -183,7 +189,8 @@
       "cover": "D011.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D012",
@@ -202,7 +209,8 @@
       "cover": "D012.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D014",
@@ -221,7 +229,8 @@
       "cover": "D014.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D015",
@@ -240,7 +249,8 @@
       "cover": "D015.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D017",
@@ -259,7 +269,8 @@
       "cover": "D017.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D019",
@@ -278,7 +289,8 @@
       "cover": "D019.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D020",
@@ -297,7 +309,8 @@
       "cover": "D020.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D022",
@@ -316,7 +329,8 @@
       "cover": "D022.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D023",
@@ -335,7 +349,8 @@
       "cover": "D023.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D024",
@@ -359,7 +374,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D025",
@@ -378,7 +394,8 @@
       "cover": "D025.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D026",
@@ -397,7 +414,8 @@
       "cover": "D026.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D027",
@@ -416,7 +434,8 @@
       "cover": "D027.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D028",
@@ -435,7 +454,8 @@
       "cover": "D028.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D029",
@@ -454,7 +474,8 @@
       "cover": "D029.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D030",
@@ -473,7 +494,8 @@
       "cover": "D030.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D031",
@@ -492,7 +514,8 @@
       "cover": "D031.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D032",
@@ -511,7 +534,8 @@
       "cover": "D032.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D033",
@@ -530,7 +554,8 @@
       "cover": "D033.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D034",
@@ -554,7 +579,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D035",
@@ -573,7 +599,8 @@
       "cover": "D035.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D036",
@@ -592,7 +619,8 @@
       "cover": "D036.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D037",
@@ -611,7 +639,8 @@
       "cover": "D037.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D038",
@@ -630,7 +659,8 @@
       "cover": "D038.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D040",
@@ -649,7 +679,8 @@
       "cover": "D040.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D041",
@@ -668,7 +699,8 @@
       "cover": "D041.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D042",
@@ -687,7 +719,8 @@
       "cover": "D042.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D043",
@@ -706,7 +739,8 @@
       "cover": "D043.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D044",
@@ -725,7 +759,8 @@
       "cover": "D044.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D045",
@@ -749,7 +784,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D046",
@@ -768,7 +804,8 @@
       "cover": "D046.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D047",
@@ -792,7 +829,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D048",
@@ -811,7 +849,8 @@
       "cover": "D048.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D049",
@@ -830,7 +869,8 @@
       "cover": "D049.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D050",
@@ -849,7 +889,8 @@
       "cover": "D050.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D052",
@@ -868,7 +909,8 @@
       "cover": "D052.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D053",
@@ -887,7 +929,8 @@
       "cover": "D053.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D054",
@@ -906,7 +949,8 @@
       "cover": "D054.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D056",
@@ -925,7 +969,8 @@
       "cover": "D056.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D057",
@@ -944,7 +989,8 @@
       "cover": "D057.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D058",
@@ -963,7 +1009,8 @@
       "cover": "D058.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D059",
@@ -982,7 +1029,8 @@
       "cover": "D059.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D060",
@@ -1001,7 +1049,8 @@
       "cover": "D060.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D061",
@@ -1025,7 +1074,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D062",
@@ -1044,7 +1094,8 @@
       "cover": "D062.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D063",
@@ -1068,7 +1119,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D064",
@@ -1087,7 +1139,8 @@
       "cover": "D064.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D065",
@@ -1106,7 +1159,8 @@
       "cover": "D065.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D066",
@@ -1125,7 +1179,8 @@
       "cover": "D066.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D067",
@@ -1144,7 +1199,8 @@
       "cover": "D067.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D068",
@@ -1163,7 +1219,8 @@
       "cover": "D068.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D069",
@@ -1182,7 +1239,8 @@
       "cover": "D069.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D070",
@@ -1206,7 +1264,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D071",
@@ -1225,7 +1284,8 @@
       "cover": "D071.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D072",
@@ -1244,7 +1304,8 @@
       "cover": "D072.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D073",
@@ -1268,7 +1329,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D074",
@@ -1287,7 +1349,8 @@
       "cover": "D074.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D075",
@@ -1306,7 +1369,8 @@
       "cover": "D075.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D076",
@@ -1325,7 +1389,8 @@
       "cover": "D076.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D077",
@@ -1344,7 +1409,8 @@
       "cover": "D077.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D078",
@@ -1363,7 +1429,8 @@
       "cover": "D078.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D079",
@@ -1382,7 +1449,8 @@
       "cover": "D079.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D080",
@@ -1401,7 +1469,8 @@
       "cover": "D080.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D081",
@@ -1420,7 +1489,8 @@
       "cover": "D081.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D082",
@@ -1439,7 +1509,8 @@
       "cover": "D082.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D085",
@@ -1458,7 +1529,8 @@
       "cover": "D085.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D086",
@@ -1477,7 +1549,8 @@
       "cover": "D086.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D088",
@@ -1496,7 +1569,8 @@
       "cover": "D088.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D089",
@@ -1515,7 +1589,8 @@
       "cover": "D089.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D092",
@@ -1534,7 +1609,8 @@
       "cover": "D092.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D093",
@@ -1553,7 +1629,8 @@
       "cover": "D093.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D094",
@@ -1572,7 +1649,8 @@
       "cover": "D094.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D095",
@@ -1591,7 +1669,8 @@
       "cover": "D095.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D096",
@@ -1610,7 +1689,8 @@
       "cover": "D096.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D097",
@@ -1629,7 +1709,8 @@
       "cover": "D097.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D098",
@@ -1648,7 +1729,8 @@
       "cover": "D098.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D099",
@@ -1667,7 +1749,8 @@
       "cover": "D099.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D100",
@@ -1686,7 +1769,8 @@
       "cover": "D100.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D101",
@@ -1705,7 +1789,8 @@
       "cover": "D101.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D102",
@@ -1724,7 +1809,8 @@
       "cover": "D102.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D106",
@@ -1743,7 +1829,8 @@
       "cover": "D106.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D107",
@@ -1762,7 +1849,8 @@
       "cover": "D107.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D108",
@@ -1781,7 +1869,8 @@
       "cover": "D108.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D109",
@@ -1800,7 +1889,8 @@
       "cover": "D109.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D110",
@@ -1819,7 +1909,8 @@
       "cover": "D110.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D111",
@@ -1838,7 +1929,8 @@
       "cover": "D111.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D112",
@@ -1857,7 +1949,8 @@
       "cover": "D112.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D113",
@@ -1876,7 +1969,8 @@
       "cover": "D113.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D115",
@@ -1895,7 +1989,8 @@
       "cover": "D115.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D116",
@@ -1914,7 +2009,8 @@
       "cover": "D116.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D117",
@@ -1933,7 +2029,8 @@
       "cover": "D117.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D118",
@@ -1952,7 +2049,8 @@
       "cover": "D118.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D119",
@@ -1971,7 +2069,8 @@
       "cover": "D119.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D120",
@@ -1990,7 +2089,8 @@
       "cover": "D120.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D121",
@@ -2009,7 +2109,8 @@
       "cover": "D121.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D122",
@@ -2028,7 +2129,8 @@
       "cover": "D122.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D123",
@@ -2047,7 +2149,8 @@
       "cover": "D123.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D124",
@@ -2066,7 +2169,8 @@
       "cover": "D124.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D125",
@@ -2085,7 +2189,8 @@
       "cover": "D125.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D127",
@@ -2104,7 +2209,8 @@
       "cover": "D127.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D128",
@@ -2123,7 +2229,8 @@
       "cover": "D128.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D129",
@@ -2147,7 +2254,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D130",
@@ -2166,7 +2274,8 @@
       "cover": "D130.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D131",
@@ -2185,7 +2294,8 @@
       "cover": "D131.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D132",
@@ -2204,7 +2314,8 @@
       "cover": "D132.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D133",
@@ -2223,7 +2334,8 @@
       "cover": "D133.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D135",
@@ -2242,7 +2354,8 @@
       "cover": "D135.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D136",
@@ -2278,7 +2391,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D138",
@@ -2297,7 +2411,8 @@
       "cover": "D138.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D139",
@@ -2316,7 +2431,8 @@
       "cover": "D139.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D140",
@@ -2335,7 +2451,8 @@
       "cover": "D140.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D141",
@@ -2354,7 +2471,8 @@
       "cover": "D141.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D142",
@@ -2378,7 +2496,8 @@
         }
       ],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D143",
@@ -2397,7 +2516,8 @@
       "cover": "D143.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D144",
@@ -2416,7 +2536,8 @@
       "cover": "D144.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D145",
@@ -2435,7 +2556,9 @@
       "cover": "D145.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Regulatory context"
+      "relevance": "Regulatory context",
+      "priority": 2,
+      "evidencePath": "/evidence#cc-metals"
     },
     {
       "id": "D146",
@@ -2454,7 +2577,9 @@
       "cover": "D146.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Regulatory context"
+      "relevance": "Regulatory context",
+      "priority": 2,
+      "evidencePath": "/evidence#cc-metals"
     },
     {
       "id": "D147",
@@ -2473,7 +2598,9 @@
       "cover": "D147.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Regulatory context"
+      "relevance": "Regulatory context",
+      "priority": 2,
+      "evidencePath": "/evidence#cc-metals"
     },
     {
       "id": "D148",
@@ -2492,7 +2619,9 @@
       "cover": "D148.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2,
+      "evidencePath": "/evidence#jindal-angul"
     },
     {
       "id": "D150",
@@ -2511,7 +2640,8 @@
       "cover": "D150.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D151",
@@ -2530,7 +2660,8 @@
       "cover": "D151.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D152",
@@ -2549,7 +2680,8 @@
       "cover": "D152.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D153",
@@ -2568,7 +2700,8 @@
       "cover": "D153.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D154",
@@ -2587,7 +2720,9 @@
       "cover": "D154.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2,
+      "evidencePath": "/evidence#elkem-salten"
     },
     {
       "id": "D155",
@@ -2606,7 +2741,8 @@
       "cover": "D155.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D156",
@@ -2625,7 +2761,8 @@
       "cover": "D156.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D159",
@@ -2644,7 +2781,9 @@
       "cover": "D159.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Regulatory context"
+      "relevance": "Regulatory context",
+      "priority": 2,
+      "evidencePath": "/evidence#felman-production"
     },
     {
       "id": "D161",
@@ -2663,7 +2802,8 @@
       "cover": "D161.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D162",
@@ -2682,7 +2822,8 @@
       "cover": "D162.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D163",
@@ -2701,7 +2842,8 @@
       "cover": "D163.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D165",
@@ -2720,7 +2862,15 @@
       "cover": "D165.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2,
+      "keywords": [
+        "HVP200",
+        "HVP-200",
+        "Hanjung pilot",
+        "MTI-500"
+      ],
+      "evidencePath": "/evidence#hanjung"
     },
     {
       "id": "D166",
@@ -2739,7 +2889,8 @@
       "cover": "D166.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D168",
@@ -2758,7 +2909,8 @@
       "cover": "D168.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D169",
@@ -2777,7 +2929,8 @@
       "cover": "D169.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D170",
@@ -2796,7 +2949,8 @@
       "cover": "D170.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D171",
@@ -2815,7 +2969,8 @@
       "cover": "D171.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D172",
@@ -2834,7 +2989,8 @@
       "cover": "D172.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D173",
@@ -2853,7 +3009,8 @@
       "cover": "D173.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D174",
@@ -2872,7 +3029,8 @@
       "cover": "D174.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D175",
@@ -2891,7 +3049,8 @@
       "cover": "D175.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D176",
@@ -2910,7 +3069,8 @@
       "cover": "D176.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D177",
@@ -2929,7 +3089,8 @@
       "cover": "D177.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D179",
@@ -2948,7 +3109,8 @@
       "cover": "D179.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D180",
@@ -2967,7 +3129,8 @@
       "cover": "D180.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D181",
@@ -2986,7 +3149,8 @@
       "cover": "D181.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D182",
@@ -3005,7 +3169,8 @@
       "cover": "D182.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D183",
@@ -3024,26 +3189,36 @@
       "cover": "D183.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D184",
       "title": "Mole fraction vs temperature (chart)",
-      "organisation": "Unknown (thermodynamic equilibrium graph)",
+      "organisation": "University of Sheffield thesis, Figure 3.8, citing Johnson (1979)",
       "year": null,
       "yearLabel": "n.d.",
       "type": "Single-page chart",
       "category": "Gasification & biofuels (syngas to fuels)",
-      "summary": "Chart of gas mole fractions vs temperature in K (600–1400 K) for a gasification system.",
-      "keyFindings": "Source unclear; useful as a technical illustration only after source check.",
-      "attribution": "Third-party copyright (unknown source). Do not host or redistribute the full document without permission. On the public page, show the summary, cover thumbnail and a link to the official publisher or DOI. Attribute Unknown (thermodynamic equilibrium graph).",
+      "summary": "Equilibrium mole fractions of CO, H₂, CO₂, water vapour and methane as temperature changes, for a carbon–hydrogen–oxygen system at 1 and 100 atmospheres.",
+      "keyFindings": "At a fixed atomic hydrogen-to-oxygen ratio of one, the curves show how pressure changes the temperature dependence of equilibrium gas composition. They describe thermodynamic equilibrium under the stated conditions.",
+      "attribution": "See Figure 3.8, printed page 54 of Energy from Biofuel, Adela Khor I Ling, University of Sheffield, 2006. The figure credits Johnson (1979).",
       "access": "external",
-      "externalUrl": null,
+      "externalUrl": "https://etheses.whiterose.ac.uk/id/eprint/3595/1/434955.pdf#page=76&zoom=150",
       "pdfFile": null,
       "cover": "D184.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2,
+      "externalLabel": "Open full-size chart · Figure 3.8",
+      "keywords": [
+        "mole fraction vs temperature[59][58].pdf",
+        "C-H-O system",
+        "equilibrium characteristics",
+        "syngas temperature graph",
+        "Johnson"
+      ]
     },
     {
       "id": "D186",
@@ -3062,7 +3237,8 @@
       "cover": "D186.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D195",
@@ -3090,7 +3266,11 @@
         }
       ],
       "affiliation": "nzp-team",
-      "relevance": "NZP team-authored record"
+      "relevance": "NZP team-authored record",
+      "priority": 3,
+      "keywords": [
+        "Tom Eddy"
+      ]
     },
     {
       "id": "D196",
@@ -3109,7 +3289,8 @@
       "cover": "D196.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D198",
@@ -3128,7 +3309,8 @@
       "cover": "D198.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D199",
@@ -3147,7 +3329,12 @@
       "cover": "D199.webp",
       "figures": [],
       "affiliation": "nzp-team",
-      "relevance": "NZP team-authored record"
+      "relevance": "NZP team-authored record",
+      "priority": 3,
+      "keywords": [
+        "Nick Soelberg",
+        "Tom Eddy"
+      ]
     },
     {
       "id": "D200",
@@ -3166,7 +3353,8 @@
       "cover": "D200.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D201",
@@ -3185,7 +3373,8 @@
       "cover": "D201.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D202",
@@ -3204,7 +3393,8 @@
       "cover": "D202.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D203",
@@ -3223,7 +3413,8 @@
       "cover": "D203.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D204",
@@ -3242,7 +3433,8 @@
       "cover": "D204.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D205",
@@ -3261,7 +3453,8 @@
       "cover": "D205.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D206",
@@ -3280,7 +3473,8 @@
       "cover": "D206.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D207",
@@ -3299,7 +3493,8 @@
       "cover": "D207.webp",
       "figures": [],
       "affiliation": "nzp-team",
-      "relevance": "NZP team-authored record"
+      "relevance": "NZP team-authored record",
+      "priority": 2
     },
     {
       "id": "D208",
@@ -3318,7 +3513,8 @@
       "cover": "D208.webp",
       "figures": [],
       "affiliation": "nzp-team",
-      "relevance": "NZP team-authored record"
+      "relevance": "NZP team-authored record",
+      "priority": 2
     },
     {
       "id": "D209",
@@ -3337,7 +3533,8 @@
       "cover": "D209.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D210",
@@ -3356,7 +3553,8 @@
       "cover": "D210.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D211",
@@ -3375,7 +3573,8 @@
       "cover": "D211.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D213",
@@ -3394,7 +3593,8 @@
       "cover": "D213.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D214",
@@ -3413,7 +3613,8 @@
       "cover": "D214.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D216",
@@ -3432,7 +3633,8 @@
       "cover": "D216.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Market or policy context"
+      "relevance": "Market or policy context",
+      "priority": 1
     },
     {
       "id": "D217",
@@ -3451,7 +3653,8 @@
       "cover": "D217.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D218",
@@ -3470,7 +3673,8 @@
       "cover": "D218.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D219",
@@ -3489,7 +3693,8 @@
       "cover": "D219.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D220",
@@ -3508,7 +3713,8 @@
       "cover": "D220.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D221",
@@ -3527,7 +3733,8 @@
       "cover": "D221.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D222",
@@ -3546,7 +3753,8 @@
       "cover": "D222.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D223",
@@ -3565,7 +3773,8 @@
       "cover": "D223.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D224",
@@ -3584,7 +3793,8 @@
       "cover": "D224.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D225",
@@ -3603,7 +3813,8 @@
       "cover": "D225.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D226",
@@ -3622,7 +3833,8 @@
       "cover": "D226.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D227",
@@ -3641,7 +3853,8 @@
       "cover": "D227.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D228",
@@ -3660,7 +3873,8 @@
       "cover": "D228.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D229",
@@ -3679,7 +3893,8 @@
       "cover": "D229.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D230",
@@ -3698,7 +3913,8 @@
       "cover": "D230.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D231",
@@ -3717,7 +3933,8 @@
       "cover": "D231.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D232",
@@ -3736,7 +3953,8 @@
       "cover": "D232.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D233",
@@ -3755,7 +3973,8 @@
       "cover": "D233.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D234",
@@ -3774,7 +3993,8 @@
       "cover": "D234.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D235",
@@ -3793,7 +4013,8 @@
       "cover": "D235.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D236",
@@ -3812,7 +4033,8 @@
       "cover": "D236.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D237",
@@ -3831,7 +4053,8 @@
       "cover": "D237.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D238",
@@ -3850,7 +4073,8 @@
       "cover": "D238.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D239",
@@ -3869,7 +4093,8 @@
       "cover": "D239.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D240",
@@ -3888,7 +4113,8 @@
       "cover": "D240.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D241",
@@ -3907,7 +4133,8 @@
       "cover": "D241.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D242",
@@ -3926,7 +4153,8 @@
       "cover": "D242.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D243",
@@ -3945,7 +4173,8 @@
       "cover": "D243.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D244",
@@ -3964,7 +4193,8 @@
       "cover": "D244.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D245",
@@ -3983,7 +4213,8 @@
       "cover": "D245.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D246",
@@ -4002,7 +4233,8 @@
       "cover": "D246.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D247",
@@ -4021,7 +4253,8 @@
       "cover": "D247.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D248",
@@ -4040,7 +4273,8 @@
       "cover": "D248.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D249",
@@ -4059,7 +4293,8 @@
       "cover": "D249.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D250",
@@ -4078,7 +4313,8 @@
       "cover": "D250.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D251",
@@ -4097,7 +4333,8 @@
       "cover": "D251.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 1
     },
     {
       "id": "D252",
@@ -4116,7 +4353,8 @@
       "cover": "D252.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class context"
+      "relevance": "Technology-class context",
+      "priority": 2
     },
     {
       "id": "D253",
@@ -4135,7 +4373,8 @@
       "cover": "D253.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D254",
@@ -4154,7 +4393,8 @@
       "cover": "D254.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D255",
@@ -4173,7 +4413,8 @@
       "cover": "D255.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D256",
@@ -4192,7 +4433,8 @@
       "cover": "D256.webp",
       "figures": [],
       "affiliation": "nzp-team",
-      "relevance": "NZP team-authored record"
+      "relevance": "NZP team-authored record",
+      "priority": 2
     },
     {
       "id": "D257",
@@ -4211,7 +4453,8 @@
       "cover": "D257.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D258",
@@ -4230,7 +4473,8 @@
       "cover": "D258.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 1
     },
     {
       "id": "D260",
@@ -4249,7 +4493,8 @@
       "cover": "D260.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
     },
     {
       "id": "D261",
@@ -4268,7 +4513,230 @@
       "cover": "D261.webp",
       "figures": [],
       "affiliation": "third-party",
-      "relevance": "Technology-class or sector context"
+      "relevance": "Technology-class or sector context",
+      "priority": 2
+    },
+    {
+      "year": "2015",
+      "yearLabel": "2015",
+      "access": "request",
+      "externalUrl": null,
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "third-party",
+      "relevance": "Historical process modelling",
+      "id": "D262",
+      "title": "ASPEN Process Model for the Misty Mountain Resource Recovery Plant",
+      "organisation": "Idaho National Laboratory and Hydrocore Incorporated",
+      "authors": [
+        "Michael McKellar",
+        "Nick Soelberg",
+        "Tom Eddy"
+      ],
+      "reportNumber": "INL/LTD-15-36850",
+      "type": "Technical assistance report",
+      "category": "Plasma, arc-furnace & gasification technology",
+      "summary": "Models the gasification and heat-recovery sections of the proposed Misty Mountain plant in Tennessee using ASPEN HYSYS. The study evaluates municipal solid waste in a submerged-arc furnace.",
+      "keyFindings": "Table 1 compares the ASPEN calculation with Hydrocore’s mass and energy analysis. At the modelled conditions, it reports 48.5% H₂ and 48.5% CO on the table’s stated basis. The work covers gasification and heat recovery. Downstream fuel synthesis was outside the model.",
+      "attribution": "Michael McKellar and Nick Soelberg, Idaho National Laboratory, with Tom Eddy, Hydrocore Incorporated. October 2015. INL/LTD-15-36850.",
+      "archiveUrl": "https://creoventures.sharepoint.com/sites/NZT/Shared%20Documents/01_Historical%20Projects%20%26%20Provenance/Historical%20Projects/ASPEN%20model%20report%202025.pdf?web=1",
+      "keywords": [
+        "Aspen report",
+        "N. R. Soelberg",
+        "Michael G. McKellar",
+        "Thomas L. Eddy",
+        "MMRR",
+        "MMRRP",
+        "ASPEN model report 2025.pdf",
+        "ASPEN sim 27oct15 (3).pdf",
+        "ASPEN model report.pdf",
+        "Sevier County",
+        "mass and energy balance"
+      ],
+      "evidencePath": "/evidence#historical-model",
+      "priority": 3
+    },
+    {
+      "year": "1996",
+      "yearLabel": "1996",
+      "access": "external",
+      "externalUrl": "https://www.academia.edu/113488600/Graphite_electrode_arc_melter_demonstration_Phase_2_test_results",
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "third-party",
+      "relevance": "Historical demonstration data",
+      "id": "D263",
+      "title": "Graphite Electrode Arc Melter Demonstration Phase 2 Test Results",
+      "organisation": "Idaho National Engineering Laboratory and U.S. Bureau of Mines",
+      "authors": [
+        "N. R. Soelberg",
+        "A. G. Chambers",
+        "G. L. Anderson",
+        "W. K. O’Connor",
+        "L. L. Oden",
+        "P. C. Turner"
+      ],
+      "reportNumber": "INEL-95/0502",
+      "type": "Government test report",
+      "category": "Plasma, arc-furnace & gasification technology",
+      "summary": "Reports the April 1995 graphite-electrode arc-melter trials in Albany, Oregon, on heterogeneous surrogate waste and soil mixtures.",
+      "keyFindings": "The programme tested continuous feeding, slag and metal tapping, and offgas treatment. Its measurements describe the Albany test system and feed mixtures.",
+      "attribution": "Soelberg et al., INEL-95/0502, June 1996. Prepared for the U.S. Department of Energy.",
+      "externalLabel": "Read the archived report",
+      "keywords": [
+        "Nick Soelberg",
+        "INEL USBM",
+        "Soelberg-96_USBM GAM Test Results.pdf",
+        "Idaho",
+        "Albany"
+      ],
+      "evidencePath": "/evidence#albany-arc-melter",
+      "priority": 3
+    },
+    {
+      "year": "1995",
+      "yearLabel": "1995",
+      "access": "external",
+      "externalUrl": "https://stacks.cdc.gov/view/cdc/237729",
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context",
+      "id": "D264",
+      "title": "Evaluation of the Three-Phase Electric Arc Melting Furnace for Treatment of Simulated, Thermally Oxidized Radioactive and Mixed Wastes: Part 1, Design Criteria and Description of Integrated Waste Treatment Facility",
+      "organisation": "U.S. Bureau of Mines",
+      "authors": [
+        "Alan D. Hartman",
+        "William K. O’Connor",
+        "Laurance L. Oden",
+        "P. C. Turner"
+      ],
+      "type": "Government technical report",
+      "category": "Plasma, arc-furnace & gasification technology",
+      "summary": "Describes the design of the Albany facility used to investigate treatment of simulated waste in an electric arc furnace.",
+      "keyFindings": "The report documents the equipment and design basis for feeding, melting and treating furnace exhaust. It complements the later report on Phase 2 testing.",
+      "attribution": "Hartman et al., U.S. Bureau of Mines. Archived by CDC Stacks.",
+      "externalLabel": "Read at CDC Stacks",
+      "keywords": [
+        "Albany",
+        "INEL",
+        "USBM"
+      ],
+      "evidencePath": "/evidence#albany-arc-melter",
+      "priority": 2
+    },
+    {
+      "year": "2014",
+      "yearLabel": "2014",
+      "access": "external",
+      "externalUrl": "https://downloads.regulations.gov/EPA-HQ-OAR-2010-0895-0175/content.pdf",
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context",
+      "id": "D265",
+      "title": "Mercury Control Options and Impacts for the Ferroalloys Production Industry",
+      "organisation": "EC/R Incorporated for the U.S. Environmental Protection Agency",
+      "authors": [
+        "Bradley Nelson"
+      ],
+      "type": "Regulatory technical memorandum",
+      "category": "Environmental permits & regulatory filings",
+      "summary": "Examines mercury control options for ferroalloy smelting. The memorandum documents the furnace systems at Felman Production and other facilities in the US.",
+      "keyFindings": "Section 3 describes the furnace ratings and exhaust controls used in the Felman industrial example.",
+      "attribution": "Bradley Nelson, EC/R Incorporated, memorandum to the U.S. EPA, 29 August 2014.",
+      "externalLabel": "Read the EPA memorandum",
+      "keywords": [
+        "Felman",
+        "mercury",
+        "EPA-HQ-OAR-2010-0895-0175"
+      ],
+      "evidencePath": "/evidence#felman-production",
+      "priority": 2
+    },
+    {
+      "year": null,
+      "yearLabel": "n.d.",
+      "access": "external",
+      "externalUrl": "https://www.gevernova.com/gas-power/resources/case-studies/wuhan",
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "third-party",
+      "relevance": "Technology-class or sector context",
+      "id": "D266",
+      "title": "Wuhan Iron & Steel: recovered gas for power and steam",
+      "organisation": "GE Vernova",
+      "type": "Case study",
+      "category": "Steel, EAF off-gas & energy recovery",
+      "summary": "The equipment supplier describes the use of blast-furnace gas for combined-cycle power and process steam at the Wuhan steelworks.",
+      "keyFindings": "The case illustrates a downstream use for recovered industrial gas. The gas comes from steelmaking.",
+      "attribution": "GE Vernova, Wuhan Iron & Steel case study.",
+      "evidencePath": "/evidence#wuhan-recovered-gas",
+      "priority": 2
+    },
+    {
+      "year": "2021",
+      "yearLabel": "2021",
+      "access": "request",
+      "externalUrl": null,
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "nzp-team",
+      "relevance": "Historical materials tests",
+      "id": "D267",
+      "title": "MTI Devitrification Test Summary",
+      "organisation": "MeltTran Incorporated",
+      "authors": [
+        "T. L. Eddy"
+      ],
+      "type": "Project test report",
+      "category": "Hazardous waste & residue treatment",
+      "summary": "Summarises historical tests on the crystallisation of ash-derived glass cast into tiles and other forms.",
+      "keyFindings": "The test series explored the effects of composition and heat treatment. The author describes the results as indicative and identifies further work needed to draw firm conclusions.",
+      "attribution": "T. L. Eddy, MTI Devitrification Test Summary, 31 August 2021.",
+      "keywords": [
+        "MTI Devit Test Summary_v11.docx",
+        "Tom Eddy",
+        "glass ceramic",
+        "slag",
+        "materials development"
+      ],
+      "evidencePath": "/evidence#materials-development",
+      "priority": 3
+    },
+    {
+      "year": null,
+      "yearLabel": "n.d.",
+      "access": "request",
+      "externalUrl": null,
+      "pdfFile": null,
+      "cover": null,
+      "figures": [],
+      "affiliation": "nzp-team",
+      "relevance": "Historical project development",
+      "id": "D268",
+      "title": "Misty Mountain Resource & Recovery Project",
+      "organisation": "Historical project team, Sevier County, Tennessee",
+      "type": "Project case study",
+      "category": "Gasification & biofuels (syngas to fuels)",
+      "summary": "Historical development summary for a proposed plant processing municipal solid waste and tyres near the Sevier County landfill.",
+      "keyFindings": "The development team examined a 10 MW gasification concept and assessed several fuel pathways. The record describes a proposed installation.",
+      "attribution": "Misty Mountain Resource & Recovery Project, Sevier County project summary. Publication date unlisted.",
+      "keywords": [
+        "Richard Molsbee",
+        "MMRR Project.pdf",
+        "Misty Mountain resource recovery",
+        "tires",
+        "Hydrocore"
+      ],
+      "evidencePath": "/evidence#misty-mountain",
+      "priority": 3
     }
   ]
 }

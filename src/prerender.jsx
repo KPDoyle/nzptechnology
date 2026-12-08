@@ -2,13 +2,10 @@ import React from 'react';
 import {renderToString} from 'react-dom/server';
 import {StaticRouter} from 'react-router-dom';
 import App from './App.jsx';
+import {documentPath,chartPath,photoPath} from './library-search.js';
 import {sections} from './sections.js';
 import {solutions,insights} from './content.js';
 import libraryData from '../public/library/library.json';
-
-function slugify(text) {
-  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-}
 
 export function render(route) {
   return renderToString(<StaticRouter location={route}><App/></StaticRouter>);
@@ -42,9 +39,11 @@ function buildRoutes() {
   
   routes.push(['/knowledge/independent-reports', 'Independent Reports and White Papers', 'A curated library of third-party and team-authored research on waste conversion, hydrogen and resource recovery. Inclusion is not an endorsement of NZP and does not show NZP performance.']);
   
+  routes.push([chartPath, 'Charts & graphs', 'Browse technical charts, diagrams and patent drawings, with links to full-size figures and source records.']);
+  routes.push([photoPath, 'Project & equipment photographs', 'Find engineering archive photographs by project and equipment type.']);
   libraryData.documents.forEach(d => {
     routes.push([
-      '/knowledge/independent-reports/' + d.id.toLowerCase() + '-' + slugify(d.title),
+      documentPath(d),
       d.title,
       d.summary
     ]);

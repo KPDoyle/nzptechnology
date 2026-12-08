@@ -59,6 +59,7 @@ export const projectCases = [
     intro:'Historical experiments explored how ash-derived molten material could be cast and heat-treated into glass-ceramic forms, including tiles and flagstones.',
     facts:[['Programme','38 devitrification experiments'],['Material sources','MTI-50 and MTI-200 produced material'],['Inputs studied','Waste-to-energy ash and soil/limestone mixtures'],['Forms examined','Frit, tiles and flagstone specimens']],
     sections:[['The experimental work','The programme used programmable ovens to examine crystal nucleation, growth and annealing. Composition, specimen size and temperature/time schedules were varied to study how the material developed during heat treatment.'],['What the work found','Selected ash-derived tile experiments achieved full crystallisation under the reported treatment conditions. Other compositions were only partially crystallised, demonstrating the importance of matching the thermal schedule to the material.'],['Industrial relevance','The work adds materials-development experience to the engineering record. It informs exploration of mineral-product pathways alongside gas and metal recovery, with the product route selected around the properties of the particular material.']],
+    link:{href:'/knowledge/independent-reports/d267-mti-devitrification-test-summary',label:'Read the devitrification test summary'},
     sources:'T. L. Eddy, MTI Devit Test Summary, 31 August 2021; MTI Devit Testing Summary Report, 20 August 2021. Historical materials experiments.'
   },
   {
@@ -88,7 +89,7 @@ export const projectCases = [
     image:{file:'misty-mountain-site',alt:'Land shown for the proposed Misty Mountain project in the team case history',caption:'Site photograph in the Misty Mountain case history. The proposed conversion plant was not built.'},
     facts:[['Proposed furnace','10 MW gasification system'],['Design feed rate','Approximately 12 short tons/h'],['Feedstocks','Municipal solid waste and tyres'],['Development work','FEL-1 and FEL-2 engineering']],
     sections:[['The proposed configuration','The initial scope considered ethanol and higher mixed alcohols, then shifted to Fischer–Tropsch diesel. The concept coupled feedstock preparation and gasification with downstream gas-to-liquids processing.'],['Development work','Historical records describe seed-funded front-end engineering, a site arrangement alongside the waste authority’s landfill and feedstock-supply work.'],['Project outcome','The development programme ended around 2010 when further development funding was not secured. The figures above are historical design assumptions.'],['A separate modelling study','The October 2015 INL ASPEN report used a later 500 tonnes/day modelling basis. That study is presented separately below and should be read as a process model, rather than operating results for the earlier proposal.']],
-    link:{href:'#historical-model',label:'Explore the 2015 process model'},
+    link:{href:'/knowledge/independent-reports/d262-aspen-process-model-for-the-misty-mountain-resource-recovery-plant',label:'Open the 2015 ASPEN report'},
     sources:'MMRR Project summary; CASE Studies, project 11; ASPEN Process Model, INL/LTD-15-36850.'
   },
   {

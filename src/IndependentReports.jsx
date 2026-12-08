@@ -1,469 +1,136 @@
-import React, {useState, useMemo} from 'react';
-import {Link, useParams} from 'react-router-dom';
-import Download from 'lucide-react/dist/esm/icons/download.js';
-import ExternalLink from 'lucide-react/dist/esm/icons/external-link.js';
-import Search from 'lucide-react/dist/esm/icons/search.js';
+import React, {useMemo} from 'react';
+import {Link, NavLink, useParams, useSearchParams} from 'react-router-dom';
 import FileText from 'lucide-react/dist/esm/icons/file-text.js';
-import ChevronDown from 'lucide-react/dist/esm/icons/chevron-down.js';
 import MoveUpRight from 'lucide-react/dist/esm/icons/move-up-right.js';
+import {CONTACT_EMAIL} from './constants.js';
+import {cataloguePath, chartPath, photoPath, documentPath, documentFormat, priorities, searchIndex, matchesQuery} from './library-search.js';
+import './library.css';
 
-function slugify(text) {
-  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export function LibraryHeader({title, description}) {
+  return <>
+    <section className="page-hero"><div className="container">
+      <div className="eyebrow"><span/>Knowledge</div>
+      <h1>{title}</h1><p>{description}</p>
+    </div></section>
+    <nav className="library-tabs" aria-label="Knowledge collections"><div className="container">
+      <NavLink to={cataloguePath} end>Reports & white papers</NavLink>
+      <NavLink to={chartPath}>Charts & graphs</NavLink>
+      <NavLink to={photoPath}>Photographs</NavLink>
+    </div></nav>
+  </>;
 }
 
+export function Filter({label,value,onChange,options,all}) {
+  return <label className="field library-filter">
+    <span>{label}</span><select value={value} onChange={event=>onChange(event.target.value)}>
+      <option value="">{all}</option>
+      {options.map(option=>{
+        const [key,text]=Array.isArray(option)?option:[option,option];
+        return <option key={key} value={key}>{text}</option>;
+      })}
+    </select>
+  </label>;
+}
 
-function mapDocumentType(originalType) {
-  const typeMap = {
-    'Journal article': ['Journal article', 'Academic paper', 'Research paper', 'Peer-reviewed article'],
-    'Government report': ['Government report', 'Government document', 'Technical report (government)', 'White paper (government)'],
-    'Industry report': ['Industry report', 'Technical report', 'White paper', 'Technical paper', 'Case study', 'Commercial white paper'],
-    'Standard / permit': ['Standard', 'Permit', 'Regulation', 'Guideline', 'Code'],
-    'Patent': ['Patent', 'Patent document'],
-    'Presentation': ['Presentation', 'Conference paper', 'Slide deck', 'Conference presentation'],
-    'Case study': ['Case study', 'Project report']
-  };
-  
-  for (const [category, types] of Object.entries(typeMap)) {
-    if (types.some(t => originalType.toLowerCase().includes(t.toLowerCase()))) {
-      return category;
-    }
+function Priority({doc}) {
+  return <span className="reading-priority"><span aria-hidden="true">{'★'.repeat(doc.priority)}</span> {priorities[doc.priority]}</span>;
+}
+
+function accessLabel(doc) {
+  if (doc.access === 'download' && doc.pdfFile) return 'Download PDF';
+  if (doc.externalUrl) return doc.externalLabel || 'View at publisher';
+  if (doc.access === 'request') return 'Request a copy';
+  return 'Summary only';
+}
+
+function AccessLinks({doc}) {
+  const request = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Report request — ' + doc.title);
+  return <div className="button-row library-actions">
+    {doc.access === 'download' && doc.pdfFile && <a className="button" href={'/library/pdfs/'+doc.pdfFile} download>Download PDF</a>}
+    {doc.externalUrl && <a className="button" href={doc.externalUrl} target="_blank" rel="noreferrer">{accessLabel(doc)} <MoveUpRight size={15}/></a>}
+    {doc.archiveUrl && <a className="button" href={doc.archiveUrl} target="_blank" rel="noreferrer">Open report in SharePoint (sign-in required) <MoveUpRight size={15}/></a>}
+    {doc.access === 'request' && <a className="button secondary" href={request}>Request a copy</a>}
+    {doc.evidencePath && <Link className="text-link" to={doc.evidencePath}>Read the project evidence <MoveUpRight size={15}/></Link>}
+  </div>;
+}
+
+export function LibraryPage({libraryData}) {
+  const [params,setParams]=useSearchParams();
+  const get=key=>params.get(key)||'';
+  function set(key,value) {
+    const next = new URLSearchParams(params);
+    if(value) next.set(key,value); else next.delete(key);
+    setParams(next,{replace:true,preventScrollReset:true});
   }
-  return 'Other';
+  const docs=libraryData.documents;
+  const records=useMemo(()=>docs.map(doc=>({doc,format:documentFormat(doc),index:searchIndex(doc)})),[docs]);
+  const types=useMemo(()=>[...new Set(records.map(row=>row.format))].sort(),[records]);
+  const years=useMemo(()=>[...new Set(docs.map(d=>d.year).filter(Boolean))].sort((a,b)=>b-a),[docs]);
+  const query=get('q'), topic=get('topic'), type=get('type'), year=get('year'), priority=get('priority');
+  const results=useMemo(()=>records.filter(({doc,format,index})=>
+    matchesQuery(index,query) && (!topic||doc.category===topic) && (!type||format===type)
+    && (!year||String(doc.year)===year) && (!priority||String(doc.priority)===priority)
+  ).sort((a,b)=>b.doc.priority-a.doc.priority || Number(b.doc.id==='D262')-Number(a.doc.id==='D262') || a.doc.title.localeCompare(b.doc.title,'en')),[records,query,topic,type,year,priority]);
+  const active=Boolean(query||topic||type||year||priority);
+  return <>
+    <LibraryHeader title="Independent Reports and White Papers" description="Browse project records, independent studies and technical references on waste conversion, industrial gases and resource recovery."/>
+    <section className="section container library-body">
+      <div className="library-filters">
+        <label className="field library-filter library-query"><span>Search library</span>
+          <input type="search" placeholder="Title, author, project, report number or keyword" value={query} onChange={e=>set('q',e.target.value)}/>
+        </label>
+        <Filter label="Subject" value={topic} onChange={v=>set('topic',v)} options={libraryData.categories.map(c=>c.name)} all="All subjects"/>
+        <Filter label="Document type" value={type} onChange={v=>set('type',v)} options={types} all="All document types"/>
+        <Filter label="Year" value={year} onChange={v=>set('year',v)} options={years} all="All years"/>
+        <Filter label="Reading priority" value={priority} onChange={v=>set('priority',v)} options={['3','2','1'].map(n=>[n,priorities[n]])} all="All priorities"/>
+      </div>
+      <div className="library-results"><strong aria-live="polite">{results.length} of {docs.length} documents</strong>
+        {active&&<button type="button" onClick={()=>setParams({},{replace:true})}>Clear filters</button>}
+      </div>
+      <p className="library-priority-key">Reading priority reflects relevance to NZP. Three stars identify core project and technical records, two mark supporting studies and one marks background reading.</p>
+      {results.length===0&&<div className="catalogue-empty"><h2>No matching documents</h2><p>Try a surname, project name or a broader filter.</p></div>}
+      <div className="catalogue-grid research-cards">{results.map(({doc})=>
+        <article key={doc.id} className="catalogue-card research-card">
+          <div className="library-card-meta"><Priority doc={doc}/><span>{doc.yearLabel}</span></div>
+          <div className="library-card-heading">
+            {doc.cover && <img loading="lazy" width="54" height="72" src={'/library/covers/'+doc.cover} alt=""/>}
+            <div><span className="small-label">{doc.type}{doc.affiliation==='nzp-team'&&' · NZP team-authored'}</span>
+              <h2><Link to={documentPath(doc)}>{doc.title}</Link></h2></div>
+          </div>
+          <p className="library-byline">{doc.authors?.join(', ')||doc.organisation}{doc.reportNumber&&' · '+doc.reportNumber}</p>
+          <p>{doc.summary}</p>
+          <details><summary>Key findings</summary><p>{doc.keyFindings}</p></details>
+          <div className="library-card-foot"><Link className="text-link" to={documentPath(doc)}>View record <MoveUpRight size={15}/></Link>
+            <span>{doc.archiveUrl?'Full report via SharePoint':accessLabel(doc)}</span></div>
+        </article>)}</div>
+      <p className="library-footnote">Publication and attribution details appear on each record. Modelled results and historical demonstrations are identified in their project context.</p>
+    </section>
+  </>;
 }
 
-
-function PageHero({label, title, description, children}) {
-  return (
-    <section className="page-hero">
-      <div className="container">
-        <div className="eyebrow"><span />{label}</div>
-        <h1>{title}</h1>
-        <p>{description}</p>
-        {children}
+export function DocumentDetail({libraryData}) {
+  const {slug}=useParams();
+  const doc=libraryData.documents.find(d=>documentPath(d)===cataloguePath+'/'+slug);
+  if(!doc)return <section className="section container"><h1>Document not found</h1><Link to={cataloguePath}>Return to reports</Link></section>;
+  return <>
+    <LibraryHeader title={doc.title} description={[doc.organisation,doc.yearLabel,doc.reportNumber].filter(Boolean).join(' · ')}/>
+    <section className="section container research-detail">
+      <aside>
+        <Priority doc={doc}/>
+        {doc.cover&&doc.id!=='D184'&&<img className="library-detail-cover" src={'/library/covers/'+doc.cover} alt={doc.title+' cover'}/>}
+        <dl>{[['Document type',doc.type],['Subject',doc.category],['Authors',doc.authors?.join(', ')],['Report number',doc.reportNumber],['Year',doc.yearLabel]].filter(([,v])=>v).map(([name,v])=><div key={name}><dt>{name}</dt><dd>{v}</dd></div>)}</dl>
+      </aside>
+      <div className="library-detail-copy">
+        <h2>Summary</h2><p>{doc.summary}</p>
+        <AccessLinks doc={doc}/>
+        <h2>Key findings</h2><p>{doc.keyFindings}</p>
+        {doc.relevance&&<p className="library-byline">{doc.relevance}</p>}
+        {doc.figures?.length>0&&<><h2>Figures</h2>{doc.figures.map(fig=><figure key={fig.filename}>
+          <a href={'/library/figures/'+fig.filename} target="_blank" rel="noreferrer" aria-label={'Enlarge figure: '+fig.caption}><img src={'/library/figures/'+fig.filename} alt={fig.caption} loading="lazy"/></a><figcaption>{fig.caption}</figcaption>
+        </figure>)}</>}
+        <div className="note"><FileText/><div><h3>Attribution</h3><p>{doc.attribution}</p></div></div>
+        <Link className="text-link" to={cataloguePath}>Return to reports <MoveUpRight size={15}/></Link>
       </div>
     </section>
-  );
+  </>;
 }
-
-function LibraryPage({libraryData}) {
-  const [searchTerm, setSearchTerm] = useState('');
-  const [categoryFilter, setCategoryFilter] = useState('');
-  const [typeFilter, setTypeFilter] = useState('');
-  const [yearFilter, setYearFilter] = useState('');
-
-  const categories = useMemo(() => 
-    libraryData.categories.map(c => c.name),
-    [libraryData]
-  );
-
-  const types = useMemo(() => {
-    return ['Journal article', 'Government report', 'Industry report', 'Standard / permit', 'Patent', 'Presentation', 'Case study', 'Other'];
-  }, [libraryData]);
-
-  const years = useMemo(() => {
-    const allYears = [...new Set(libraryData.documents.map(d => d.year).filter(Boolean))];
-    return allYears.sort((a, b) => b - a);
-  }, [libraryData]);
-
-  const filteredDocuments = useMemo(() => {
-    return libraryData.documents.filter(doc => {
-      const searchLower = searchTerm.toLowerCase();
-      const matchesSearch = !searchTerm || 
-        doc.title.toLowerCase().includes(searchLower) ||
-        doc.organisation.toLowerCase().includes(searchLower) ||
-        doc.summary.toLowerCase().includes(searchLower);
-      
-      const matchesCategory = !categoryFilter || doc.category === categoryFilter;
-      const matchesType = !typeFilter || mapDocumentType(doc.type) === typeFilter;
-      const matchesYear = !yearFilter || String(doc.year) === yearFilter;
-
-      return matchesSearch && matchesCategory && matchesType && matchesYear;
-    });
-  }, [libraryData.documents, searchTerm, categoryFilter, typeFilter, yearFilter]);
-
-  const groupedDocuments = useMemo(() => {
-    const groups = {};
-    filteredDocuments.forEach(doc => {
-      if (!groups[doc.category]) {
-        groups[doc.category] = [];
-      }
-      groups[doc.category].push(doc);
-    });
-    return groups;
-  }, [filteredDocuments]);
-
-  const hasActiveFilters = searchTerm || categoryFilter || typeFilter || yearFilter;
-
-  return (
-    <>
-      <PageHero
-        label="Knowledge / Research & reports"
-        title="Independent Reports and White Papers"
-        description="A curated library of third-party and team-authored research on waste conversion, hydrogen and resource recovery. Inclusion is not an endorsement of NZP and does not show NZP performance. Third-party copyright is acknowledged throughout."
-      />
-
-      <section className="section container">
-        <div className="section-head">
-          <div>
-            <div className="eyebrow"><span />Filter & search</div>
-            <h2>Explore {libraryData.counts.included} documents</h2>
-          </div>
-          <div className="directory-search">
-            <div style={{position: 'relative'}}>
-              <Search size={18} style={{position: 'absolute', left: '15px', top: '50%', transform: 'translateY(-50%)', color: 'var(--muted)', pointerEvents: 'none'}} />
-              <input
-                type="search"
-                placeholder="Search titles, organisations, summaries..."
-                value={searchTerm}
-                onChange={e => setSearchTerm(e.target.value)}
-                style={{paddingLeft: '45px'}}
-                aria-label="Search library"
-              />
-            </div>
-            <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '10px'}}>
-              <label className="field" style={{margin: 0}}>
-                <select value={categoryFilter} onChange={e => setCategoryFilter(e.target.value)} aria-label="Filter by category">
-                  <option value="">All categories</option>
-                  {categories.map(cat => (
-                    <option key={cat} value={cat}>{cat}</option>
-                  ))}
-                </select>
-              </label>
-              <label className="field" style={{margin: 0}}>
-                <select value={typeFilter} onChange={e => setTypeFilter(e.target.value)} aria-label="Filter by document type">
-                  <option value="">All types</option>
-                  {types.map(type => (
-                    <option key={type} value={type}>{type}</option>
-                  ))}
-                </select>
-              </label>
-              <label className="field" style={{margin: 0}}>
-                <select value={yearFilter} onChange={e => setYearFilter(e.target.value)} aria-label="Filter by year">
-                  <option value="">All years</option>
-                  {years.map(year => (
-                    <option key={year} value={year}>{year}</option>
-                  ))}
-                </select>
-              </label>
-            </div>
-          </div>
-        </div>
-
-        {hasActiveFilters && (
-          <div className="catalogue-count">
-            <p style={{margin: 0}}>
-              Showing {filteredDocuments.length} of {libraryData.counts.included} documents
-              {(categoryFilter || typeFilter || yearFilter || searchTerm) && (
-                <> · <button 
-                  onClick={() => {
-                    setSearchTerm('');
-                    setCategoryFilter('');
-                    setTypeFilter('');
-                    setYearFilter('');
-                  }}
-                  style={{
-                    background: 'none',
-                    border: 'none',
-                    color: 'var(--cyan)',
-                    textDecoration: 'underline',
-                    padding: 0,
-                    cursor: 'pointer',
-                    font: 'inherit'
-                  }}
-                >
-                  Clear filters
-                </button></>
-              )}
-            </p>
-          </div>
-        )}
-
-        {filteredDocuments.length === 0 ? (
-          <div className="catalogue-empty">
-            <h3>No documents match your search</h3>
-            <p>Try different filters or search terms to find what you're looking for.</p>
-            <button 
-              className="button secondary"
-              onClick={() => {
-                setSearchTerm('');
-                setCategoryFilter('');
-                setTypeFilter('');
-                setYearFilter('');
-              }}
-            >
-              Clear all filters
-            </button>
-          </div>
-        ) : (
-          <>
-            {Object.entries(groupedDocuments).map(([category, docs]) => (
-              <div key={category} style={{marginTop: '50px'}}>
-                <h3 style={{fontSize: '28px', marginBottom: '30px', color: 'var(--navy)'}}>{category}</h3>
-                <div className="catalogue-grid">
-                  {docs.map(doc => (
-                    <Link 
-                      key={doc.id}
-                      to={`/knowledge/independent-reports/${doc.id.toLowerCase()}-${slugify(doc.title)}`}
-                      className="catalogue-card"
-                    >
-                      <div style={{display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '8px'}}>
-                        <div className="small-label">{doc.type}</div>
-                        {doc.affiliation === 'nzp-team' && (
-                          <div className="small-label" style={{background: 'var(--cyan)', color: 'white'}}>NZP team-authored</div>
-                        )}
-                      </div>
-                      <img 
-                        src={`/library/covers/${doc.cover}`}
-                        alt={`${doc.title} cover`}
-                        loading="lazy"
-                        style={{
-                          width: '100%',
-                          height: 'auto',
-                          maxWidth: '300px',
-                          margin: '0 auto',
-                          display: 'block',
-                          border: '1px solid var(--line)'
-                        }}
-                      />
-                      <h2>{doc.title}</h2>
-                      <p style={{fontSize: '14px', color: 'var(--muted)', marginBottom: '8px'}}>
-                        {doc.organisation} · {doc.yearLabel}
-                      </p>
-                      <p>{doc.summary}</p>
-                      {doc.relevance && (
-                        <p style={{fontSize: '13px', color: 'var(--muted)', fontStyle: 'italic', marginTop: '8px'}}>
-                          Relevance: {doc.relevance}
-                        </p>
-                      )}
-                      <details>
-                        <summary>
-                          Key findings <ChevronDown size={16} />
-                        </summary>
-                        <p style={{fontSize: '14px', marginTop: '12px', color: 'var(--muted)'}}>{doc.keyFindings}</p>
-                      </details>
-                      <div className="catalogue-links">
-                        {doc.access === 'download' ? (
-                          <span style={{fontSize: '13px', color: 'var(--cyan)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '8px'}}>
-                            <Download size={16} /> Download PDF
-                          </span>
-                        ) : doc.externalUrl ? (
-                          <span style={{fontSize: '13px', color: 'var(--cyan)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '8px'}}>
-                            <ExternalLink size={16} /> View at publisher
-                          </span>
-                        ) : (
-                          <span style={{fontSize: '13px', color: 'var(--muted)'}}>Summary only</span>
-                        )}
-                      </div>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </>
-        )}
-
-        <div className="note" style={{marginTop: '50px'}}>
-          <FileText />
-          <div>
-            <h3>About this library</h3>
-            <p>
-              This collection represents independent third-party research, government reports, academic publications and industry white papers that inform NZP's technical approach. 
-              Documents marked for download are hosted here under open licences or public-sector permissions. 
-              External documents link to their publisher's website and are not hosted by NZP. 
-              All attribution and copyright notices are preserved.
-            </p>
-          </div>
-        </div>
-      </section>
-    </>
-  );
-}
-
-function DocumentDetail({libraryData}) {
-  const {slug} = useParams();
-  
-  const doc = useMemo(() => {
-    return libraryData.documents.find(d => {
-      const docSlug = `${d.id.toLowerCase()}-${slugify(d.title)}`;
-      return docSlug === slug;
-    });
-  }, [slug, libraryData]);
-
-  if (!doc) {
-    return (
-      <PageHero 
-        label="Document not found"
-        title="This document could not be found."
-        description="Please return to the library to browse available documents."
-      >
-        <Link to="/knowledge/independent-reports" className="button">Return to library</Link>
-      </PageHero>
-    );
-  }
-
-  return (
-    <>
-      <PageHero
-        label={`Knowledge / ${doc.type}`}
-        title={doc.title}
-        description={`${doc.organisation} · ${doc.yearLabel}`}
-      >
-        <div className="button-row" style={{marginTop: '25px'}}>
-          {doc.access === 'download' && doc.pdfFile && (
-            <a 
-              href={`/library/pdfs/${doc.pdfFile}`}
-              download
-              className="button"
-              style={{gap: '10px'}}
-            >
-              <Download size={18} /> Download PDF
-            </a>
-          )}
-          {doc.access === 'external' && doc.externalUrl && (
-            <a 
-              href={doc.externalUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button"
-              style={{gap: '10px'}}
-            >
-              <ExternalLink size={18} /> View at publisher
-            </a>
-          )}
-          <Link to="/knowledge/independent-reports" className="button secondary">
-            Return to library
-          </Link>
-        </div>
-      </PageHero>
-
-      <section className="section container">
-        <div style={{display: 'grid', gridTemplateColumns: '1fr 2fr', gap: '60px', alignItems: 'start'}}>
-          <div>
-            <img 
-              src={`/library/covers/${doc.cover}`}
-              alt={`${doc.title} cover`}
-              style={{
-                width: '100%',
-                height: 'auto',
-                border: '1px solid var(--line)',
-                marginBottom: '30px'
-              }}
-            />
-            <div className="note" style={{marginTop: 0}}>
-              <FileText />
-              <div>
-                <h3 style={{fontSize: '16px', marginBottom: '10px'}}>Attribution</h3>
-                <p style={{fontSize: '13px'}}>{doc.attribution}</p>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div style={{marginBottom: '40px'}}>
-              <h2 style={{fontSize: '34px', marginBottom: '15px'}}>Summary</h2>
-              <p style={{fontSize: '17px', lineHeight: '1.8', color: 'var(--ink)'}}>{doc.summary}</p>
-            </div>
-
-            <div style={{marginBottom: '40px'}}>
-              <h2 style={{fontSize: '34px', marginBottom: '15px'}}>Key findings</h2>
-              <p style={{fontSize: '17px', lineHeight: '1.8', color: 'var(--ink)'}}>{doc.keyFindings}</p>
-            </div>
-
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(2, 1fr)',
-              gap: '15px',
-              padding: '25px',
-              background: 'var(--wash)',
-              border: '1px solid var(--line)',
-              marginBottom: '40px'
-            }}>
-              <div>
-                <span className="small-label">CATEGORY</span>
-                <p style={{fontSize: '15px', marginTop: '8px'}}>{doc.category}</p>
-              </div>
-              <div>
-                <span className="small-label">DOCUMENT TYPE</span>
-                <p style={{fontSize: '15px', marginTop: '8px'}}>{doc.type}</p>
-              </div>
-              <div>
-                <span className="small-label">ORGANISATION</span>
-                <p style={{fontSize: '15px', marginTop: '8px'}}>{doc.organisation}</p>
-              </div>
-              <div>
-                <span className="small-label">YEAR</span>
-                <p style={{fontSize: '15px', marginTop: '8px'}}>{doc.yearLabel}</p>
-              </div>
-            </div>
-
-            {doc.figures && doc.figures.length > 0 && (
-              <div style={{marginBottom: '40px'}}>
-                <h2 style={{fontSize: '34px', marginBottom: '25px'}}>Figures</h2>
-                <div style={{display: 'flex', flexDirection: 'column', gap: '30px'}}>
-                  {doc.figures.map((fig, idx) => (
-                    <figure key={idx} style={{margin: 0}}>
-                      <img 
-                        src={`/library/figures/${fig.filename}`}
-                        alt={fig.caption}
-                        style={{
-                          width: '100%',
-                          height: 'auto',
-                          border: '1px solid var(--line)'
-                        }}
-                      />
-                      <figcaption style={{
-                        fontSize: '13px',
-                        color: 'var(--muted)',
-                        marginTop: '12px',
-                        lineHeight: '1.6'
-                      }}>
-                        {fig.caption}
-                      </figcaption>
-                    </figure>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            <div className="button-row">
-              {doc.access === 'download' && doc.pdfFile && (
-                <a 
-                  href={`/library/pdfs/${doc.pdfFile}`}
-                  download
-                  className="button"
-                  style={{gap: '10px'}}
-                >
-                  <Download size={18} /> Download PDF
-                </a>
-              )}
-              {doc.access === 'external' && doc.externalUrl && (
-                <a 
-                  href={doc.externalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="button"
-                  style={{gap: '10px'}}
-                >
-                  <ExternalLink size={18} /> View at publisher
-                </a>
-              )}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="cta">
-        <div className="container">
-          <div>
-            <div className="eyebrow"><span />Related resources</div>
-            <h2>Discover more evidence</h2>
-            <p>Explore validation, modelling and the development pathway that connects research with practical projects.</p>
-          </div>
-          <Link to="/evidence" className="button">View evidence & validation</Link>
-        </div>
-      </section>
-    </>
-  );
-}
-
-export {LibraryPage, DocumentDetail};

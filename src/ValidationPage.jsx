@@ -66,6 +66,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
             <ShieldCheck size={23}/>
             <div>
               <p><strong>Technology-class test, not NZP performance.</strong> This independent 1996 test demonstrates the graphite-electrode furnace technology class on waste material. It does not establish NZP-specific throughput, gas composition, yields, integrated gas quality or whole-system availability. Each project requires representative validation.</p>
+              <Link className="text-link" to="/knowledge/independent-reports/d263-graphite-electrode-arc-melter-demonstration-phase-2-test-results">Read the Phase 2 test report <MoveUpRight size={15}/></Link>
               <p><strong>Why it matters:</strong> it shows the technology class works on waste. It does not show NZP performance.</p>
             </div>
           </div>
