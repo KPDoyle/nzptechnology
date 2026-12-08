@@ -5,4 +5,13 @@ import App from './App.jsx';
 import './styles.css';
 const root=document.getElementById('root');
 const app=<BrowserRouter><App/></BrowserRouter>;
-if(root.hasChildNodes()) hydrateRoot(root,app); else createRoot(root).render(app);
+// The static catalogue is rendered without filters. Shared searches must start
+// with their own results instead of hydrating the unfiltered document list.
+const search = new URLSearchParams(window.location.search);
+const isFilteredCatalogue = window.location.pathname.replace(/\/$/, '') === '/knowledge/independent-reports'
+  && ['q','topic','type','year','priority'].some(key => search.has(key));
+if (root.hasChildNodes() && !isFilteredCatalogue) {
+  hydrateRoot(root,app);
+} else {
+  createRoot(root).render(app);
+}
