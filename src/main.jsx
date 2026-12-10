@@ -10,7 +10,7 @@ const app=<BrowserRouter><App/></BrowserRouter>;
 const search = new URLSearchParams(window.location.search);
 const isFilteredCatalogue = window.location.pathname.replace(/\/$/, '') === '/knowledge/independent-reports'
   && ['q','topic','type','year','priority'].some(key => search.has(key));
-if (root.hasChildNodes() && !isFilteredCatalogue) {
+if (root.hasChildNodes() && !isFilteredCatalogue && !(window.location.pathname.replace(/\/$/, '') === '/projects' && window.location.hash)) {
   hydrateRoot(root,app);
 } else {
   createRoot(root).render(app);

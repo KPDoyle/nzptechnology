@@ -11,7 +11,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
       description="Component and technology-class evidence supports the underlying conversion functions. The decisive open question is sustained integration in the specific NZP configuration."
     />
     
-    <section className="section container">
+    <section id="industrial-building-blocks" className="section container">
       <SectionHead 
         label="The evidence foundation"
         title="Established industrial building blocks."
@@ -96,7 +96,7 @@ export default function ValidationPage({PageHero, SectionHead, Eyebrow, Button, 
       </div>
     </section>
 
-    <section className="section container split-section">
+    <section id="plant-performance" className="section container split-section">
       <div>
         <Eyebrow>Project-specific proof</Eyebrow>
         <h2>What each project must establish.</h2>

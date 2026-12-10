@@ -11,7 +11,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/|favicon.svg|logo.svg|logo-white.svg|plant.webp|fonts.css|robots.txt|sitemap.xml|nzp-project-guide.txt).*)",
+      "source": "/((?!guides/|nzp-[a-z-]+-guide\\.txt|assets/|favicon.svg|logo.svg|logo-white.svg|plant.webp|fonts.css|robots.txt|sitemap.xml|nzp-project-guide.txt).*)",
       "destination": "/index.html"
     }
   ],

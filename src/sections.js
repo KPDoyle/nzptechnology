@@ -529,6 +529,7 @@ export const sections = [
     "items": [
       {
         "title": "Project screening guide",
+        "pdf": "/guides/nzp-project.pdf",
         "description": "A starting checklist for materials, site conditions, output requirements and evidence.",
         "inputs": [
           "Feedstock and site information",
@@ -539,6 +540,7 @@ export const sections = [
       },
       {
         "title": "Feedstock data checklist",
+        "pdf": "/guides/nzp-feedstocks.pdf",
         "description": "Prepare the composition, variability and supply information that makes an initial review useful.",
         "inputs": [
           "Representative sampling",
@@ -549,6 +551,7 @@ export const sections = [
       },
       {
         "title": "Product & offtake checklist",
+        "pdf": "/guides/nzp-products.pdf",
         "description": "Define the customer requirement before selecting the downstream route.",
         "inputs": [
           "Purity, pressure and delivery",
@@ -559,6 +562,7 @@ export const sections = [
       },
       {
         "title": "Partner & licensing discussion guide",
+        "pdf": "/guides/nzp-partners.pdf",
         "description": "Set out scope, responsibilities and interfaces for a collaborative project.",
         "inputs": [
           "Technology and territory",
@@ -569,6 +573,7 @@ export const sections = [
       },
       {
         "title": "Research collaboration brief",
+        "pdf": "/guides/nzp-research.pdf",
         "description": "Frame a useful research question and the evidence it should produce.",
         "inputs": [
           "Problem and proposed method",
@@ -579,6 +584,7 @@ export const sections = [
       },
       {
         "title": "Model assumptions checklist",
+        "pdf": "/guides/nzp-ai-modelling.pdf",
         "description": "Record a model’s inputs, boundaries and limits before relying on its outputs.",
         "inputs": [
           "Source data and version",

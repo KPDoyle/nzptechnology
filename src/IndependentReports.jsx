@@ -46,6 +46,7 @@ function accessLabel(doc) {
 function AccessLinks({doc}) {
   const request = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Report request — ' + doc.title);
   return <div className="button-row library-actions">
+    {doc.id==='D262' && <a className="button" href="/guides/nzp-aspen-summary.pdf" download>Download public summary (PDF)</a>}
     {doc.access === 'download' && doc.pdfFile && <a className="button" href={'/library/pdfs/'+doc.pdfFile} download>Download PDF</a>}
     {doc.externalUrl && <a className="button" href={doc.externalUrl} target="_blank" rel="noreferrer">{accessLabel(doc)} <MoveUpRight size={15}/></a>}
     {doc.archiveUrl && <a className="button" href={doc.archiveUrl} target="_blank" rel="noreferrer">Open report in SharePoint (sign-in required) <MoveUpRight size={15}/></a>}
@@ -105,6 +106,7 @@ export function LibraryPage({libraryData}) {
           <p>{doc.summary}</p>
           <details><summary>Key findings</summary><p>{doc.keyFindings}</p></details>
           <div className="library-card-foot"><Link className="text-link" to={documentPath(doc)}>View record <MoveUpRight size={15}/></Link>
+            {doc.id==='D262'&&<a className="text-link" href="/guides/nzp-aspen-summary.pdf" download>Download public summary (PDF)</a>}
             <span>{doc.archiveUrl?'Full report via SharePoint':accessLabel(doc)}</span></div>
         </article>)}</div>
       <p className="library-footnote">Publication and attribution details appear on each record. Modelled results and historical demonstrations are identified in their project context.</p>
