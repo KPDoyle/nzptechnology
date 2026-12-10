@@ -166,3 +166,37 @@
     min-width: 140px;
   }
 }
+
+/* Project economics */
+.econ-facts { background: var(--dark); color: white; }
+.econ-facts .container { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-top: 26px; padding-bottom: 26px; }
+.econ-facts a { display: flex; flex-direction: column; align-items: flex-start; padding: 4px 28px; border-left: 1px solid #527385; }
+.econ-facts a:first-child { border: 0; padding-left: 0; }
+.econ-facts strong { color: white; font-size: clamp(28px, 3vw, 42px); font-weight: 500; line-height: 1.1; }
+.econ-facts span { margin-top: 8px; font-size: 15px; line-height: 1.4; }
+.econ-facts small { color: #b7dce6; margin-top: 3px; }
+.econ-facts a:hover span { text-decoration: underline; }
+.econ-anchor { scroll-margin-top: 84px; }
+.econ-intro, .econ-body { max-width: 860px; margin-top: 24px; }
+.econ-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.econ-comparison { padding-top: 60px; }
+.econ-comparison-cards, .econ-feedstocks, .econ-drivers { margin-top: 40px; }
+.econ-comparison-cards article { border-top: 2px solid var(--cyan); padding: 22px 0 4px; }
+.econ-comparison-cards p, .econ-energy p, .econ-scale p { margin-top: 12px; }
+.econ-comparison-cards .text-link { margin-top: 16px; }
+.econ-feedstocks, .econ-energy, .econ-scale dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.econ-energy { gap: 24px; margin-top: 32px; }
+.econ-energy > div { padding: 22px; border-top: 2px solid var(--cyan); background: white; }
+.econ-scale { margin: 30px 0 14px; padding: clamp(20px, 3vw, 36px); background: var(--wash); border: 1px solid var(--line); }
+.econ-scale dl { margin: 28px 0; gap: 20px; }
+.econ-scale dt { color: var(--muted); font-size: 14px; }
+.econ-scale dd { margin: 8px 0 0; font-size: clamp(25px, 3vw, 38px); color: var(--navy); }
+.econ-scale dd small { display: block; font-size: 14px; }
+@media (max-width: 700px) {
+  .econ-grid, .econ-energy, .econ-facts .container { grid-template-columns: 1fr; gap: 16px; }
+  .econ-facts a, .econ-facts a:first-child { padding: 0 0 12px; border: 0; border-bottom: 1px solid #527385; }
+  .econ-facts a:last-child { border: 0; padding-bottom: 0; }
+  .econ-scale dl { grid-template-columns: 1fr; gap: 12px; }
+  .econ-scale dl > div { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  .econ-scale dd { margin: 0; text-align: right; }
+}
