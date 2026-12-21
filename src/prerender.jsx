@@ -27,6 +27,7 @@ function buildRoutes() {
   
   routes.push(['/platform', 'The NZP platform | Net Zero Platforms', 'A configurable modular Waste-to-Value platform for local and regional deployment using ultra-high temperature plasma technology, gas cleaning and output configuration.']);
   routes.push(['/projects', 'Project development | Net Zero Platforms', 'How a project moves from first screen to operation. Screen, model, validate, develop and deploy a practical Waste-to-Value project.']);
+  routes.push(['/advisory', 'Technical & Project Advisory', 'Specialist technical and management advice for plasma gasification, plasma-assisted processing and Waste-to-Value projects, from feasibility and modelling through commissioning and operational improvement.']);
   routes.push(['/evidence', 'Engineering heritage & evidence', 'Explore NZP engineering heritage, original project photographs, independent industrial examples, resource recovery and historical process modelling.']);
   routes.push(['/how-we-validate', 'How we validate', 'Technology-class evidence, INEL/USBM 1996 test data, and what each project must prove through representative validation.']);
   routes.push(['/about', 'About Net Zero Platforms', 'Net Zero Platforms Europe Ltd develops modular Waste-to-Value projects. Technology know-how and commercial experience for Waste-to-Value project development.']);
