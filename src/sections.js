@@ -73,8 +73,8 @@ export const sections = [
     "slug": "feedstocks",
     "label": "Feedstocks",
     "eyebrow": "Start with the material",
-    "title": "Which residual materials can NZP consider?",
-    "description": "Suitability depends on composition, variability, preparation and supply certainty. These are the first things we ask about. A material's name does not establish its suitability.",
+    "title": "Different residuals. New opportunities for industrial value.",
+    "description": "Explore feedstock-specific processing routes, potential products and commercial opportunities for municipal and industrial residuals, biomass, legacy waste and mineral-rich materials.",
     "note": "Acceptance is subject to representative analysis, trials where needed, engineering and permits. Mineral-rich material requires a distinct assessment; it is not automatically an energy feedstock.",
     "items": [
       {

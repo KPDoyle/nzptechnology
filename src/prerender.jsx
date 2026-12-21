@@ -4,6 +4,7 @@ import {StaticRouter} from 'react-router-dom';
 import App from './App.jsx';
 import {documentPath,chartPath,photoPath} from './library-search.js';
 import {sections} from './sections.js';
+import {feedstocks,feedstockPath} from './feedstocks.js';
 import {solutions,insights} from './content.js';
 import libraryData from '../public/library/library.json';
 
@@ -18,6 +19,8 @@ function buildRoutes() {
     routes.push(['/' + s.slug, s.label, s.description]);
   });
   
+  feedstocks.forEach(f => routes.push([feedstockPath(f), f.label, f.summary]));
+
   routes.push(['/', 'Reimagining waste. Creating industrial value.', 'Reimagining residual waste through ultra-high temperature plasma technology, local resource recovery and pathways to useful energy and industrial molecules.']);
   routes.push(['/solutions', 'Solutions | Net Zero Platforms', 'Start from what you need: waste, energy, molecules or a site. Explore waste recovery, local power and heat, hydrogen, CO, fuels, chemicals and industrial cluster projects.']);
   

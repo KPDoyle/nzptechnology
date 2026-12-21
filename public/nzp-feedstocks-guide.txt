@@ -1,49 +1,57 @@
-NET ZERO PLATFORMS — FEEDSTOCKS
+NET ZERO PLATFORMS — FEEDSTOCK PATHWAYS
+Different residuals. New opportunities for industrial value.
+https://www.nzp.technology/feedstocks
 
-A material’s name does not establish its suitability. Composition, variability, preparation and supply certainty shape what a project can practically deliver.
+Explore the processing route, potential products, commercial factors and relevant engineering experience for your material:
 
 MUNICIPAL & COMMERCIAL RESIDUALS
-Assess the non-recyclable residual fraction and prepared RDF / SRF, with particular attention to variability and contaminants.
-• Representative composition and sorting route
-• Moisture, ash and calorific value
-• Halogens, metals and committed volumes
+Prepared RDF, specified SRF and commercial sorting residues.
+Connect the fraction left after recycling with industrial gas, power or heat demand.
+https://www.nzp.technology/feedstocks/municipal-commercial-residuals
 
 INDUSTRIAL CARBON-BEARING RESIDUALS
-Screen production residues and byproducts against their current treatment route and nearby product demand.
-• Process origin and variability
-• Carbon content and contaminants
-• Supply continuity and preparation
+Manufacturing residues, residual plastics and composites, and automotive shredder residue.
+Explore co-location with industrial utilities, processes and product demand.
+https://www.nzp.technology/feedstocks/industrial-carbon-bearing-residuals
 
 BIOMASS & AGRICULTURAL RESIDUES
-Consider qualified biogenic residues after competing uses, practical logistics and seasonal supply have been assessed.
-• Origin and competing uses
-• Seasonality, moisture and storage
-• Transport and biogenic fraction
+Forestry, agricultural and biogenic process residues.
+Connect local residual supply, preparation and seasonal logistics with a useful product route.
+https://www.nzp.technology/feedstocks/biomass-agricultural-residues
 
 LEGACY LANDFILL MATERIAL
-Begin with characterisation, excavation constraints and practical sorting. Historic deposits can contain a highly variable mixture of materials.
-• Representative sampling programme
-• Excavation and sorting requirements
-• Hazardous fractions and legal responsibilities
+Excavated mixed waste and prepared recovered fractions.
+Explore sorting and material recovery before selecting a conversion feed.
+https://www.nzp.technology/feedstocks/legacy-landfill-material
 
 COAL-BEARING RESIDUALS
-Explore whether carbon-bearing legacy material presents a conversion opportunity alongside remediation needs. Ash, sulphur, moisture and preparation can dominate the decision.
-• Carbon and mineral fractions
-• Sulphur, metals and moisture
-• Excavation, preparation and residue route
+Coal fines, washery residues and carbon-bearing legacy deposits.
+Assess recoverable carbon alongside moisture, mineral content and remediation needs.
+https://www.nzp.technology/feedstocks/coal-bearing-residuals
 
 WASTE HYDROCARBONS & SPECIALIST STREAMS
-Difficult streams require a defined handling and validation programme. Safety, contamination and the permitted treatment route come first.
-• Material identity and safety data
-• Handling and contaminant controls
-• Trials, permits and acceptance criteria
+Defined waste chemicals, hydrocarbon-bearing residues and specialist mixtures.
+Connect the material with its receiving, treatment and recovery requirements.
+https://www.nzp.technology/feedstocks/waste-hydrocarbons-specialist-streams
 
 ASH & MINERAL-RICH RESIDUES
-Treat these as a specialist material-recovery or treatment question. The useful mineral route and required energy input need to be established separately.
-• Mineralogy and leachability
-• Recoverable constituents
-• Energy input and product acceptance
+Waste-treatment ash, foundry dust and selected mineral materials.
+Explore metals recovery, vitrification and mineral-product development. This is a specialist material-treatment route with its own energy requirements.
+https://www.nzp.technology/feedstocks/ash-mineral-rich-residues
 
-Acceptance is subject to representative analysis, trials where needed, engineering and permits. Mineral-rich material requires a distinct assessment; it is not automatically an energy feedstock.
+START A USEFUL DISCUSSION
+Bring the information you already have:
+- Material origin, location and physical form
+- Approximate annual volume and supply pattern
+- Available composition, moisture, ash or safety information
+- Current use or treatment route and associated costs
+- Site assets and nearby demand for industrial products or energy
+- What you would like the project to achieve
 
-Discuss a project: https://nzptechnology.vercel.app/start
+The processing route is selected around the actual material, its composition and the intended product or treatment duty.
+
+TECHNICAL & PROJECT ADVISORY
+Standalone advice is available for feedstock assessment, process modelling and route comparison.
+https://www.nzp.technology/advisory
+
+Discuss your feedstock: https://www.nzp.technology/start
