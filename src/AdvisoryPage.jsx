@@ -1,5 +1,6 @@
 import React from 'react';
 import {Link} from 'react-router-dom';
+import {advisoryAssignments} from './commercial-content.js';
 import MoveUpRight from 'lucide-react/dist/esm/icons/move-up-right.js';
 
 const services = [
@@ -27,7 +28,7 @@ export function AdvisoryIntro({Eyebrow, Button}) {
 export default function AdvisoryPage({PageHero, SectionHead, Eyebrow, Button, CTA}) {
   return <>
     <PageHero label="Technical & Project Advisory" title={<>Engineering insight.<br/>Better project decisions.</>} description="NZP provides specialist technical and management advice for plasma gasification, plasma-assisted processing and Waste-to-Value projects.">
-      <Button to="/start?interest=advisory">Discuss your advisory requirements</Button>
+      <Button to="/contact?interest=advisory">Discuss your advisory requirements</Button>
     </PageHero>
 
     <section className="section container split-section">
@@ -68,6 +69,7 @@ export default function AdvisoryPage({PageHero, SectionHead, Eyebrow, Button, CT
       </div>
     </section>
 
-    <CTA title="Bring your project questions to NZP." description="Tell us about your project, the decision ahead and where specialist support could help." buttonLabel="Discuss your advisory requirements" buttonTo="/start?interest=advisory"/>
+    <section className="section container"><SectionHead label="Example assignments" title="A clear question. A useful deliverable."/><div className="three-grid">{advisoryAssignments.map(([title,question,deliverable])=><article className="simple-card assignment-card" key={title}><h3>{title}</h3><span className="small-label">THE CUSTOMER QUESTION</span><p>{question}</p><span className="small-label">WHAT YOU RECEIVE</span><p>{deliverable}</p></article>)}</div><p className="guide-link"><Link className="text-link" to="/resources/advisory-guide">Read the advisory guide<MoveUpRight size={17}/></Link></p></section>
+    <CTA title="Bring your project questions to NZP." description="Tell us about your project, the decision ahead and where specialist support could help." buttonLabel="Discuss your advisory requirements" buttonTo="/contact?interest=advisory"/>
   </>;
 }

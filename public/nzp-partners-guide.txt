@@ -1,43 +1,20 @@
-NET ZERO PLATFORMS — PARTNERS & LICENSING
+NET ZERO PLATFORMS
+PARTNER & LICENSING GUIDE
 
-Waste owners supply and characterise the feedstock. NZP assesses it and models a conversion configuration. Equipment suppliers and engineering partners specify and integrate the plant. Industrial buyers set the product specification and agree how they will take the output. Each project defines these responsibilities before committing capital.
+Technology access, commercial roles and the pathway to a defined engagement.
 
-FEEDSTOCK & OFFTAKE PARTNERS
-Build a dependable supply and product-demand case with the organisations that own the materials and use the outputs.
-• Volume, quality and contract duration
-• Preparation and delivery responsibilities
-• Product specification and acceptance
+CHOOSE YOUR ROLE
+Work with NZP as a customer, developer, licensee, resource supplier, industrial product buyer or regional partner. Start with the contribution you can make and the opportunity you want to develop.
 
-TECHNOLOGY LICENSING
-For qualified opportunities, discuss the scope of NZP technology and know-how within an integrated project.
-• Technology scope and permitted use
-• Territory, documentation and interfaces
-• Commercial terms and performance responsibilities
+DEFINE THE NZP SCOPE
+An engagement can include advisory, configuration models, technology integration, applicable technical documentation, knowledge transfer and continuing support.
 
-EQUIPMENT & SYNTHESIS SUPPLIERS
-Select compatible furnace, gas-processing, generation and synthesis equipment around a defined design basis.
-• Equipment interfaces and guarantees
-• Gas specification and catalyst protection
-• Commissioning and acceptance tests
+AGREE THE INTERFACES
+Set out who provides the site, material supply, conversion scope, specialist equipment, engineering delivery, operations and product offtake.
 
-ENGINEERING & DELIVERY PARTNERS
-Align design, permitting, procurement, construction and commissioning with clear interface ownership.
-• Design authority and work packages
-• Programme, permits and utilities
-• Site integration and handover
+BUILD THE COMMERCIAL AGREEMENT
+Agree objectives, deliverables, applicable rights, permitted use, confidentiality, support and fees for the project stage. Licensing scope and commercial terms are agreed for the opportunity.
 
-REGIONAL & CHANNEL PARTNERS
-Discuss origination and local delivery around a specific market, customer need and available capabilities.
-• Region and customer access
-• Technical and commercial capability
-• Responsibilities and project governance
-
-OPERATIONS & SUPPORT
-Plan operating capability, maintenance, training and escalation as part of development.
-• Operator training and documentation
-• Maintenance and spare-parts strategy
-• Service scope and operating responsibilities
-
-Partner appointments, licensing rights, territory, commercial terms and performance obligations are defined by project-specific agreements. No supplier endorsement or signed partnership is implied by these role descriptions.
-
-Discuss a project: https://nzptechnology.vercel.app/start
+Read online: https://www.nzp.technology/resources/partner-guide
+Download PDF: https://www.nzp.technology/guides/nzp-partner-guide.pdf
+Contact: info@netzeroplatforms.com

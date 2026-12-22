@@ -1,43 +1,20 @@
-NET ZERO PLATFORMS — RESOURCES
+NET ZERO PLATFORMS
+NZP COMPANY OVERVIEW
 
-Download NZP’s introductory checklists, explore explanatory articles and understand the evidence required to move a project forward.
+The proposition, customer benefits and ways to work with NZP.
 
-PROJECT SCREENING GUIDE
-A starting checklist for materials, site conditions, output requirements and evidence.
-• Feedstock and site information
-• Product demand and baseline
-• Validation and development pathway
+REIMAGINING WASTE. CREATING INDUSTRIAL VALUE.
+NZP develops modular Waste-to-Value projects using ultra-high temperature plasma technology, process know-how and intelligent engineering. The starting point is residual material left after practical reuse and recycling. The opportunity is to connect that resource with industrial molecules, useful energy and material recovery.
 
-FEEDSTOCK DATA CHECKLIST
-Prepare the composition, variability and supply information that makes an initial review useful.
-• Representative sampling
-• Moisture, ash and contaminants
-• Supply, handling and destination
+WHAT NZP PROVIDES
+Specialist advisory; feedstock and process assessment; mass and energy modelling; configuration and commercial analysis; technology integration; and project-specific licensing and support.
 
-PRODUCT & OFFTAKE CHECKLIST
-Define the customer requirement before selecting the downstream route.
-• Purity, pressure and delivery
-• Volume and operating profile
-• Contract and acceptance requirements
+WHERE THE VALUE COMES FROM
+Compare current treatment and transport costs with preparation and operating requirements, saleable products, useful heat and the opportunity to share suitable industrial infrastructure.
 
-PARTNER & LICENSING DISCUSSION GUIDE
-Set out scope, responsibilities and interfaces for a collaborative project.
-• Technology and territory
-• Engineering and equipment interfaces
-• Commercial responsibilities and support
+START WITH YOUR REQUIREMENT
+Bring a residual stream, industrial gas or energy requirement, development site or technical question. NZP helps define a useful initial scope and the route towards a project.
 
-RESEARCH COLLABORATION BRIEF
-Frame a useful research question and the evidence it should produce.
-• Problem and proposed method
-• Data access and measurable outcomes
-• Publication and ownership
-
-MODEL ASSUMPTIONS CHECKLIST
-Record a model’s inputs, boundaries and limits before relying on its outputs.
-• Source data and version
-• Net energy and saleable volumes
-• Sensitivity, uncertainty and validation
-
-These are introductory NZP guides, not plant specifications, operating manuals or validated performance reports. Project-specific documents and confidential records are discussed separately.
-
-Discuss a project: https://nzptechnology.vercel.app/start
+Read online: https://www.nzp.technology/resources/company-overview
+Download PDF: https://www.nzp.technology/guides/nzp-company-overview.pdf
+Contact: info@netzeroplatforms.com

@@ -1,43 +1,20 @@
-NET ZERO PLATFORMS — AI & MODELLING
+NET ZERO PLATFORMS
+MODELLING & OPPORTUNITY ASSESSMENT
 
-Explore the modelling work behind project selection: material balances, net energy, product routes, commercial sensitivity and lifecycle carbon.
+From feedstock and site information to a useful configuration comparison.
 
-FEEDSTOCK-TO-OUTPUT CONFIGURATION
-Compare viable processing routes using representative material data and customer output specifications.
-• Feedstock chemistry and variability
-• Process assumptions and equipment limits
-• Product specification and downstream route
+FRAME THE BUSINESS QUESTION
+Decide which configuration, product market or integration choice the assessment should inform. Bring feedstock information, site conditions and customer requirements together.
 
-MASS & ENERGY BALANCES
-Account for utilities, internal electricity, gas conditioning, downstream conversion and usable products across the full boundary.
-• Purchased energy and internal loads
-• Gas, water and solid material flows
-• Net exported energy and useful heat
+COMPARE THE WHOLE SYSTEM
+Assess mass and energy balances, utilities, gas conditioning, product allocation, equipment interfaces and the handling of remaining material.
 
-COMMERCIAL SENSITIVITY
-Test treatment income, product sales, operating costs and capital assumptions separately. Use the live illustrative calculator as a starting point.
-• Contracted net treatment revenue
-• Saleable product volume and price
-• Capital, availability and operating costs
+UNDERSTAND COMMERCIAL SENSITIVITY
+Compare treatment income, saleable products, electricity cost, capital, operations and availability. Identify the factors with the greatest influence on the selected case.
 
-CARBON ASSESSMENT
-Compare the complete project with a defined baseline and distinguish fossil from biogenic material.
-• Feedstock origin and baseline
-• Electricity, transport and downstream use
-• Capture, storage and assessment method
+USE THE RESULT
+Receive the agreed flow diagrams, balances, scenario comparison and development brief for discussions with suppliers, customers and project partners.
 
-AI-ASSISTED RESEARCH & DOCUMENTATION
-Potential uses include organising technical literature, extracting assumptions and checking documentation consistency, with expert review.
-• Source traceability and confidentiality
-• Human review of generated material
-• Versioning and limits of the tool
-
-PROCESS OPTIMISATION & MODEL INTEGRATION
-Define the appropriate interface between engineering models, equipment suppliers and operating data during development.
-• Available data and measurement quality
-• Model validation and update process
-• Control boundaries and safety responsibilities
-
-The live calculator uses transparent arithmetic. This website does not run an AI engineering model, predict feedstock yields or provide an automated investment decision. Engineering results require a documented model and review.
-
-Discuss a project: https://nzptechnology.vercel.app/start
+Read online: https://www.nzp.technology/resources/modelling-guide
+Download PDF: https://www.nzp.technology/guides/nzp-modelling-guide.pdf
+Contact: info@netzeroplatforms.com

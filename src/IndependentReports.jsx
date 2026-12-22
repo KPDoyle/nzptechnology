@@ -54,6 +54,12 @@ function AccessLinks({doc}) {
   </div>;
 }
 
+const readingPaths={
+ waste:{label:'Waste owners',description:'Material supply, waste conversion and resource recovery.',ids:['D133','D136','D076','D254','D267']},
+ industry:{label:'Industrial buyers',description:'Gas specifications, product routes and industrial integration.',ids:['D019','D022','D037','D064','D068']},
+ developers:{label:'Project developers',description:'Modular configuration, engineering and commercial assessment.',ids:['D061','D141','D032','D107']},
+ technical:{label:'Technical partners',description:'Start with the core engineering and project records.',ids:[]}
+};
 export function LibraryPage({libraryData}) {
   const [params,setParams]=useSearchParams();
   const get=key=>params.get(key)||'';
@@ -66,20 +72,21 @@ export function LibraryPage({libraryData}) {
   const records=useMemo(()=>docs.map(doc=>({doc,format:documentFormat(doc),index:searchIndex(doc)})),[docs]);
   const types=useMemo(()=>[...new Set(records.map(row=>row.format))].sort(),[records]);
   const years=useMemo(()=>[...new Set(docs.map(d=>d.year).filter(Boolean))].sort((a,b)=>b-a),[docs]);
-  const query=get('q'), topic=get('topic'), type=get('type'), year=get('year'), priority=get('priority');
+  const query=get('q'), topic=get('topic'), type=get('type'), year=get('year'), priority=get('priority'),reading=get('reading');
+  const readingPath=readingPaths[reading];
   const results=useMemo(()=>records.filter(({doc,format,index})=>
-    matchesQuery(index,query) && (!topic||doc.category===topic) && (!type||format===type)
+    (!readingPath||(reading==='technical'?doc.priority===3:readingPath.ids.includes(doc.id))) && matchesQuery(index,query) && (!topic||doc.category===topic) && (!type||format===type)
     && (!year||String(doc.year)===year) && (!priority||String(doc.priority)===priority)
   ).sort(({doc: a}, {doc: b}) =>
     b.priority - a.priority ||
     (a.coreRank ?? Number.MAX_SAFE_INTEGER) - (b.coreRank ?? Number.MAX_SAFE_INTEGER) ||
     a.title.localeCompare(b.title, 'en')
-  ),[records,query,topic,type,year,priority]);
-  const active=Boolean(query||topic||type||year||priority);
+  ),[records,query,topic,type,year,priority,reading]);
+  const active=Boolean(query||topic||type||year||priority||reading);
   return <>
     <LibraryHeader title="Independent Reports and White Papers" description="Browse project records, independent studies and technical references on waste conversion, industrial gases and resource recovery."/>
     <section className="section container library-body">
-      <div className="library-filters">
+      <div className="reading-paths"><h2>Find the reading that fits your role.</h2><div className="button-row">{Object.entries(readingPaths).map(([key,p])=><Link className="text-link" to={cataloguePath+'?reading='+key} key={key}>{p.label}<MoveUpRight size={15}/></Link>)}</div>{readingPath&&<p>{readingPath.description}</p>}</div><div className="library-filters">
         <label className="field library-filter library-query"><span>Search library</span>
           <input type="search" placeholder="Title, author, project, report number or keyword" value={query} onChange={e=>set('q',e.target.value)}/>
         </label>

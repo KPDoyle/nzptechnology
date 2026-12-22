@@ -1,43 +1,20 @@
 NET ZERO PLATFORMS
-PROJECT SCREENING GUIDE — OCTOBER 2026
+PROJECT DEVELOPMENT GUIDE
 
-Waste-to-Value starts where recycling stops.
+The information, work packages and deliverables that move a project forward.
 
-1. THE STARTING POINT
-Organisation, project contact and location.
-The problem to solve and intended output.
-Project timing and site status.
+DEFINE THE OPPORTUNITY
+Describe the material or product requirement, location, current treatment or supply route, available site assets and commercial objective. Share the information already available.
 
-2. FEEDSTOCK
-Residual type and annual volume; seasonal availability.
-Current destination and treatment cost.
-Representative composition, moisture, ash and calorific value.
-Contaminants and any hazardous classification.
-Existing analysis, sampling method and variability.
-Preparation and transport requirements.
+COMPARE CONFIGURATIONS
+Connect composition and supply with mass and energy balances, utility requirements and customer demand. Compare selected product routes and the principal commercial sensitivities.
 
-3. SITE AND OUTPUT
-Available land, electricity, water and access.
-Planning and environmental constraints.
-Electricity and useful heat demand profiles.
-Hydrogen, CO or syngas volume, purity, pressure and delivery conditions.
-Potential downstream synthesis partner and offtake requirement.
+DEVELOP A COORDINATED SCOPE
+Define site arrangements, supplier interfaces, product specifications, engineering work, delivery responsibilities and commercial relationships.
 
-4. DEVELOPMENT PATHWAY
-SCREEN: define materials, baseline, local demand and missing information.
-MODEL: compare process architectures and sensitivities.
-VALIDATE: feedstock, mass/energy balance, emissions, residues and product specification.
-DEVELOP: site, permits, contracts, delivery interfaces and investment case.
-DEPLOY: integrate, commission and verify agreed acceptance criteria.
+BRING DELIVERY AND OPERATION TOGETHER
+Commissioning, operator training, maintenance, documentation and handover are included in the agreed delivery plan. Expansion is assessed around further supply, customers and site capacity.
 
-5. EVIDENCE CHECKLIST
-Established component maturity is distinct from integrated project performance.
-Historical operating evidence must identify the system, application and period.
-Models must identify assumptions and be reviewed against measured data.
-Net energy includes internal consumption; output pathways cannot double-count syngas.
-Carbon assessment must define the baseline and whole-system boundary.
-Byproducts require testing and acceptance; reuse is not automatic.
-Commercial returns and carbon credit eligibility need project-specific substantiation.
-
-This guide is explanatory, not a performance specification or investment forecast.
-Start a discussion: https://nzptechnology.vercel.app/start
+Read online: https://www.nzp.technology/resources/project-guide
+Download PDF: https://www.nzp.technology/guides/nzp-project-guide.pdf
+Contact: info@netzeroplatforms.com

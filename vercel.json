@@ -7,6 +7,21 @@
       "source": "/partners",
       "destination": "/licensing",
       "permanent": true
+    },
+    {
+      "source": "/knowledge/independent-reports/d073-conversion-of-municipal-solid-waste-into-clean-energy-products-using-the-inentec-plasma-enhanced-melter",
+      "destination": "/knowledge/independent-reports",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/independent-reports/d115-plazarium-plasma-gasification-steam-plasma-torches-waste-disposal-plasma-pyrolysis-hydrocracking-and-melting-units",
+      "destination": "/knowledge/independent-reports",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge/independent-reports/d186-m-s-w-wte-plant-concept-presentation",
+      "destination": "/knowledge/independent-reports",
+      "permanent": true
     }
   ],
   "rewrites": [
