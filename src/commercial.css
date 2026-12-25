@@ -3,3 +3,5 @@
 @media(max-width:640px){.market-route,.project-output-grid,.site-zones{grid-template-columns:1fr}.market-route li{display:flex;gap:18px;align-items:center;padding:20px 0}.market-route h3{margin:0;font-size:23px}.guide-copy h2{font-size:29px}.guide-copy p{font-size:17px}.contact-form{padding:24px 20px}.site-zones li{padding:24px}.reading-paths{padding:22px}}
 
 .site-layout-figure{margin:0 0 30px;overflow:auto}.site-layout-figure img{display:block;width:100%;height:auto;min-width:640px}
+
+.contact-locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;padding-bottom:0}.contact-locations h2{font-size:28px;margin:18px 0}.contact-locations address{font-style:normal;font-size:17px;line-height:1.8;color:var(--muted);margin-bottom:22px;max-width:360px}.contact-locations .text-link{overflow-wrap:anywhere}.contact-enquiry{padding-top:60px}.footer-us-contact{margin-top:22px;font-size:14px;line-height:1.7}.footer-us-contact strong{display:block;font-weight:500}.footer-us-address{margin-top:16px}@media(max-width:640px){.contact-locations{grid-template-columns:1fr}.contact-locations h2{font-size:26px}}
